@@ -4,48 +4,48 @@ A production-quality multi-platform Flutter mobile application designed for ente
 
 ---
 
-## 🚀 Tech Stack & Architecture
+## Technical Stack & Architecture
 
-### **Core Technologies**
+### Core Technologies
 - **Framework**: Flutter (Latest Stable)
 - **Language**: Dart
 - **Design System**: Material 3 (Google Material Design System)
 - **Architecture**: Feature-First Scalable Architecture
 
-### **Routing & Navigation**
+### Routing & Navigation
 - **GoRouter**: Declarative URL-based routing & navigation shell
 
-### **State Management (Planned Phase 2)**
+### State Management (Planned Phase 2)
 - **Riverpod**: Reactive state management & dependency injection
 
-### **Networking & Models (Planned Phase 3)**
+### Networking & Models (Planned Phase 3)
 - **Dio**: HTTP networking client with interceptors
 - **Freezed & json_serializable**: Immutable data models and code generation
 
-### **Responsive UI & Typography**
+### Responsive UI & Typography
 - **flutter_screenutil**: Screen adaptation & responsive layout geometry
 - **google_fonts**: Inter typography system
 
-### **Charts & UI Widgets**
+### Charts & UI Widgets
 - **fl_chart**: Financial & operational analytics graphs
 - **table_calendar**: Shift scheduling & attendance calendar views
 - **badges**: Status indicators and notification count badges
 
 ---
 
-## 👥 User Roles & Access Matrix
+## User Roles & Access Matrix
 
 | Role | Key Capabilities |
 |---|---|
-| 👷 **Employee** | Attendance Check-In/Out (GPS stamp), Leave Applications, Daily Work Logs, Uniform Requests |
-| 🚚 **Driver** | Assigned Trips, Active Trip Execution, Fuel Refill Claims, Daily Vehicle Inspections, Breakdown Reports |
-| 👔 **HR Manager** | HR Dashboard, Employee Directory, Leave Approvals, Live GPS Attendance Tracker, Work/Trip Assignments |
-| 💳 **Accounts Officer** | Accounts Dashboard, Fuel Claim Approvals, Vehicle Repair Approvals, Monthly Payroll & Payslip Generation |
-| 🔑 **Super Admin** | System Master Configuration (Leave policies, Vehicle checklist items, Categories), Broadcast Notifications |
+| **Employee** | Attendance Check-In/Out (GPS stamp), Leave Applications, Daily Work Logs, Uniform Requests |
+| **Driver** | Assigned Trips, Active Trip Execution, Fuel Refill Claims, Daily Vehicle Inspections, Breakdown Reports |
+| **HR Manager** | HR Dashboard, Employee Directory, Leave Approvals, Live GPS Attendance Tracker, Work/Trip Assignments |
+| **Accounts Officer** | Accounts Dashboard, Fuel Claim Approvals, Vehicle Repair Approvals, Monthly Payroll & Payslip Generation |
+| **Super Admin** | System Master Configuration (Leave policies, Vehicle checklist items, Categories), Broadcast Notifications |
 
 ---
 
-## 📁 Feature-First Directory Structure
+## Feature-First Directory Structure
 
 ```
 lib/
@@ -73,7 +73,7 @@ lib/
 
 ---
 
-## 🗺️ Project Roadmap & Phased Rollout
+## Project Roadmap & Phased Rollout
 
 - [x] **Phase 1: UI ONLY (Complete)** — Flutter, GoRouter, Material 3, ScreenUtil, Google Fonts, and rich offline mock data.
 - [ ] **Phase 2: State Management Integration** — Riverpod state providers & reactive UI bindings.
@@ -82,7 +82,7 @@ lib/
 
 ---
 
-## 🛠️ Getting Started
+## Getting Started
 
 1. **Clone the repository**:
    ```bash
@@ -102,5 +102,5 @@ lib/
 
 ---
 
-## 📄 License
+## License
 Private Corporate Project — All Rights Reserved © Lusail General Services.
