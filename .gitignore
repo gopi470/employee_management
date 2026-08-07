@@ -1,0 +1,166 @@
+# ==============================================================
+# Flutter / Dart / Pub
+# ==============================================================
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Dart tool cache
+.dart_tool/
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Flutter metadata (auto-generated, machine-specific)
+.metadata
+
+# Build outputs
+/build/
+/coverage/
+**/doc/api/
+
+# Symbolication / obfuscation maps
+app.*.symbols
+app.*.map.json
+
+# Generated Dart files (code-gen via build_runner)
+**/*.g.dart
+**/*.freezed.dart
+**/*.mocks.dart
+
+# ==============================================================
+# IDE – IntelliJ / Android Studio
+# ==============================================================
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# ==============================================================
+# IDE – VS Code
+# ==============================================================
+.vscode/
+
+# ==============================================================
+# Android
+# ==============================================================
+/android/app/debug
+/android/app/profile
+/android/app/release
+android/.gradle/
+android/captures/
+android/local.properties
+android/GeneratedPluginRegistrant.java
+android/.cxx/
+
+# Signing / keystore – NEVER commit these
+key.properties
+**/*.keystore
+**/*.jks
+
+# Firebase – Android
+google-services.json
+
+# ==============================================================
+# iOS / macOS
+# ==============================================================
+**/DerivedData/
+**/Pods/
+**/.symlinks/
+xcuserdata
+**/dgph
+*.mode1v3
+*.mode2v3
+*.moved-aside
+*.pbxuser
+*.perspectivev3
+**/*sync/
+.sconsign.dblite
+.tags*
+**/.vagrant/
+Icon?
+**/.generated/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Flutter/app.flx
+ios/Flutter/app.zip
+ios/Flutter/flutter_assets/
+ios/Flutter/flutter_export_environment.sh
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Firebase – iOS
+GoogleService-Info.plist
+
+# Exceptions (keep default Xcode files)
+!default.mode1v3
+!default.mode2v3
+!default.pbxuser
+!default.perspectivev3
+
+# ==============================================================
+# Windows
+# ==============================================================
+windows/flutter/ephemeral/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+x64/
+x86/
+*.[Cc]ache
+!*.[Cc]ache/
+
+# ==============================================================
+# Linux
+# ==============================================================
+linux/flutter/ephemeral/
+
+# ==============================================================
+# macOS desktop
+# ==============================================================
+macos/Flutter/ephemeral/
+
+# ==============================================================
+# Environment / Secrets
+# ==============================================================
+.env
+.env.*
+*.env
+env.dart
+secrets.dart
+lib/secrets/
+
+# ==============================================================
+# Merge / Misc artefacts
+# ==============================================================
+*.orig
+*.bak
+*.tmp
+Thumbs.db
+ehthumbs.db
+
+# ==============================================================
+# Antigravity / AI Assistant logs & notes
+# ==============================================================
+antigravity_logs.md
+.antigravity/
+.gemini/
+*_antigravity.md
+ai_notes.md
+agent_logs.md
