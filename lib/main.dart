@@ -1,122 +1,175 @@
 import 'package:flutter/material.dart';
+import 'core/constants/app_constants.dart';
+import 'core/theme/app_theme.dart';
+import 'features/auth/login_screen.dart';
+import 'features/auth/splash_screen.dart';
+import 'features/dashboard/accounts_dashboard.dart';
+import 'features/dashboard/admin_dashboard.dart';
+import 'features/dashboard/driver_dashboard.dart';
+import 'features/dashboard/employee_dashboard.dart';
+import 'features/dashboard/hr_dashboard.dart';
+import 'features/attendance/attendance_screen.dart';
+import 'features/leave/leave_screen.dart';
+import 'features/uniform/uniform_screen.dart';
+import 'features/driver/fuel_request_screen.dart';
+import 'features/driver/vehicle_inspection_screen.dart';
+import 'features/hr/employee_directory_screen.dart';
+import 'features/accounts/payroll_screen.dart';
+import 'features/notifications/notifications_screen.dart';
+import 'features/profile/profile_screen.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const LusailGSSApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
-
-  // This widget is the root of your application.
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        // This is the theme of your application.
-        //
-        // TRY THIS: Try running your application with "flutter run". You'll see
-        // the application has a purple toolbar. Then, without quitting the app,
-        // try changing the seedColor in the colorScheme below to Colors.green
-        // and then invoke "hot reload" (save your changes or press the "hot
-        // reload" button in a Flutter-supported IDE, or press "r" if you used
-        // the command line to start the app).
-        //
-        // Notice that the counter didn't reset back to zero; the application
-        // state is not lost during the reload. To reset the state, use hot
-        // restart instead.
-        //
-        // This works for code too, not just values: Most code changes can be
-        // tested with just a hot reload.
-        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
-    );
-  }
-}
-
-class MyHomePage extends StatefulWidget {
-  const MyHomePage({super.key, required this.title});
-
-  // This widget is the home page of your application. It is stateful, meaning
-  // that it has a State object (defined below) that contains fields that affect
-  // how it looks.
-
-  // This class is the configuration for the state. It holds the values (in this
-  // case the title) provided by the parent (in this case the App widget) and
-  // used by the build method of the State. Fields in a Widget subclass are
-  // always marked "final".
-
-  final String title;
+class LusailGSSApp extends StatefulWidget {
+  const LusailGSSApp({super.key});
 
   @override
-  State<MyHomePage> createState() => _MyHomePageState();
+  State<LusailGSSApp> createState() => _LusailGSSAppState();
 }
 
-class _MyHomePageState extends State<MyHomePage> {
-  int _counter = 0;
+class _LusailGSSAppState extends State<LusailGSSApp> {
+  bool _showSplash = true;
+  bool _isLoggedIn = false;
+  UserRole _currentRole = UserRole.employee;
+  int _currentIndex = 0;
 
-  void _incrementCounter() {
+  void _handleLogin(UserRole role) {
     setState(() {
-      // This call to setState tells the Flutter framework that something has
-      // changed in this State, which causes it to rerun the build method below
-      // so that the display can reflect the updated values. If we changed
-      // _counter without calling setState(), then the build method would not be
-      // called again, and so nothing would appear to happen.
-      _counter++;
+      _currentRole = role;
+      _isLoggedIn = true;
+      _currentIndex = 0;
+    });
+  }
+
+  void _handleLogout() {
+    setState(() {
+      _isLoggedIn = false;
     });
   }
 
   @override
   Widget build(BuildContext context) {
-    // This method is rerun every time setState is called, for instance as done
-    // by the _incrementCounter method above.
-    //
-    // The Flutter framework has been optimized to make rerunning build methods
-    // fast, so that you can just rebuild anything that needs updating rather
-    // than having to individually change instances of widgets.
+    return MaterialApp(
+      title: 'LusailGSS Employee Portal',
+      debugShowCheckedModeBanner: false,
+      theme: AppTheme.lightTheme,
+      darkTheme: AppTheme.darkTheme,
+      themeMode: ThemeMode.system,
+      home: _showSplash
+          ? SplashScreen(
+              onFinish: () => setState(() => _showSplash = false),
+            )
+          : !_isLoggedIn
+              ? LoginScreen(onLoginSuccess: _handleLogin)
+              : _buildMainShell(),
+    );
+  }
+
+  Widget _buildMainShell() {
+    final List<Widget> pages = _getPagesForRole(_currentRole);
+    final List<BottomNavigationBarItem> navItems = _getNavItemsForRole(_currentRole);
+
     return Scaffold(
-      appBar: AppBar(
-        // TRY THIS: Try changing the color here to a specific color (to
-        // Colors.amber, perhaps?) and trigger a hot reload to see the AppBar
-        // change color while the other colors stay the same.
-        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-        // Here we take the value from the MyHomePage object that was created by
-        // the App.build method, and use it to set our appbar title.
-        title: Text(widget.title),
+      body: IndexedStack(
+        index: _currentIndex,
+        children: pages,
       ),
-      body: Center(
-        // Center is a layout widget. It takes a single child and positions it
-        // in the middle of the parent.
-        child: Column(
-          // Column is also a layout widget. It takes a list of children and
-          // arranges them vertically. By default, it sizes itself to fit its
-          // children horizontally, and tries to be as tall as its parent.
-          //
-          // Column has various properties to control how it sizes itself and
-          // how it positions its children. Here we use mainAxisAlignment to
-          // center the children vertically; the main axis here is the vertical
-          // axis because Columns are vertical (the cross axis would be
-          // horizontal).
-          //
-          // TRY THIS: Invoke "debug painting" (choose the "Toggle Debug Paint"
-          // action in the IDE, or press "p" in the console), to see the
-          // wireframe for each widget.
-          mainAxisAlignment: .center,
-          children: [
-            const Text('You have pushed the button this many times:'),
-            Text(
-              '$_counter',
-              style: Theme.of(context).textTheme.headlineMedium,
-            ),
-          ],
-        ),
-      ),
-      floatingActionButton: FloatingActionButton(
-        onPressed: _incrementCounter,
-        tooltip: 'Increment',
-        child: const Icon(Icons.add),
+      bottomNavigationBar: BottomNavigationBar(
+        currentIndex: _currentIndex,
+        onTap: (index) => setState(() => _currentIndex = index),
+        type: BottomNavigationBarType.fixed,
+        selectedItemColor: Theme.of(context).primaryColor,
+        unselectedItemColor: Colors.grey,
+        items: navItems,
       ),
     );
+  }
+
+  List<Widget> _getPagesForRole(UserRole role) {
+    switch (role) {
+      case UserRole.employee:
+        return [
+          EmployeeDashboard(onLogout: _handleLogout),
+          const AttendanceScreen(),
+          const LeaveScreen(),
+          const UniformScreen(),
+          ProfileScreen(onLogout: _handleLogout),
+        ];
+      case UserRole.driver:
+        return [
+          DriverDashboard(onLogout: _handleLogout),
+          const AttendanceScreen(),
+          const FuelRequestScreen(),
+          const VehicleInspectionScreen(),
+          ProfileScreen(onLogout: _handleLogout),
+        ];
+      case UserRole.hr:
+        return [
+          HrDashboard(onLogout: _handleLogout),
+          const EmployeeDirectoryScreen(),
+          const LeaveScreen(),
+          const NotificationsScreen(),
+          ProfileScreen(onLogout: _handleLogout),
+        ];
+      case UserRole.accounts:
+        return [
+          AccountsDashboard(onLogout: _handleLogout),
+          const PayrollScreen(),
+          const NotificationsScreen(),
+          ProfileScreen(onLogout: _handleLogout),
+        ];
+      case UserRole.admin:
+        return [
+          AdminDashboard(onLogout: _handleLogout),
+          const EmployeeDirectoryScreen(),
+          const PayrollScreen(),
+          ProfileScreen(onLogout: _handleLogout),
+        ];
+    }
+  }
+
+  List<BottomNavigationBarItem> _getNavItemsForRole(UserRole role) {
+    switch (role) {
+      case UserRole.employee:
+        return const [
+          BottomNavigationBarItem(icon: Icon(Icons.dashboard_outlined), label: 'Home'),
+          BottomNavigationBarItem(icon: Icon(Icons.fingerprint), label: 'Attendance'),
+          BottomNavigationBarItem(icon: Icon(Icons.event_note), label: 'Leave'),
+          BottomNavigationBarItem(icon: Icon(Icons.checkroom), label: 'Uniform'),
+          BottomNavigationBarItem(icon: Icon(Icons.person_outline), label: 'Profile'),
+        ];
+      case UserRole.driver:
+        return const [
+          BottomNavigationBarItem(icon: Icon(Icons.directions_car_outlined), label: 'Trips'),
+          BottomNavigationBarItem(icon: Icon(Icons.fingerprint), label: 'Attendance'),
+          BottomNavigationBarItem(icon: Icon(Icons.local_gas_station_outlined), label: 'Fuel'),
+          BottomNavigationBarItem(icon: Icon(Icons.fact_check_outlined), label: 'Inspection'),
+          BottomNavigationBarItem(icon: Icon(Icons.person_outline), label: 'Profile'),
+        ];
+      case UserRole.hr:
+        return const [
+          BottomNavigationBarItem(icon: Icon(Icons.dashboard_outlined), label: 'HR Home'),
+          BottomNavigationBarItem(icon: Icon(Icons.people_alt_outlined), label: 'Staff'),
+          BottomNavigationBarItem(icon: Icon(Icons.event_available), label: 'Leaves'),
+          BottomNavigationBarItem(icon: Icon(Icons.notifications_none), label: 'Alerts'),
+          BottomNavigationBarItem(icon: Icon(Icons.person_outline), label: 'Profile'),
+        ];
+      case UserRole.accounts:
+        return const [
+          BottomNavigationBarItem(icon: Icon(Icons.account_balance_wallet_outlined), label: 'Accounts'),
+          BottomNavigationBarItem(icon: Icon(Icons.payments_outlined), label: 'Payroll'),
+          BottomNavigationBarItem(icon: Icon(Icons.notifications_none), label: 'Alerts'),
+          BottomNavigationBarItem(icon: Icon(Icons.person_outline), label: 'Profile'),
+        ];
+      case UserRole.admin:
+        return const [
+          BottomNavigationBarItem(icon: Icon(Icons.admin_panel_settings_outlined), label: 'Admin'),
+          BottomNavigationBarItem(icon: Icon(Icons.people_alt_outlined), label: 'Staff'),
+          BottomNavigationBarItem(icon: Icon(Icons.payments_outlined), label: 'Payroll'),
+          BottomNavigationBarItem(icon: Icon(Icons.person_outline), label: 'Profile'),
+        ];
+    }
   }
 }

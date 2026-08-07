@@ -1,0 +1,6350 @@
+%PDF-1.7
+1 0 obj
+<</Type/Catalog/Pages 2 0 R/Lang(en) /StructTreeRoot 66 0 R/MarkInfo<</Marked true>>/Metadata 1476 0 R/ViewerPreferences 1477 0 R>>
+endobj
+2 0 obj
+<</Type/Pages/Count 17/Kids[ 3 0 R 28 0 R 30 0 R 32 0 R 34 0 R 41 0 R 43 0 R 45 0 R 47 0 R 49 0 R 51 0 R 53 0 R 55 0 R 57 0 R 59 0 R 61 0 R 63 0 R] >>
+endobj
+3 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F1 5 0 R/F2 9 0 R/F3 11 0 R/F4 16 0 R/F5 21 0 R/F6 23 0 R/F7 25 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/XObject<</Image27 27 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 4 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 0>>
+endobj
+4 0 obj
+<</Filter/FlateDecode/Length 3057>>
+stream
+?V/_
+=$]\
+{1;<
+oA =D #t
+$2 	H
+nQ'W
+P.+_
+f.:42
+_>(V
+G,wO
+A_p%{%
+/~kI
+blj'N+
+hT;n
+t|WF
+bWEy
+df_!0
+:O%i
+daJZYPz
+d1D#
+Qx@P
+aY\+q2:aFO
+(%<!@-
+NR->
+05c]
+|2iq
+pt.G
+ZIM?
+} ^C
+iJAc
+x4ct
+U`W 
+n,P 
+b6Gw
+$ij1
+@9Eu
+L4W"
+8$0f;`
+qb'Hs
+(s!7.
+#hqX
+vcV\Oe
+lu(N
+p&ff
+endstream
+endobj
+5 0 obj
+<</Type/Font/Subtype/TrueType/Name/F1/BaseFont/BCDEEE+TimesNewRomanPSMT/Encoding/WinAnsiEncoding/FontDescriptor 6 0 R/FirstChar 32/LastChar 121/Widths 1458 0 R>>
+endobj
+6 0 obj
+<</Type/FontDescriptor/FontName/BCDEEE+TimesNewRomanPSMT/Flags 32/ItalicAngle 0/Ascent 891/Descent -216/CapHeight 693/AvgWidth 401/MaxWidth 2614/FontWeight 400/XHeight 250/Leading 42/StemV 40/FontBBox[ -568 -216 2046 693] /FontFile2 1459 0 R>>
+endobj
+7 0 obj
+<</Type/ExtGState/BM/Normal/ca 1>>
+endobj
+8 0 obj
+<</Type/ExtGState/BM/Normal/CA 1>>
+endobj
+9 0 obj
+<</Type/Font/Subtype/TrueType/Name/F2/BaseFont/BCDFEE+Calibri-Bold/Encoding/WinAnsiEncoding/FontDescriptor 10 0 R/FirstChar 32/LastChar 121/Widths 1463 0 R>>
+endobj
+10 0 obj
+<</Type/FontDescriptor/FontName/BCDFEE+Calibri-Bold/Flags 32/ItalicAngle 0/Ascent 750/Descent -250/CapHeight 750/AvgWidth 536/MaxWidth 1781/FontWeight 700/XHeight 250/StemV 53/FontBBox[ -519 -250 1263 750] /FontFile2 1461 0 R>>
+endobj
+11 0 obj
+<</Type/Font/Subtype/Type0/BaseFont/BCDGEE+Calibri-Bold/Encoding/Identity-H/DescendantFonts 12 0 R/ToUnicode 1460 0 R>>
+endobj
+12 0 obj
+[ 13 0 R] 
+endobj
+13 0 obj
+<</BaseFont/BCDGEE+Calibri-Bold/Subtype/CIDFontType2/Type/Font/CIDToGIDMap/Identity/DW 1000/CIDSystemInfo 14 0 R/FontDescriptor 15 0 R/W 1462 0 R>>
+endobj
+14 0 obj
+<</Ordering(Identity) /Registry(Adobe) /Supplement 0>>
+endobj
+15 0 obj
+<</Type/FontDescriptor/FontName/BCDGEE+Calibri-Bold/Flags 32/ItalicAngle 0/Ascent 750/Descent -250/CapHeight 750/AvgWidth 536/MaxWidth 1781/FontWeight 700/XHeight 250/StemV 53/FontBBox[ -519 -250 1263 750] /FontFile2 1461 0 R>>
+endobj
+16 0 obj
+<</Type/Font/Subtype/Type0/BaseFont/BCDHEE+SymbolMT/Encoding/Identity-H/DescendantFonts 17 0 R/ToUnicode 1464 0 R>>
+endobj
+17 0 obj
+[ 18 0 R] 
+endobj
+18 0 obj
+<</BaseFont/BCDHEE+SymbolMT/Subtype/CIDFontType2/Type/Font/CIDToGIDMap/Identity/DW 1000/CIDSystemInfo 19 0 R/FontDescriptor 20 0 R/W 1466 0 R>>
+endobj
+19 0 obj
+<</Ordering(Identity) /Registry(Adobe) /Supplement 0>>
+endobj
+20 0 obj
+<</Type/FontDescriptor/FontName/BCDHEE+SymbolMT/Flags 32/ItalicAngle 0/Ascent 1005/Descent -216/CapHeight 693/AvgWidth 600/MaxWidth 1113/FontWeight 400/XHeight 250/StemV 60/FontBBox[ 0 -216 1113 693] /FontFile2 1465 0 R>>
+endobj
+21 0 obj
+<</Type/Font/Subtype/TrueType/Name/F5/BaseFont/BCDIEE+ArialMT/Encoding/WinAnsiEncoding/FontDescriptor 22 0 R/FirstChar 32/LastChar 32/Widths 1467 0 R>>
+endobj
+22 0 obj
+<</Type/FontDescriptor/FontName/BCDIEE+ArialMT/Flags 32/ItalicAngle 0/Ascent 905/Descent -210/CapHeight 728/AvgWidth 441/MaxWidth 2665/FontWeight 400/XHeight 250/Leading 33/StemV 44/FontBBox[ -665 -210 2000 728] /FontFile2 1468 0 R>>
+endobj
+23 0 obj
+<</Type/Font/Subtype/TrueType/Name/F6/BaseFont/BCDJEE+Calibri/Encoding/WinAnsiEncoding/FontDescriptor 24 0 R/FirstChar 32/LastChar 121/Widths 1469 0 R>>
+endobj
+24 0 obj
+<</Type/FontDescriptor/FontName/BCDJEE+Calibri/Flags 32/ItalicAngle 0/Ascent 750/Descent -250/CapHeight 750/AvgWidth 521/MaxWidth 1743/FontWeight 400/XHeight 250/StemV 52/FontBBox[ -503 -250 1240 750] /FontFile2 1470 0 R>>
+endobj
+25 0 obj
+<</Type/Font/Subtype/TrueType/Name/F7/BaseFont/BCDKEE+CourierNewPSMT/Encoding/WinAnsiEncoding/FontDescriptor 26 0 R/FirstChar 111/LastChar 111/Widths 1471 0 R>>
+endobj
+26 0 obj
+<</Type/FontDescriptor/FontName/BCDKEE+CourierNewPSMT/Flags 32/ItalicAngle 0/Ascent 833/Descent -188/CapHeight 613/AvgWidth 600/MaxWidth 744/FontWeight 400/XHeight 250/StemV 60/FontBBox[ -122 -188 623 613] /FontFile2 1472 0 R>>
+endobj
+27 0 obj
+<</Type/XObject/Subtype/Image/Width 371/Height 235/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Interpolate true/Length 9358>>
+stream
+JFIF
+ $.' ",#
+(7),01444
+'9=82<.342
+!22222222222222222222222222222222222222222222222222
+$3br
+%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz
+	#3R
+&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz
+OA^]
+f_/~
+1E.(
+J1F(
+Q_2}
+clf5'
+n| mU
+qu1P
+B7]N
+E	Hih
+JJu4
+KH)h
+iE%-
+bp769BO@G
+zd~>
+QEy'
+ZC@	E
+ii)h
++5,Yq
+)<}v
+I+!(
+CIJi(
+Y[(<9
+}2->
+a#T]
+n/&]A
+`/R3
+]^2N
+4(>k
+G_Ep
+X]Km+^*
+QE`j
+>f,pX
+*UKkd>S
+[$9b
+>TxO
+F}i|
+$U`J4
+ZErX
+8Pp}
+gSz]
+!m1P
+@<WG
+]}tU
+'99=
+t{]'
+Cm<es
+U%tR?
+uMBk=GE
+S4'q
+29	#F
+C69 d
+0[2jW
+aock
+rsK@8
+P	$T
+(e?Ph
+P= Q
+~aKk
+?>^F
+HR_()p
+i!U-
+HdM_R
+c;I\t
+"$;r
+i5+i5
+22{dT
+rNzq
+d"/(
+^[]F
+Emo<RK%
+Al'2
+<6nVO3W
+n't^Y
+XpJ0`	
+?BE5
+$iQ@
+q!Fh
+}=*	
+	5	-l
+k|..nb&
+endstream
+endobj
+28 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F2 9 0 R/F4 16 0 R/F5 21 0 R/F6 23 0 R/F7 25 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 29 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 1>>
+endobj
+29 0 obj
+<</Filter/FlateDecode/Length 2655>>
+stream
+>+'[
+NRuy
+f|Rm
+"Q/H
+IWo?
+IY;Q
+X[?4&Lu
+'l6`J
+\p>(k
+k}q\
+y]=~
+	StPK
+Zy6nTl
+Z3[c
+Bge.
+XW+.
+Tb#F
+FY\@
+b:,*
+69+5
+-F;i
+j]3J
+F9l"
+9I3MVy
+lw3x[Vz3&
+3MqB,
+oV(-
+	%+d"G)
+wroJ
+bq}0
+R7u P$
+l}bH
+"%tk
+K6W	
+w/1(
+,`X,n
+kf\L
+ns`#
+endstream
+endobj
+30 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F7 25 0 R/F5 21 0 R/F4 16 0 R/F2 9 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 31 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 2>>
+endobj
+31 0 obj
+<</Filter/FlateDecode/Length 2663>>
+stream
+ysv;]5o
+ls7;<
+|xpR>
+V@#"
+_&7F
+vi+Vy
+#?Y.
+r @ 
+aRNG
+BTI|
+4yiR
+M-N0x
+Q(_k*8
+4)kIR
+0=kJ
++';(
+A$&M
+3es[r
++#w':
+;r'P
+?~Yv
+Z:'N
+=//`J
+<Nbx
+%ear
+:Z#N+
++1HZ
+WF_>
+U|YH
+i(:lA
+Pt|X6,
+NA.X
+HBs6U-
+"$&\
+endstream
+endobj
+32 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F7 25 0 R/F5 21 0 R/F2 9 0 R/F4 16 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 33 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 3>>
+endobj
+33 0 obj
+<</Filter/FlateDecode/Length 2136>>
+stream
+(,sQ
+TX.Y
+b.7)Q[
+\T<(7\
+ xdNL
+,GS*
+Vfb>
+"Y,u
+"c$$x
+''E#
+UlNf&
+i!('
+S{Wu
+-vs*W
+;Dk2
+e3X"
+f'jk
+Jnf!
+qp?&
+EYk&
+]<!(
+D,bK@P^6#(
+kWTS3
+MQ{u
+)jZ,jEM
+kD,j
+DP.B
+O1@PN
+endstream
+endobj
+34 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F2 9 0 R/F4 16 0 R/F5 21 0 R/F7 25 0 R/F8 36 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 35 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 4>>
+endobj
+35 0 obj
+<</Filter/FlateDecode/Length 2909>>
+stream
+Vl(F8
+abin6J
+[ #hu
+d?z6
+&dA*x"8
+'6NM#
+GL2X
+~m;X
+cJv4]
+g{HR
+j!,j
+e=Nh
+}qJN
+Y5Qxr
+"GXP3
+z][>
+mq)]
+X#Nr
+(TMjM#/
+Ga.Nj
+(K*W
+u+1=
+ZnJU
+zaVFE
+u#^|
+dEc7
+kwl54c
+ZUJ%
+;K:Xk
+S(gi
+C}\L)
+UiZ6
+'-x}
+}z'C
+hSQa
+p@;Jsj<
+4!gvh
+J0^B
+vaVF
+4%H&
+3LPw|?
+IcRw
+endstream
+endobj
+36 0 obj
+<</Type/Font/Subtype/Type0/BaseFont/BCDLEE+Wingdings-Regular/Encoding/Identity-H/DescendantFonts 37 0 R/ToUnicode 1473 0 R>>
+endobj
+37 0 obj
+[ 38 0 R] 
+endobj
+38 0 obj
+<</BaseFont/BCDLEE+Wingdings-Regular/Subtype/CIDFontType2/Type/Font/CIDToGIDMap/Identity/DW 1000/CIDSystemInfo 39 0 R/FontDescriptor 40 0 R/W 1475 0 R>>
+endobj
+39 0 obj
+<</Ordering(Identity) /Registry(Adobe) /Supplement 0>>
+endobj
+40 0 obj
+<</Type/FontDescriptor/FontName/BCDLEE+Wingdings-Regular/Flags 32/ItalicAngle 0/Ascent 899/Descent 205/CapHeight 771/AvgWidth 890/MaxWidth 1359/FontWeight 400/XHeight 250/StemV 89/FontBBox[ 0 205 1359 771] /FontFile2 1474 0 R>>
+endobj
+41 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F8 36 0 R/F5 21 0 R/F7 25 0 R/F4 16 0 R/F2 9 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 42 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 5>>
+endobj
+42 0 obj
+<</Filter/FlateDecode/Length 3219>>
+stream
+=sBHKX8V
+tu}W
+ztr5_U
+_j*[u
+g.T9
+&ZOc
+.,NYX
+B2Md@
+'w]6
+fWRp
+g~\{pfNo
+{fgh
+fR0N[
+u~B;"&x`
+1'-:
+ec9:
+_Vu._
+l$#)C
+N/:i@
+0FAJ
+ef]g
+Ay{E
+sLNJ
+0mFe
+[=XY_
+gPVC
+K<\T<
+tOc*x	
+XQeP^b
+NQj,
+\nP	ks
+XG,v
+iw`Q
+>s(d
+YI/-
+)yQ]
+E%R4
+kLWR
+I]9;
+jK%>e
+p2+.r
+g/Yc
+endstream
+endobj
+43 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F7 25 0 R/F5 21 0 R/F8 36 0 R/F4 16 0 R/F2 9 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 44 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 6>>
+endobj
+44 0 obj
+<</Filter/FlateDecode/Length 2634>>
+stream
+AQh[
+XR@V;
+*]v5
+iy|Mv
+KAVA
+=(7|
+Cjj #%w
+4f,:
+J*:]
+q$-(C
+Kr^W
+#E9fY
+\c]G
+ 5)P
+a`f'V
+>CbR
+X,aP
+fQZ"F*DU&W/
+{'&y
+V!yp
+g.l 
+v*<f
+M%V}
+uHM	
+JV"P
+t%Xa.
+oMM#/z
+@qkb
+9=O7<d
+44^!
+]&Vo
+Im7=1?k
+TGepB05)
+yM3wR
+R!5'S
+F/~*
+\#N/
+G?d{+}
+w/MZ
+a(ly
+e	g~
+&t/KZ
+t"Vp
+e:^`
+endstream
+endobj
+45 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F2 9 0 R/F4 16 0 R/F5 21 0 R/F6 23 0 R/F7 25 0 R/F8 36 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 46 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 7>>
+endobj
+46 0 obj
+<</Filter/FlateDecode/Length 2249>>
+stream
+3.do
+>o.q
+\#ge
+Ve*lO
+l<a!
+Galc
+fqGx
+i~V{
+.V_/
+]TiTf
+ N(9e
+*%iv
+Q^@`
+N{b)
+CSm8
+Qm PJF
+dpbcdX
+H,>iX
+UlWMc
+X\L)
+Alp!
+Z]6k
+p#9.
+UMc?STG
+&,[Q
+endstream
+endobj
+47 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F8 36 0 R/F5 21 0 R/F7 25 0 R/F4 16 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 48 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 8>>
+endobj
+48 0 obj
+<</Filter/FlateDecode/Length 2243>>
+stream
+cpxp
+zfq0]
+\mnH!
+u"*n
+,'-|t
+~_<^
+^PYw>
+P#kCb
+O9R j
+B<!c
+e$;X
+XqSXB
+S+](Pu
+#,|J	
+T$AhV
+0z,~
+3"_vn8
+	D*n
+.=:(pE
+#c-3@
+3$o`3
+w3R:
+fFee
+m6'Q
+rp(vD1W
+e{cqY
+Mn:K8q
+rif7]
+wts5
+yq7N
+LZr/
+8~3)
+endstream
+endobj
+49 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F8 36 0 R/F5 21 0 R/F4 16 0 R/F7 25 0 R/F2 9 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 50 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 9>>
+endobj
+50 0 obj
+<</Filter/FlateDecode/Length 1969>>
+stream
+vj!3U
+4&ck
+$|H^
+Fv!V0pr
+	[@[
+Ck~/
+C35d
+Z/>_q
+8&c)
+OU(?
+IiGYAe*'
+K.s>
+%E.9
+cMPf
+{ziP1(K.
+NPA4
+=_Iy
+WX!q
++:\(
+)X[iLFC
+)+'KU
+Iyih
+f`r^
+iByY
+~+wsD.
+Qcih
++WSg
+endstream
+endobj
+51 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F4 16 0 R/F5 21 0 R/F7 25 0 R/F8 36 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 52 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 10>>
+endobj
+52 0 obj
+<</Filter/FlateDecode/Length 2202>>
+stream
+;_;3U
+L*a=
++2Nf
+p[I]
+Z" /V
+Xfjk
+002FA
+\Wz;
+Rqy	
+C9M-
+ aQk<
+MnHV<Y
+&BW>
+@ZCuM
+wKz>,
+S8]YacU!	
+|R1D
+|Ufr
+8h*"(
+V|]M
+)ALT[uj
+T.wGm
+m\;Q
+inFq
+ACz;
+b8O;
+ ;1jx
+a5hxy
+FP`w
+endstream
+endobj
+53 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F8 36 0 R/F5 21 0 R/F7 25 0 R/F4 16 0 R/F2 9 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 54 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 11>>
+endobj
+54 0 obj
+<</Filter/FlateDecode/Length 2581>>
+stream
+bUQ[
+j\}1
+Yi~VG
+h]+.\
+iq;E
+ SHN
+D]KI0v
+B6H>S4
+zTsygP-I
+Rvv=
+Of&s
+ZiV&aVK
+W[qR
+TmB{
+H7XyDw
+9%%P^
+Rv&W
+Zxvz
+2)P(
+%iiB.(K
+bc| 
+SJQi
+T wI
+]U\:0
+"&4H4
+qwy`
+U]SR
+RVWB,fu%P
+endstream
+endobj
+55 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F7 25 0 R/F5 21 0 R/F4 16 0 R/F8 36 0 R/F2 9 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 56 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 12>>
+endobj
+56 0 obj
+<</Filter/FlateDecode/Length 2842>>
+stream
+^M*]
+}0N'X8v
+qUtA
+6Vg+
+TEmU
+_Nj?
+S:R(
+q}`F
+zUk=
+)2[,
+!y'6
+)+N*
+O :MjH
+K.QJV7
+_i{R/
+944Lx
+T4z'
+MW1P
+S>&'w
+N'lr
+?FgZ
+J%#)
+tiV:
+#*A|+
+Zh~[
+o$W.
+}Yj(
+(/kc
+FJc'
+RJXK
+YoTl91
+I%y~A
+koig
+#j'!5
+}]jz
+4v_/
+FA6]/
++n']
+BYzx
+.l0y
+(3fi
+>x'M
+|,t1
+{4r+
++Uz@
+D^Tu
+K$\l
+@iD0:
+endstream
+endobj
+57 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F2 9 0 R/F7 25 0 R/F5 21 0 R/F4 16 0 R/F8 36 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 58 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 13>>
+endobj
+58 0 obj
+<</Filter/FlateDecode/Length 2497>>
+stream
+X>-"
+(,.BV
+Js2QiJ
+jl=kB}
+smNb
+	!Zr
+qJQu
+pE8c
+A@Gs
+:=S\
+]VQY
+;,Ar
+;*Ij
+Pg<9lB
+XBUbs
+^iPQ4v
+0fcH
+3NG!+
+~[]a]R
+kB>P
+j4ra
+:^dq
+n!pQ
+/bhU$Q
+fzC*$L
+M`ksa
+^ray
+ruh1
+pq]Y
+endstream
+endobj
+59 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F8 36 0 R/F5 21 0 R/F7 25 0 R/F4 16 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 60 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 14>>
+endobj
+60 0 obj
+<</Filter/FlateDecode/Length 2690>>
+stream
+1Kb5
+|sn3n
+nWTpV
+:to;
+?v'>
+Z-.?Q
+fpRz
+yIi_
+(	y:^ZFi8_
+ %Kp
+R>`u
+[Q^%%0
+'d.5S
+cAP^
+`I:n
+yI?y
+*6O|=
+?[P]\R
+@d;QZY
+fJ!@37
+],9+
+#(C#
+uLc 
+iZY:
+6R.Q
+f}kFy)
+\o`&8^o@P
+"LVi
+KhYGY
+gPNfV
+q8_u
+endstream
+endobj
+61 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F7 25 0 R/F5 21 0 R/F8 36 0 R/F4 16 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 62 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 15>>
+endobj
+62 0 obj
+<</Filter/FlateDecode/Length 1798>>
+stream
+lQ=y
+8[\Vu
+<}Z=;:
+>N'RH
+w`?X5{
+XwM[
+9fD:
+dLP;9
+V84<
+(Kc6
+t*ond
++Vgg
+]95r
+yH*d
+9g95
+VW\N
+H95r
+=8^$J
+'npA
+J|[1
+endstream
+endobj
+63 0 obj
+<</Type/Page/Parent 2 0 R/Resources<</Font<</F6 23 0 R/F8 36 0 R/F5 21 0 R/F7 25 0 R/F4 16 0 R>>/ExtGState<</GS7 7 0 R/GS8 8 0 R>>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 64 0 R/Group<</Type/Group/S/Transparency/CS/DeviceRGB>>/Tabs/S/StructParents 16>>
+endobj
+64 0 obj
+<</Filter/FlateDecode/Length 2080>>
+stream
+`%GpIl
+yfg]
+ksw4
+m+Z;
+Jf}v(
+hvL=_Q
+;i\=_
+U60"*fh
+J)9F^
+VhvXQ
+%s%b
+R/%t
+]#'_
+Yq!V
+eJ|p
+lGK/
+5Osb
+ogwt
+aik@
+6t|H
+RR6T
+]#gD
+jbQ%
+k=[5
+eY"}X
+Lz<#
+*/Fm#h	
+"k3V+
+5jb V
+V^vy
+XJ@)
+=NUt
+endstream
+endobj
+65 0 obj
+<</Title(Microsoft Word - Gold Savings App features list) /Author(BO Coord) /Creator(
+5) /CreationDate(D:20260806123705+03'00') /ModDate(D:20260806123705+03'00') /Producer(
+5) >>
+endobj
+73 0 obj
+<</Type/ObjStm/N 500/First 4795/Filter/FlateDecode/Length 6174>>
+stream
+]9]5_
+K,Q_
+$SC)ht
+p9a5
+>)oa
+cJ@I
++!@LU
+%A<7>
+~	PU[%
+=gX#y
+E_BZH
++yO{
+=<![
+Bt*qY8
+;QQJ
+Bk'B+q
+V:)%jk
+m#8!j
+(1_#
+hAK#
+1zb(
+1`[2
+bLR0C+#:
+!Rb/
+he^cdFtfF
+>dy.
+5haWi
+x:cL
+<Gt7
+LZdb
+qy(G
+r36f|D
+9yBf
+fF=7
+*nFZ
+[1Yb
+b[fx
+s7nK
+#:Ty
+/w+dM
+#\CR
+lvtO
+NA|>
+(^Tz
+(/s	
+pSrX
+5d'q
+d~B`
+-GZO
+kFZ}
+kFyM
+9xH!Q
+D%>Q
+:GoG
+m:3K
+PR&r
+?I|l
+[13Mb-
+R;2W
+Mz@P
+imv6
+dy/x
+GVn|
+zr(.N
+M?dz
+v@qTR,
+j=Ql
+{}]K0;
+@F5J.:x
+uj}H
+7'5	zQ
+j=	J
+i=	J
+a/SY
+F,tq
+ZTH]
+FSL=
+bG, 
+E%i_
+ZEQK
+r\)/
+	I@b
+j~v*
+endstream
+endobj
+77 0 obj
+<</O/Layout/Placement/Block/BBox 78 0 R>>
+endobj
+78 0 obj
+[ 400.5 642.8 522 719.8] 
+endobj
+83 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+89 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+94 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+105 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+116 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+133 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+143 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+154 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+174 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+180 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+188 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+205 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+225 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+245 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+251 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+259 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+276 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+290 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+307 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+323 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+337 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+355 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+360 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+390 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+401 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+409 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+426 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+455 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+507 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+536 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+560 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+582 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+599 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+604 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+612 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+622 0 obj
+<</Type/ObjStm/N 500/First 4970/Filter/FlateDecode/Length 6306>>
+stream
+WOnW99q|l
+2{/r
++:TH
+ HA8
+TEa:M
+N"DXA
+A"	\&
+C#B~u
+MT/l
+ea$1g
+[0dz
+mD[bn
+phq4
+=W%>~
+*dcU
+J6"5
+F&24
+04*y
+FvUy
+'\6so
+GjL[
+B8`/
+o`hE
+l>B<1
+}X	yYGF
+IBc0~J."
+=pSZ
+Jd]&)I
+zVg}
+YL{x
+TfN!-
+ZLGVggu
+</Li
+)3e+
+bx3qv*
+1xrf5"
+Or&j
+E,%/
+:Y@28
+2][mO
+o|Pm
+v]f.X6
+9	sU
+;4Pcy
+C?E=
+'IfR3
+U_a>v
+c#k6
+@p's
+ypjZ
+OrvU
+?z"u
+}\po.\
+whr\
+L8[b
+7Ou5
+/Sy>z
++.6t
+n;~{
+Ns<g
+zy{t
+TVt_6m
+937F
+x;]X9
+n"`x
+g &r
+C_^o
+;Rc-
+endstream
+endobj
+633 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+638 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+646 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+654 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+674 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+685 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+700 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+714 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+722 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+757 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+816 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+828 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+845 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+850 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+858 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+863 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+880 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+894 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+908 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+916 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+924 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+932 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+940 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+945 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+969 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+991 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+999 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+1004 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+1012 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+1063 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1080 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1098 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1103 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1131 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+1150 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+1157 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+1162 0 obj
+<</O/List/ListNumbering/Circle>>
+endobj
+1167 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1171 0 obj
+<</Type/ObjStm/N 294/First 3037/Filter/FlateDecode/Length 6146>>
+stream
+\[o&
+V\NI
+ojqm
+tCZM
+SgQt
+Wmd/OU
+i~'U
+>QS9
+K=z)
++nPG
+-&mW
+-O	D%-
+2K}e
+P;Mb
+U*n/a>I-E
+mMLo
+)lR8
+HmNc
+P{Ns
+lxb]
+q@@WH
+iKe~;UT
+O}7u
+jmYG!
+RUsY')
+|vV:T
+2+nI
+JkU#
+Z\Hu
+G@V#
+b5b$
+\T#jC5
+i0}g0
+G,GUy
+WK^(y
+a6m5
+^J-&
+f#nO+
+0&[Qd
+#vO+
+WNbs]y
+uQXsil
+^OunE7
+H>,^g
+Y3wT"w(
+5=}v
+N4K;4KVJ
+W~hqz
+s7<j"
+g?Vu
+Yp)zz
+[}&c
+B;;k=
+w@me
+N~lg?^
+>W~8l
+NtkU
+`ge-
+f<WH`
+dSs+$
+u($/
+}($/
+u,=:
+0pC5
+DnGfn.gn.
+_><<
+_>HW
+Cw\i
+'0ff
+>s8@
+K;d_;
+8$7:f
+8d(8R
+JX&;
+:1rbD
+R2` 3<g
+XfA{
+oZ6`
+cP:YA
+<tD.
+MDR$<Q7I
+$U<Y
+7&}=qo4
+_/3p
+endstream
+endobj
+1185 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1200 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1214 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1228 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1239 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1250 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1280 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1300 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1314 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1331 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1345 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1350 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1365 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1382 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1396 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1410 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1424 0 obj
+<</O/List/ListNumbering/Square>>
+endobj
+1439 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+1445 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+1454 0 obj
+<</O/List/ListNumbering/Disc>>
+endobj
+1458 0 obj
+[ 250 0 0 0 0 0 0 0 0 0 0 0 250 0 250 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 333 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 444 500 444 500 444 333 0 500 278 0 0 278 778 500 500 500 500 333 389 278 500 0 722 0 500] 
+endobj
+1459 0 obj
+<</Filter/FlateDecode/Length 30668/Length1 78652>>
+stream
+U[Zj
+1"JD
+mE{[
+hTyG{
+Z.7NG
+.,$E
+;HGF
+@-+68
+tR&0
+Wr(N
+h-]E
+=gn#
+s]9N
+5#=uHJ
+:EpF
+azcM
+Z4|+\X?
+#drU
+zg8+K
+9FY5
+.g(`s
+ukOb
+	uMo
+M -d
+FGMw
+<^?k^ww
+.GmwswK_
+xUse
+Q^WT;
+7V-W
+k14*%
+gmn:C
+C]m-r
+\T%&?
+F,TGH
+Q}^H
+W'	>
+Y,o!
+`Q*yms
+B+==
+,,:Z
+QE'+
+`0q-%1Fv
+!~K! 'U
+@WF)
+t6@g
+;dN\
+(pP,
+$wQo
+0%SD!
+p2rf
+(%%e
+)bl_
+p$x>U@
+gO&U'
+HfK(
+6rsi
+6rk4
+"cEK[
+*Cc=
+m6I7l
+CEZ:
+>4Q~
+kNMuONNT
+knm[*)
+=-m_#n
+6}Me
+1A[#
+&wS~
+LsMsO
+5*l(/
+BQXc]V-}
+yQZsi
+@q\E
+M!;0[{
+#gtW
+E>A\O7G
+}$B#
+p!=@G
+vZGW
+yXy^w
+[0Ja
+RQ!f
+>:D/
+s//CO
+((mdy<
+6>Bh
+L>~/m
+)yY<v
+{wd9z
+nFMx
+-l	^^
+0gI\
+^ZXP
+012(J
+XrJF
+1cJK
+iLJB
+gl06
+T3fI5,
+D2f$f
+/#Cxh
+M+ZJ
+Sf:'cf6f
+7'7=5
+wnnz
+\xi6
+aR)!A
+mj{|vw1O
+=E7E_
+K48(
+RKBC
+%(	~k_
+muD|
+vGaW!/,
+n*6'$
+ah0t
+ifsEQ
+,!D{
+8xMSS~SK{ga
+\6zQ
+^P'	
+>@Fo`t
+[A'J
+8"~Ta
+wEaP 
+$ )!
+S`2`%U23>
+xE&^
+iD)6
+(t~v
+VFC{
+zK=K
+YXKQfZ
+`DyL
+ ,Uz4
+[z|p
+pQX*
+ogGx,
+T{Ai
+)yy`
+f6Sw
+]xZ0
+|Zhl^
+ry@ 
+3,gB{
+RM<j
+-~ws
+oDxA
+k"/>j
+L _v
+e1=N
+*VX0%
+oG'=
+GH'F
+&<Z.
+_QE`
+Md1"
+v{SIO*
+mHzuu
+r r=
+FS-Z
+Vh6ZA
+0U0G@
+$uO@<
+5GS!
+!K~%a
+tHzQ2H5
+Q31!
+5^gq
+Tb.q8q&aT
+C{{'m
+k=#*
+Pg@:
+q>J:
+/1$a
+B&,S
+3w8P
+jxLq
+1>V7)
+jrd#>`F
+ld+t
+fDFH
+dKnd]@
+6ePJ
+Cmtm
+D8KUU
+t Lw
+5ZK#
+d^$vqJ<$
+lv.;
+"F^1
+>L>q
+?!?5
+D.~,j
+v&m)6
+JII>
++DT.
+q^HS
+ddI~
+mQiNb'
+Dqb}
+f|RO
+H`<2
+\_v}
+d	>V<
+L4jC
+&{F<
+\:#(
+k7`*
+`@L[p<
+38sFr
+}BoO`uG
+l`68
+j'vV
+L~(?
+D}l{
+F>}v
+QG,D
+ezWxG~
+7o{ "
+GsI^
+phCb
+<L8Ok
+:E 03
+)n;<q
+$oVm
+Ey-JL
+-9E1
+YZ\-!d
+EsIL2	!
+<!v2E
+p:G\s.v
+i~sE
+^H(>:
+@Q_+
+Q\	Fd
+}geUf
+uWW_U}
+%tKXHB
+06;Z
+Fnm4<
+VBH4
+MU_E
+i(B$
+i7':
+F*PW
+`C:H<
+e/e]
+)Fxtg
+_uf2
+P:YtY
+EL-2wC
+x0jO
+YC"c
+S>VyPy
+%X:E
+}HKi}{
+[>.S
+jWO=
+R	dX6
+^'b{s
+	@v@
+5Od1
++EJ2
+:zfflH
+:o9O
+G!EH
+$hg+k
+}A'6
+{ac'l
+*Xec
+w]|-_
++QB;RK
+tszz
+_g0W
+5wvQ
+RYvf
+6jMu
++f4.%
+D?5y	
+4Y*KE=
+0kCk{
+kW6aw
+>S,"
++5e(
+a6C6
+cv1t
+b[Ge)
+?vuw
+t@H&Y
+{-]A},WJ
+N'w-
+H:{d
+7VSP
+Gh8LA-
+NE7n
+DM[#
+v6*QY
+ju~U
+Cz=_
+HP2&
+Ya:SD$
+{t[O^T0
+S_4&KW
+>?-f
+)Us 
+*2\T
+ki_O
+!$* 
+d-1k
+m;T{
+)~62
+V\+]T
+BJo>
+z	~M
+JE1C
+vgGJ
+jt-E
+vi4:;
+'dxzv
+BWwQ
+HOwW(
+m(ae
+Q;+#
+> Tb.b3
+t!'<P}
+u,d+U
+pag8lT
+q6 23~
+Xob.7
+_B9C
+$uTq
+'	~5
+2l@9
+p->@
+r!w5
+I6\Z
+rc':
+b;\	qn
+.'>%
+g?:gD
+9=@b
+cN/P
+1ZU!
+5:!*
+V	=-
+F\*y\
+c;lK
+d7,7
+Vi6a;
+_zI_
+!0eCKh
+QDQZn/b
+CcmZ
+`;@f
+4YdZ
+!MFl
+-VVj
+LET"
+XuQ-
+'vTH
+AgD<
++=oZ#
+nrSJ
+'%Y~
+$hyB
+A_0q
+5yLJL^1Y
+RQ>'
+endstream
+endobj
+1460 0 obj
+<</Filter/FlateDecode/Length 227>>
+stream
+M{Wn;
+);(Ar
+Ox[S
+endstream
+endobj
+1461 0 obj
+<</Filter/FlateDecode/Length 84709/Length1 310812>>
+stream
+A}eYES
+>WY6
+W`<i
+?^vH
+[[gm
+v(?k
+LdWz
+bx	L
+Pm?U
+zS>l
+iY,3
+l,+d
+\Lb[
+75Nj
+jIN2'
+2(0@!
+%mXr
+i%mT
+^)\'
+dnWeK
+g+33
+TsG7K-aR@H
+R[NE
+ms9[gw
+ktHU
+rfUV
+k6;f7
+6[WGe
+jYmSYf
+xz)O/
+I]-f<
+pC9@
+js1.;
+4:(E
+A[#nu:K
+>-1Y
+/Iyr@s3
+764w
+e(e1
+ |D8
+^ <O8Dx
+A<Dx
+"\KXK
+B5a,
+PL(rE
+4B*!
+@8E8I
+wEV"
+vEV!
+&<Ex
+qjz?5
+CM?FM
+qELB
+6*r'
+."\H
+pB>!
+05AEP
+,#,%,!t
+	c	U
+j7j+_}
+ L'L#
+Bh&8
+lw#=(7
+BxrB
+2!{!
+Oloo_
+w<NX
+!R@Tw
+:tktB
+{MwT'
+/C<!
+]!lW
+`kNU
+GeiJ5
+U6MRJU
+y90v
+Zgr#
+5Lq*
+<6]*
+y<~'
+@Os~.
+co~/
+EJ5c
+|:\$
+KA^^n
+:sAj
+>*6. P
+969J
+'{T!l
+91: 
+CtiiihTQ
+1}Z^lo.
+7'GF
+0Y_p
+%|wNN@R
+/k%;
+R2ds3RR
+V6e5V
+twDH	
+89eHP
+Bx8$
+MENR
+FC@j
+`Yx?Uz7
+-S2&'
+Oiq~
+,Q*Ud|x_
+136.\
+T}'|a
+yBq	
+rsi7
+CW4:+/O
+$O*.Q
+ZYh|vbbv|
+lXqRH0
+aF1*
+s^zj
+(A&S
+zK~ZR
+5Fy~
+Rv]V
+=S/|hYi
+)**2
+sQSIXpjQ
+7)7)W
+=~x\v
+}	t[g
+>eZ+
+jGua
+5=ph
+aH]KC(a
+S)yJ+
+x*_g<
+T9$8
+@	>#c>[*
+flN-d
+oPyR
+e[.f
+7b2j%
+r>]UylZs
+YT|I
+e484
+#$bG
+wjS,
+/?^T
+ @N(*=
+Q{&l
+e ,O
+&$=|
+$,"B(
+T@/0
+KL$C U=W1
+AZV+
+Dc{]
+o@jKy
+PxRrZ
+V{3B
+{`K89z
+. 2P
+}t4Rz
+t")$9-
+(PxYb
+&{d_
+TZ:_
+3 ]~~&*
+N]t%\	
+VO<;
+kB:aXHZ
+"-f$h
+)#?7Q>22:
+2qZR
+qw66
+R*s%r
+XkVK
+}0uD
++eR[
+l) pR
++K`2
+L.9 
+k`"*d
+% hY](e.
+TQ@az
+w&-.
+(^^}
+1B j
+}w9Z
+9)P"
+\JGru
+g>-dS
+c/sy
+C[B"
+wg%M
+`GWO
+(n~hK
+|8sp
+DLv6wgaoaS
+NS~""
+r@/X
+}Ag]x
+z;2>
+0on6
+O^/k
+C<,'
+vb5{qEG@
+u)X6
+]^gU
+Mugy
+}~721
+Ae4^
+m983
+G kC)
+tar4
+45ZL
+l@4g-(
+-nyhkP$
+-9_]
+D;_j
+_G^a
+V$v<
+}ZoQ
+#J|{$
+zkK2
+^0z!f
+d39/
+X,^-u
+\VEW
+*bd;B
+\-z^
+i={r
+gt:$
+i*Mr
+X>wC
+N5EJ
+v N#j
+`AWk
+zgpk
+58B[
+{-u>
+}:Go
+<2}Z(
+zckv
+k2J_
+8.	\
+ z	e
+c/O5.
+Vo+NH
+0=)|X
+5q=J5
+5j&\Y
+yQoy
+BQCF
+l4E*
+X<uK
+e>&9
+%`=X
+`wwn}^
+KV!M
+bBNF
+e:>|J
+|n1,
+rM)2E+?m_
+lSTOJ6
+TJEo
+p,Aj17
+x7rg
+z@wR
+EMhl
+0yX]
+a_uu
+NWHP
+CNg>
+!+G|
+vS5G
++@M,
+X$$pr14
+yk*v_
+/~,u
+h|_;~
+4zbv
+8ES*
+B.WHd
+;}-1w
+tb7WY:
+i7{/nH
+j-.>
+P(0|
++je5
+Dm9O]QC-
+	{Q5
+!?oq
+	oBc
+c~{4X=
+j?k-
+P8<1
+@rXRu/:
+pDw8v
+h42G
+nRU;
+T_?]
+]N=0
+Ftr0
+/&2v
+zFQ+
+]A=F]
+fujJ
+1);4
+@YI)
+Lzcy;I
+"}Ce
+a@sO`^@
+#EH;
+xi#r
+S =[O
+YRag
+a|30
+XN"y:
+C/vg
+T=Y[
+'$crF]
+ AKu
+rN*5g
+mW^L
+x9S(dnE
+em5z
+S{Rm~wXd
+x X:
+\c%.
+q~2J
+G,FW
+'6Q'
+5_(=/
+:N+;
+%k'Y?
+n7i:
+	*d#
+z"\*
+	Akm
+GRDD0[
+G:)T
++G_<
+(tA?
+ti\C
+mx]e
+1=Gj^5!
+"G\y
+F5|#
+1hkZ
+7mHB(
+h,+i
+wPQI
+\T]2_
+hKp)
+Q+Z;!c"
+~F]Id
+J>^^CW
+Y?1%e
+v-u&W
+9!q&#
+'Yo@
+gk0l4
+{-,7
+f#e\
+f#Nd
+dI<"
+?2Rm
+9T\P
+2l@0
+Q;31
+s=afN\
+x+2z
+V3Ox
+	Mld=v\
+\bl-
+(%mA
+Zk0w=
+z~~]
+P[<$
+A(tM
+:b^_R
+\cM}A4
+J&1]
+&&jX)4
+vTd:
+[ r0*
+b`D(
+fCahf
+}8k?
+x" "w4
+.#c|H
+0mc}
+%u-z]S
+nu]-Wa
+(h,ljliF
++j'dYT[
+/}_p
+.}op
+eTJe
+"i-mC
+Bx6ja
+=mLK
+p<M	L
+zp\	
+9in4
+7<888,&2d
+lj}|
+QI">
+[SUx2
+IkT}
+^hAh
+MxJ*u$
+|39-
+Ylcn
+cU"r:
+=z(5
+U84gh
+-dy3c
+?bNo
+m]D&7
+]pt;B
+f/814>
+i}Xz
+bc\rm
+(t0N=
+'FFN
+@3kv
+>C]p
+	7,N|
+}j)]C~h
+t;]K
+q-g\
+jclg
+}qlF
+	x\A
+E&F;c
+Dg,Qt
+sS|[<9c
+I+e5
+QGYu
+]EW_Dj
+"o^^C
+iqNq^
+wmvms=
+LZ?i
+tMyp
++9Zr
+XiAiyieiuic
+-=Yz
+7N_;=2
+>VVPV^VYV]
+rQ]v
+rCQNyrN9
+Y;na
+*mWi
+Uz {
+(C~_
+=t3U
+x![K
+*/P/r
+;*=-
+k:&,r
+CYpGCv\
+kd3eqHzT
+5:wd
+bHw9
+LkHE
+.UiKn
+2zHY
+" "*
+ ""I
+(9.9
+xGS=
+m4}K
+h+8G
+ABwW
+r0bG
+3y.G
+~>W$
+`?_ 
+$}.,
+gD9[
+lQ%$
+u"LRs[
+0_2_b
+5_1_a
+]Xyss`
+BXHd
+`1,&
+`	,!
+b),%
+aY,+b1
+!~(J
+Gq:N
+xM<O
+f2d2S
+Kk<?
+*i+O
+(&c2
+Mp#i
+E6#	
+Kx	Z
+vFY^^V
+	sa1
+PWESB
+kdFhdFjdFidFkD
+J#2[#
+o4"s5"
+5"?kD
+idR52
+5"G4"G5"
++Dv(I9
+o"rB#rR#rJ#rZ#rF#rN#r^#rA#rQ#rI#rE#rU#rM#r]#rC#rK#r[#rG#rW
+4d,HC
+*D.+Dnz
+"Y$CH
+CFn#
+7%:R	
+1FN::
+,FV#
+2hl=
+n<jT
+iTg6
+{:C_o
+\=u;
+HSL"
+3Ho|	
+n8S8:
+8mT0*2P
+^c,f
+&,W>
+LV"0+0
+e`g`7k
+|TVe
+*X*X
+1X?X
+aEHj
+PoS1	=
+?K:P
+KT^v]
+q(Az|
+	!5.K
+s4.o
+6jD3
+$Rlv
+$`9Y
+Jl8K
+Uz(Z
+hKVQ
+h;VS
+WX-E;
+<j,0c
+%+Ii+V
+XiJ_de(m
+X}JG
+MP37Q
+lJFb
+4Li"
+Yba {
+rJ;e
+Tp*:
+%p-p
+x}7<
+S#OT#o
+LJR@I
+RI2Y 
+*!k.
+XN3F
+Mr[@1
+w{Cv
+-TmE
+bT[YT[
+H/x\9J
+u<-z
+)FmN
+4&'	*@i
+t)bsK
+2.ElnYB
+#nyJ
+i^8i
+(N,H
+( 9'
+ QQQL
+ ftf
+?&~n
+p61%1'
+$nH<
+g$/I
+)vJAJ
+Ix's
+%sL/
+^)bd
+H] u}H!
+" E@
+|H} 
+|Hc 
+ -|HK -
+!%@J
+	H' 
+|Hg 
+!>d(
+1>d,
+R K}
+Z k}
+M#dl
+dl:s
+H3h.
+!fO#
+qXir
+!oI,o
+Y,u!H
+inK>VY
+,b8[
+$?_J
+jNq\
+!f/F
+3;:,
+k2k`
++Vful
+z7J4
+G#T#
+-Yzd^t
+Hz2Ze
+KQJ5
+d>	2
+fABy
+.%{5
+Z^m/
+b(}Aa
+e!3K
+v1/Y
+1Zw;
+Of~w
+2\=J7R=(4
+z1t4
+RMK	-MAKU
+QmU;
+FuV]TW
+MuW=TO
+D5IMVS
+zDmP
+3uFg
+J:KW
+lM-d
+j3mT
+t-zS
+xT<&6
+,IZ2 
+P~$?
+\~!/
+"U_5P
+85^MP
+v5G=
+V| >
+,UYe
+**GUU
+OuA]T
+q:^'
+;z%K
+R<{v
+C6|=W
+D5Dg
+7^Uz
+2#4;4
+<UR/
+7J7\
+.PuuY]
+83!3
+<	e(
+Vv+[
+,O\+
+\+	S
+K(CMUSI
+umrLN
+Y^V(
+Vl;R(
+-nCUL
+L{&u
+j!5c
+Lcu*s|
+,aeG
+7*/O
+Y]QU
+**Ke
+4U6-
+U{a!K
+lt6R
+D]7/
+2+`t
+U=UO
+k*ti:ti
+5qR8
+y=Y_6
+7+2~
+y:oM
+FzXnX
+YZ\G9
+hg45v
+9t={
+hxi]2
+6qF`
+[hx,
+SJc_
+z&4M-x
+{}u_
+v{75
+o=Q-R
+2>{*
+nv7jj
+,Aj	RkAj
+}]G	
+7CYo
+<i26
+m29C
+0pa<
+lLGdc:
+;26=
+M/dlz;
+WX>\
+128r
+*zv$z
+H-,K
+m54jUM
+r2{o
+B6 &,!
+T|7&
+ VBn
+|>>M
+v&/V
+qjU5Am
+Aq<Q
+E$vP
+b?l?I6F
+Ex~.
+k\<'
+>g?G1
+VDY<o
+U09w(:t
+Vp6l
+}Jh*
+mV}jl5
+ZXIV
+djeu
+ea'X
+ea7X
+=wo`/
+XH{1H;
+HxYHxyHx
+Hx%Hx
+Hx<$
+6Hx=Hx
+d:t2
+TR]j
+9Cj[
+j	Zs
+zkiZ
+~R?g
+(oT6j
+`t3z
+xWCWSWkW[W
+|`.p:p
+]q: 
+\[tz
+Dl:pd
+3,k)u
+I2}R$}R8=
+	^3=
+ }*<
+Q:bbTL
+t93d
+<`>P
+Ph#C
+p.p>p2p
+Ph:C
+A)9(%
+I}j8
+K}*UjN
+w&8O8
+Lwf8O93
+.8Tb
+6*W9;
+muVp
+2$/V
+\6j8
+c/e|
+RZAo
+*0TA
+XT$P
+[XMV
+TS5)F
+ZV-KE
+jErkwjw
+@c y
+,+KAV
+jP	V
+l![HM
+l;ub;
+\-8o
+uOs?C%
+7<_z
+7=_y
+='<'h
+CGYq
+/c|T
+<R(Vx$
+tQz*)J
+2[yNY
+,UV(o(
+EX+UUkq)K
+.SWE,
+6`]`=`}`
+`C`#`
+v`c`
+`S`3`s
+,`6p
+HK|t
+buXxN
+p*_&VP
+9#v)
+Y"vsq
+8C$N
+PAhQhq
+BKB/
+l.5_1
+ET|WT|wT|OT|oT
+tPz()Q
+qU*`
+JZ7X
+$V,8'8
+`>aN4'
+ZTTD%
+5616
+ZkMbHb
+hn4/
+j4*:-
+hBt^41
+;":":2
+j4$:*::
+hhtLtlt\4,:>:!:1
+G7D7F
+hF43
+pxxR8"<9<
+Yxy8=
+pyxs
+~'|,|<|
+m-|9
+Gvf63:
+?%o&
+?EhW
+5ois<y.9
+0(8<8:
+@v$;
+U2"c2!k
+0r0y
+"O#G
+r<y.9
+.M+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+L+gz
+`Z0-
+`Z0-
+`Z0-
+`Z0-
+`Z0-
+`Z0-
+`Z0-
+`Z0-
+`Z0-
+-d+Y%C2!k
+dwrO
+(r(y
+ O&O!O%G
+r2k>
+!+=an
+J^H.$
+^oNohYb
+-maK[
+-maK[
+svuS
+=RL^N
+/z/{
+yoxo
+On>z
+{r+Vu|
+OZ}/
+ny@s
+/m~5
+U{rn>
+x3#d
+bGHs
+84#d
+h4#d%
+JO;BVz
+mGHs
+3BVF
+!k9;B
+K=/N
+Xuy0
+Yuy8
+dV]>
+hV]>
+$-I5
+s~?~
+%iMB
+z/x?
+N	Y&;
+r y y09
+'O O"G
+r,y&y
+.MkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkLkgz
+`Z0-
+`Z0-
+`Z0-
+`Z0-
+`Z0-
+`Z0-
+`Z0-
+`Z0-
+`Z0-
+[N~w
+Go;c
+19/Ye
+*r>y5
+0yMr
+\J.#
+;+7!wA
+/t,t-
+SXPXTXRH
+xJqt
+x{qU
+|QyZyfyNyAyQyI9-
+,KyM
+d/r/
+#!FB
+#!FB
+#!FB
+#!FB
+#!FB
+'1Nb
+'1Nb
+$r2y!y
+y1y	9
+J^JN#
+A^F^NN'g
+O^M. 
+F.'o&S
+ o#W
+hd6?&
+BN%/%
+ /#/'
+)Y'o!o%W
+t#M7
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+n$t#
+r*y)9
+*r>y5
+\D^O
+H.&o"
+Nr5y
+\G>D
+n$t#
+n$t#
+n$t#
+DD'|
+E6Z^
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+&{wZ
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+3;fv
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+.+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
+6*lT
++6*lT
+sz^/
+kz]o
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+n+6jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+sz^/
+kz]o
+l4~0
+GS_.=~}
+endstream
+endobj
+1462 0 obj
+[ 0[ 507]  3[ 226 606]  17[ 561]  24[ 630]  28[ 488]  38[ 459 637]  44[ 631]  47[ 267]  62[ 423]  68[ 874 659]  75[ 676]  87[ 532]  90[ 563]  94[ 473]  100[ 495]  104[ 653]  115[ 591 906]  258[ 494]  271[ 537 418]  282[ 537]  286[ 503]  296[ 316]  336[ 474]  346[ 537]  349[ 246]  361[ 255]  364[ 480]  367[ 246]  373[ 813 537]  381[ 538]  393[ 537]  395[ 537 355]  400[ 399]  410[ 347]  437[ 537]  448[ 473 745]  455[ 474]  853[ 258]  855[ 276]  876[ 430]  884[ 498]  894[ 312 312] ] 
+endobj
+1463 0 obj
+[ 226 0 0 0 0 0 0 0 312 312 0 0 258 0 0 430 0 0 0 0 0 0 0 0 0 0 276 0 0 0 0 0 0 606 561 0 630 488 459 637 631 267 0 0 423 874 659 676 532 0 563 473 495 653 591 906 0 0 0 0 0 0 0 0 0 494 537 418 537 503 316 474 537 246 255 480 246 813 537 538 537 537 355 399 347 537 473 745 0 474] 
+endobj
+1464 0 obj
+<</Filter/FlateDecode/Length 226>>
+stream
+pl%3,
+M{Wn;
+&8|^z
+pv?<
+endstream
+endobj
+1465 0 obj
+<</Filter/FlateDecode/Length 6033/Length1 11088>>
+stream
+H&/@
+jmwW
+bxwzf
+Xa#B
+^!c 
+^/}6
+0{AVfFzZjJ
+*u36i.
+7t!|{
+BjNw7I*
+$m%a
+f5Cn
+e*it
+jB)c
+%5Fn
+%h@\
+ZRBKD
+W2|Iy
+-c%?
+ecar
+{V?vD?
+[)}F'
+hO_l
+-\KG
+iQO:
+@KgC
+J[T}
+m'=w
+qh%=
+q(!=
+o:U^_^O
+2!9Qn
+pRNU
+j!3r
+*a)l
+bn)W
+8;w57
+0&<$<)
+3PK@
+_ha6
+(?A>
+\1wB
+xyzi
+PW;QK
+A:,;
+zKy}}
+cD0p|
+!&F'b
+ryaan.'/4
+&yaJ
+2%Kya
+}Z5Mubu"
+$19-u
+.I\\ 
+'H1,
+"7ON
+.%95-
+{v{Ce~jb
+2_8v
+*<9U
+ZCLFq
+-,4&
+BJKM
+s(Eg
+xsCC
+^JO$[n
+eUim
+_kp,T
+'/rv
+okp<
+PPjW
+J`HqM
+BC}}
+VeXj
+bGC0
+:<<l
+biA)Vw
+tg@q
+q{z<h
+b=0B
+	)^\oA
+_ZR=J
+fJn%Z
+{QJ1
+OaVW
+Q/cz=,>
+ZE3#1
+BLk4;
+Kc&i
+E+8w
+z5^e
+b|~v6
+`?Ne0
+9?iTC
+endstream
+endobj
+1466 0 obj
+[ 0[ 600]  120[ 460] ] 
+endobj
+1467 0 obj
+[ 278] 
+endobj
+1468 0 obj
+<</Filter/FlateDecode/Length 13448/Length1 52484>>
+stream
+dxL o
+12	v
+z[{u
+,:E`
+D]lH
+Z`)l
+O;/7
+SYQ^VZR\TX
+Te,j<_G
+P99Gn
+-8(5
+qG]`
+jHY)
+oA#6
+Rf3a
+g -M
+#	xqN
+W'Mb.
+\T^:&
+??_q^
+srN#
+r0{Z;
+iR^+
+Lk@1
+i<G,
+=lvj
+Ur1K
+VWPk
+,c{IfA
+a)j0
+b4Gb
+3(wb
+qt0/
+Rw91
+rAl(
+"nE<
+Q	=9h
+Q>\i
+\&TA!
+@FlF
+"}~ 
+JHsQ.
+q/fY
+LI!}/
+'H_/
+`4spRu4?
+kcC|J
+AK )	
+KUz#
+NF'l
+oH:c
+,M'Y
+7Y>W
+Vi*.
+>cuz
+C{Ck
+*a}MS
+Q:HMFt
+&{b"	
+CFGVF>drF
+aH")
+=2+r
+3p>C
+Nr/9L
+;D &b
+1202
+ox#I&'
+VR@>
+GpWL
+A'3`
+0}J1
+B)_	
+GA/V
+fE' 
+Iv5c
+.5%-
+g?Ha
+vOArRr
+/Z2r
+*xbj~
+M:f}
+eZ&	M
+Pl]>
+=hw$
+[l-D!
+h2Y,V
+8m+1
+F^/--
+Ys<e
+$%O-!
+H+Bzz0s|
+qm0l
+RRl6
+1z\<
+=<fEO
+[JZj
+hU\eRf
+T 6tb
+tz<}
+yh$O
+E(N(v-
+VL&:?z
+n9vvz
+c=Fn
+a.W1
+"\hn
+fS]}
+3p:S
+xQUmm
+u$85,E
+9YY9
+*GRK
++V-\
+277W:zX:
+kyEEyw
+_H[Xz&
+{yyET
+|ry>
+D(W2K
+6[rb6
+$^@:Njs
+SRXPE
+-9V 
+N++M
+]>(b9
+jvw6
+8yN~
+q}S?
+T^qq
+g G8
+$L|F
+v=;Yh_
+#F5b
+i@J'
+uxab
+R$)#
+A+KcT	
+MwLZCE\[
+L+g3
+HMZS
+sWok
+pm-Q-W
+z>^;
+xG;vq
+CUZ%
+`L|o-
+{)Sst
+4y ,
+$4Ujj"
+4tQX
+}2wm
+p=oe
+	+ucE
+$U(1
+,g/	
+03(4vD
+MZxGe
+-gYCT
+drcI
+>9]H
+Ln4;3
+`%Bi)
+AWU&]
+ItS'2
+Xj*5
+Yyh)
+9u.SL'y
+`^.-
+yGF "
+k,zF
+jtFx
+fFx6<
+lFOF
+OF?	
+endstream
+endobj
+1469 0 obj
+[ 226 0 0 0 0 0 682 221 303 303 0 0 250 306 252 386 0 507 0 0 0 0 0 0 0 0 268 0 0 0 0 0 0 579 544 533 615 488 459 631 623 252 0 0 420 855 646 662 517 673 543 459 487 642 567 890 0 0 0 0 0 0 0 0 0 479 525 423 525 498 305 471 525 230 239 455 230 799 525 527 525 525 349 391 335 525 452 715 433 453] 
+endobj
+1470 0 obj
+<</Filter/FlateDecode/Length 94832/Length1 327532>>
+stream
+B1tB/
+;3sf
+z,NGY1
+Oi!WQ
+UJ3m
+T<Y>$
+C}	u
+4>cu3
+PNkj)
+.*?o
++eR/
+)=Rz
+x\<a
+o,CZ
+e`9O
+Qn&C
+h7 .
+q7x1
+z7x)
+q_S0W,
+ros`,
+Y8bxA~^
+4p@v
+gtIO
+Y	Ge+G
+($RSQ
+pEV;
++'y}z%*5
+._Wg
+@5_|
+0|eNoM
+fqx5
+	=-w
+lPWG~M^
+>*vx
+Fgau
+>+_(
+{Q6L
+!hqH
+hni)
+!BX 
+u!0y
+\ctd4[
+nc,1p
+1^s]\
+&k;|Z
+g(1K
+JLQb
+JtW"C	
+QJD*
+U"D	
+&%t%4%
+5%^U
+%%^T
+r%.S
+R%.Q
+JlRb
+SrAK
+"N-dZ
+LuLg
+qL%L
+6LqL
+ag4S
+ha:l
+_Lo3
+KL/2
+=Lw3
+AML>
+yW3]
+?~5(
+L9LC
+(ubrr
+dcJfj
+6Lq\!
+xVyVoY
+X%"V
+{VlY
+jOLuf
+z<[J=
+WmMm
+]Z`pN
+DgzAL
+#4ON
+-makW=
+/p:0
+4`00
+`&-i*
+Q7J{	
+HME)l0
+>Zj.
+0j<"j\j
+:n$.D
+A[h+~
+{h'5
+ez]DA
+1iQ;
+h-44>
+4=^y
+V;s&
+%.%1!%6
+4wHj
+6VSD
+%4.6
+js<u
+bt'gz
+PNNN
+n^Zbb
+~*,*
+I`^w 
+69S;
+Q:<;.<k
+=.	9]
+49Zr
+gU]8q
+NkR\t|
+=#YvB
+Y2rX%s
+F~:o
+z^E<
+9Kr9
+|9BF"j
+bv	\
+E=:*
+r@pP"y
+U~"K
+l;Aj
+yUF;K
+H>9*
+dB(Gt
+Zn]R8%
+ zD.R
+^^!!
+0n{X
+Dx3	d?
+$9g?bx
+jkjR
+'I>3W
+:O*J
+"R	_
+jZ@JZ@JZ$
+5RM/
+2A%S
+XH1eb
+n~P#
+36xu
+A_c@
+aJaKJaKJ
+tXE."
+`nDx
+#s9{+b
+hYYW
+8GO 
+D#J*"9
+DMO,
+JH8Cz
+6Zmt
+}>a:	
+xj>1
+(lOS&
+Z rU#7
+0qPF,
+89>>
+ g@E64
+Q]GV
+juty
+.n-Fb!&
+h[ep
+RdNc
+~]D;K5
+HGR:u
+H Pa
+0}2K
+[FAu6
+C'xu
+Zhs$_
+Ph*n
+ojyK
+GhJ%a
+^,1+,R/
+$DY<P
+.1Ta	
+n(h8
+P_f6
+vPM!_
+2gZab
+L(fu
+Hy_U@
+yDV5
+gK{_
+?CTt7L
+TT<SNW
+(IR$+
+Ly_9
+~?KX
+,v5b
+ZPEQ
+G_]?q
+,<Pn
++eO&
+d;sECp
+_KV\
+[:v>
+4cQht'
+R6fG
+sm+S
+d\:(
+|s{n{o
+3eS)
++B!>8K
+7NUN
+A1-*
+1o0!
+7.BH{
+eGh5 K?
+SK	'
+YBN_
+)F+"
+-{i;%
+u$;h
+D4j$H
++^z8
+34?0
+Ez]]
+9M^n
+Ie!M
+O={K
+Vu3q
+;{&5
+Z`|\
+lZ^7
+H6{$
+jl+}Ef(
+VjOP
+O+OA
+fGPr !d0
+d*<]
+i FO
+mwvxp
+z|	}
+kjFo_
+t(e0;
+Ky0A
+S]KD
+L|#A
+zq?s?C=
+<ZcuZY
+#k#sy
+H74!
+?)CVkf+D
+9U7.
+4~pM
+a{s7
+k/1K
+stc"(
+^fDJ
+%/d/
+/Y90
+@Gq^
+K239'o
+cb'o
+_+_ydr
+@mGm
+Ll;9
+&Ko.5
+uQF^+
+yp|o
+_r\M
+=QVa
++lW(
+EO<{
+m3!8
+2`i:
+	:t;
+moA`
+l2t,E~?
+o+{0+
+h,(5
+z [s$q
+y[e'wK
+v-{/
+XKPk
+	B]g9)J
+QlT<
+4<yt
+&:4z>Z
+Qd#kT
+>=8m>
+?Qoz
+y_>[
++^Ro0,/
+OT*Q
+*+)n
+"tTTl
+SbLTO
+n[Q?9
+Y&KX
+#+icJ
+]}Mb
+Kb~1m0rl{
+zJ{+
+M!!i
+u{OlN
+z	<i
+I0Ct
+\bz`
+	(j!f
+vj<3p
+^ .#
+5l#& 
+o|br
+%;vIV
+3kvI^
+d9:~
+Hb$n
+{J)KJK
+uboF{
+U-5B
+g%/F
+WS/t-
+?1^pFK
+s!n0n
+#kgM
+`mPg
+S'8o
+m/]1
+_B,o1A$$
+{CD*
+k-Y5u
+xF5Z
+*jxj{
+`E@x4
+<|s,
+4*tf
+k1qm
+*GUU
+gYcC
+"LEO
+_KJ 
+RpeCob
+]54R x
+q'iC
+*'%3
+0k1N}
+*1N"M
+b2f`
+O|29
+]b.(
+xvI]
+fyS&
+*v2 fx
+`pF.
+8c;&
+$ll 
+[wHj`b
+6!h"bQ
+G>#u
+0Q#n!~
+Jn=U
+'+Wq
+brG}	
+t)? 9
+ R>RC
+(sT,[
+	L8}
+KXzY
+raZu
+ymAS
+Aka!_
+bsve
+ymU_
+H \w
+quWR
+q`PDex
+N|fR
+;!B@
+1RFe
+ToOw
+ZJ32
+EcR3z
+f4zM
+!>*C
+DeD2
+5)V^
+Atg&
+WF?p|
+:l0jo
+K^~H
+21W|
+MJr9
+\	YQ
+!!^ol~M=
+`$&P.
+e6}n%
+,ki*%
+/++]
+!(Ka
+z"3'9
+h^^DP
+m?~1
+ZgM5
+~}-ku
+os,3t
+Y<Y>
++/5V
+zpwGM
+V.N8S
+Mu=][
+*oiOs
+[lf0
+<beL
+-&{NSi
+<gin^
+h_ih
+ZF2;
+PQD.
+MksK
+Xq|i
+:nK>
+1]ST3tN
+}ukq
+zO[0?
+pQMx
+$}E&
+#X<1
+o&s#
+H%[*
+Ze1J
+D&8&
+q?&N
+n9=IRfV
+=	}'jB
+~ouF
+{#e_
+sXR=
+G63959
+T(o9
+C]&r
+CnoPbM
+EQ>*Cu
+4]S04R<
+;rMR
+-=Vy
+RXj/=rlp
+?WUTU
+I(UW	
+&mI];"
+vfM$I
++l]W
+z5Z<
+ad<o
+@A}%
+8s|T
+yz>;
+,~q(
+>y"J
+WK;?
+ j~:
+[Jjk|
+vA?o
+U+KBS'
+@5RP
+)wB&
+O54iP
+W84c
+T6-+~A
+2/`s
+P 0!
+sy8/O
+<oQ'
+eN?NBw
+XXhxX
+76Gv|
+X	M|q
+F\K}1
+W=0F.
+W=-N
+mOs=
+W\ -HAaP
+wMG^U
+.UZA
+V^`x
+TEpN
+YO	a
+UhA1
+ng%W
+VYUyE
+yv4) 
+oyBa_E5|
+x;S.
+)i8c@
+-}oY
+v0A";
+O,=o
+u=lE
+"U}D
+ixdU
+5:ka
+UA(/
+A,y{
+#y]	OG!4B
+C>IJ
+I*5D
+4Hym
+Qi0d
+*#gu
+SWBl?
+6J>L
+he|Gx
+JWR~h
+bz_>B9
+V+-|
+@Z>$e
+4lBo
+z_3-
+#c$GFl
+<Jsm
+,h@dc
+PiU)
+ek+p
+-`#g
+V#{E
+C~wX
+.iAi
+r%OS
+	1F]
+aB-lJ
+p 4{
+JF!Y
+-0,X7c
+@xy!
++XQh.
+0f=L
+eqwc
+=n&]HH
+CZE[V
+o%ERueq
+TZ-U
+0K*Z\e/
+"xVZ1
+|aai
+^S:oay
+WYQc
+ZTb'
+Q-)V
+0}au
+no~W
+w~_ 
+n~gp
+@&-$
+0	S-
+^|PxJ
+f1C|R
+A6pp
+ARDEr
+no/,
+k"sBd
+F{{{
+kdcs
+D(\b
+'~..n
+btwT
+:j40
+2l4Q
+zx?+
+q4V ZLZjbq
+aw0aF
+NTr1
+7$oA
+HMZ).
+{a!&
+Lzb2
+:jfQ
+|z([
+BRBr
+q-zj
+kv1+-
+HG=6
+cWxT
+2rDS
+y$Ov
+-Fxp+	D
+Kr=l~k$
+w@w@w
+WWW7\
+4{j 6
+{Uj=
+Z&4x}
+6t`9
+VBS\`
+g(=A
+l%? 5
+5`M#
+*,#+
+R\.)
+ 9FN
+?@~L.
+{I)D
+Y~3YB
+q3b/"
+&	q*b
+hCLFLG
+7 nB
+#.Cl@\
+7 nA
+J8'4
+"V?V
+pVe}
+te}-
+up"}
+F.(4
+@~@z	
+4[4;5
+Xol3v
+O-&K
+%`9m
+>LLJ,KlH
+7!<a
+/y_r
+/u_j
+/m_Z
+/}_z
+0Y79y
+R/{^
+"sH1
+oWtp
+d.)#v
+sy^]
+O|Oo
+'vp;
+t ~g
+CU~!K9
+	IJ=
+Ze<|
+UOo/
+]";z
+<Dm]B
+}\R]
+Kj$/
+	Ut*:/
+9=#)
+go@O
++d63
+QfDWf
+2+Fdv
+e~L%
+bzY^
+l![`V
+ba9H
+-Gcq9V
+)XZN
+cY9C
++X_^
+Ln&l
+Vt+bK
+`w0~
+NWB	
+zuA]
+[#2"q
+@$g$
+eaH+
+l-[C.
+d7(({
+0()G
+[(+'
+\G~C-
+_xUn#
+Q>"c|D
+>"3|D~
+04Z#2A#2
+Y>"?
+>"k|D
+3>"g}D
+l3U0
+G@J\
+ *\4\
+TFj#
+{:CO
+Tg/je
+_`!,
+(el1
+EQIT
+UDUQM
+]|*z
+81^|+&
+9q^\
+%qY\
+TqU\
+`}du
+\t.9
+pL8M86
+-<"<2<*<:<&<6<.<>
+mxBxbxRxrxJ\
+Ni~;
+RAZ{5m
+;RF{g
+JbtI
+Q_ .
+TNj'
+:qNZ'
+dt29
+,NV'
+f-YK(
+)080
+lV207
+lu0>
+.X6X
+Lff3
+ff7s
+\fn3
+w~LB
+;?-AB
+t,=K
+p&=_3
+X"dc
+}	yh
++H^\[
+/EXx
+"4.A
+`itl=
+>,'^
+y'6\ /#
+H6"S
+iy%\@H
+e#VR
+ekbTO
++HicV
+7YaJ
+oE)m
+#YuJG
+TTPP
+a6,$
+Z6f?h
+YZ6e?i
+F<N#
+;mLy
+qm_<;
+sJ;e
+yA:2,
+)}M7
+^xI3
+T9)'
+7x"O
+5@}8
+TbB-
+$;*-
+5zu1]
+nIahA
+cE(B-
+YU6J
+i.Js)
+TnOsT
+"6UPQ
+)-N6
+~\UT
+WU==T
+Oi}b
+( 9'
+ QQQL
+EBBBVBqB
+<#yI
+ 8^A
+< y>$
+ u|H
+}H= 
+|Hs 
+ m|H[ m
+Y	d%
+V [}
+Vk"Z
+58CV
+u:Mg
+meY5
+y%78
+fvtX
+c=@g
+KsNF	
++Vful
+C-	d
+u*kk
++Xw2o
+KCyf
+Fy*}
+d t]
+bvmY
+wmFu
+YKAw
+HhhLh
+Qhfh
+34]O
+:+ts
+BwQ0tw
+AdF(}@
+pWbx
+<_iw
+z*t t0t(t8t$t4
+:94%tchjhZ
+PayW
+zZ=c
+\YMV
+5dMYK
+yL>+
+tE]Ig
+tu]C
+wyL+
+cI:L
+Ny/z/
+OqA\
+D9IN
+X~"?
+syQ^
+X5QMU3
+JkmkG
+Fy$Fy
+H|,>
+J*KUV
+	:Q'
+FGrQ
+$&3&E
+L!QE
+b+9FM`
+c(G@9
+ROK9<1
+SoDN}
+2qBY
+1eFhvh6
+y(Zk|t
+X?H[:<
+SYAV
+l!K(C
+PoP6
+`oQ-
+2J`k
+S!{8
+Pk}V
+]/7P&Go
+mk5t
+bxjj
+J!S+
+f,S-
+4V3*
+)kBfjf
+,I\+K
+RYS+
+0u`%&
++s#~&
+oE$2A
+1oCJ
+!S2G
+.y	[
+4E|+
+$ytX
+r1&5U?
+^h/d[
+~!fs	
+Za)5W
+u<ldO
+gieY
+g2nT^
+SX2oe
+clpx
+Oy.%{
+UF8w
+,`+g
+]l7%ew
+4I~*?
+:SCg
+M*AOV
+u'G:
+n<[W
+jYAVb
+j|^O
+:u5K
+GY,,
+Uv*8
+5pF:#
+x*v&9
+_gtk
+:kxi}nxi}exi}cxi}kxi}gxi
+:oxi]0
+YLlr:
+c'#ROA
+?z{-V
+%H-Aj-Hm
+;8*"
+xm)a]
+;W<?x{
+^Ex{u8
+<i26
+m29C
+0pa<
+lLGdc:
+;26=
+M/dlz;
+WX>\
+128r
+*zv,z
+H-,K
+M54jUM
+(2*x
+ln~{
+&$#'
+?x?n9
+\#R}%
+Hu{p
+Hugp
+3uSZ
+dY"{
+W4Qfw
+y.jG
+Y4_a
+~W_Q
+*%|Yh
+Keyl
+m-Evq
+kHk3
+ZR\o
+ (	1
+O@1@
+9";L4
+1d,1
+`1X	
+wB?0
+q~tNS
+fvsje
+[Rk;
+LF9oE9SP
+.h9Eh;==
+E?{(p
+-wOp
+Vn@[i
+3h2v"
+\!dn
+ sk sk!s/B
+i/	i
+\sp]
+4-4M}
+C'Bb&
+jjIZcy
+Vk/k
+!=Q/
+8-.>.
+N\R\
+E''M
+;#vg
+nN6p4p
+{<p	p)p&p
+a)UR6
+H-C-C]
+M;h/})
+SG'M
+4h2i
+bg"v&bg"v&bg"v
+>5DP
+	Mg$jq$Z
+tF*M'
+*}jiT
+Q}jiT
+0	<,A-
+|}QNjF)
+DhgnB
+zg=y
+(EO	
+9eIDI
+&TdJ
+ d;+
+Ly#ZF
+.my7a
+<[y?
+!dH>
+L-Bm/x
+T`:0
+] Cr
+{(.h
+UyUrxu^
+&|!_HM
+f|	_B
+#zGM
+~&K5
+!g!L
+(m\!
+N<~\
+mKHL(G;
+j	lw
+)l&{
+VGHYS
+`>p"p
+p2p*p
+L5|=|
+F-|c|c
+z`3`s`
+`-`m`
+#e,i
+-+W;
+GNf+
+or4Gw
+t<N1
+ItJ9
+Twj8
+gF97:
+X<1>1!
+D"O,
+IpJ:
+31E=
+XxqxI
+[OY+
+:$oW
+swr36
+c'1k
+oCgl
+YCeq
+?vq;
+RA;d[
+Hha$
+.c_i
+ZTTD$
+D4xC
+ZkRC
+`N07
+`lpj0
+`xpB0"81
+Z>&&~
+|?x9
+7Ism
+l>1^
+Ap?x
+Yp"<
+Ap?x
+p$<	
+`?7j
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+	N'8
+f7_]
+v~z?
+|Fd#?
+mjq2
+MliS
+c~`f
+:?5_
+w5#y
+ly`k
+vx_^
++SC*m
+E?bF
+1;B}
+Ygog
+.vcw
+V6#d
+u7#d~
+v3#d
+G~>B
+N0#d~
+N5#d
+oFH3
+m6#d
+Q4#d>N
+Yuy'V]
+r7V]
+Yu9b
+=Xuy7V]
+Yuy_V]
+`V]>
+PV]>
+SXuy,
+~nto
+Jxox
+9N!*DE
+)p,<
+~NT;
+^vgm
+&N7q
+&N7q
+&N7q
+&N7q
+&N7q
+&N7q
+&N7q
+&N7q
+&N7q
+;tZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZpZ
+;tZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZ
+XNO8
+,kV~9
+wF9c
+P.t)
+iquqmq]
+R\ZY
+O/O,
+*/U^
+neSeseK
+zqufuvu~uauq5
+)p,<
+l8	~
+OB<	
+OB<	
+OB<	
+OB<	
+>x?|
+Rd)E
+Rd)Ef
+h0V4
+yw;;m[
+C7,;
+Hh#3
+Mp1\
+HZm$
+*x'\
+i	s%,
+&l4a
+&l4a
+&l4a
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+%6Jl
+p|RO
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+56jl
+sz^/
+kz]o
+56jl
+56jl
+56jl
+562?l
+[==[
+g~mv
+~gzm
+endstream
+endobj
+1471 0 obj
+[ 600] 
+endobj
+1472 0 obj
+<</Filter/FlateDecode/Length 21152/Length1 52488>>
+stream
+LTT0M
+f[Yf
+uqD\
+:dTWUL
+MU5;
+N&J{
+DZA[
+C]-j
+s1O$
+vSC_
+\S50
+MXy%(
+KA=/T+
+T+E?
+q^{Q'x
+^z.m
+6.b?y
+A7S&f
+FWg7
++ Fa
+q9x/E5	
+g-(/eK>A
+`%RO{
+;P+g
+y 7y
+V*HN
+y t!
+_b18
+eI-=
+\Yw{
+TZv.HW
+B+i)
+hq-n
+3[M;
+uRcyG
+`5neyr^^Y
+4CIn
+U7W,
+W{9J
+-|0[
+:oM+
+u;p;
+p_vp0}
+Q3,s
+\!5(,
+W^D[_
+Ds	_
+-&o-y
+=XgG
+!|^D
+h,tF
+Fd(Yx
+kzZjJ
+ctTd
+%<,4$8
+|G~UPV&
+Y%Dl
+	v{YV
+B[]I
+Kvur
++)u`O92
+Q1h[Q6 
+MKh w
+Q4fR
+_J$h
+wvj4
+ly!u
+IuuA
+*b0z
+x'JU
+q)T6
+%dJa
+Zy*;
+o(_bsCx
+[6I+
+PS-Y+
+in@.`
+bUCb
+].WO
+XrWl
+,MGI:r
+< </
+ao4#
+,h$y
+"Q4n
+]jG6
+/kW?
+^XPo
+63}m4o
+zZZXRZ
+?]}F
+R3Xq
+o(PVe
+WeAq
+QZ9	
+|;ea
+XA-m
+N0T9,
+h}'m
+,bp~9
+ky;7
+{xTl
+/MB{
+s\,b@
+~r o
+7k=h9
+@I+8
+h4Ui
+RPg8
+v:j@
+w1l<
+1[WJ
+EwT(
+JQ$^L
+"Ed;
+4c7?
+'v~*
+sxxR
+}dap
+lRys/
+8<.)N
+Vwpb
+qIiS
+1Q6M
+v)>h>
+NR||R
+2ly+1!>iS$O
+c2n[
+d{t"
+w93j
+)G=e4
+1zLtl
+|\|l
+e7n6<<
+<[oy
+$&4o
+AM 2m
+-gNH
+"5?s
+Cv$_J
+Zg|3
+X$;	;;
+<:\i_
+t5]MW
+t5]MW
+t5]MW
+t5]MW
+t5]MW
+t5]MW
+t5]M
+vZ"Z
+eC+m
+Jkd|Jg;m
+;~?4
+`};f
+zzm]
+G"^FA{>
+qma5k>
+;C '
+9h#!Y
+o#u	G
+1bI	
+2P3!(
+W{kM_
+y+]>
+Qu>W0|
+'X+Z
+T{|5
+tgp/
+.Q(J
+#.k<{}`
+5r{@
+8`AtE
+\WDG
+fYq^
+YRZ<
+a^_P
+3whIinY
+_AaA
+9fINiyA
+R,fkw}~.B
+_^P\$
+ED~pYn
+}tq[or
+o1^j
+aL|"/
+0'q0
+K1pO
+T)IJ
+=DO*
+tTz(
+]l>[
+cyr}
+:2>9
+y}Jt
+'%d(
+mn[/u
+?z,]y
+9d!YJV
+as;Jz
+ms[^
+J?9:
+v5nzo
+IDd 
+tQ.V.Q:
+0&c?
+A3iw
+z8Xn
+KyW~
+j-IK
+X=E7
+X>+d%
+_k7i
+;?r~
+%zW}
+F_O2
+"8E,
+1vL)
+-xk~9
+N=UO
+?c\o
+!>Etbd
+iOhOik
+1n4\
+ScbOb
+H&N8a
+#W9W
+H?Dz
+>8Kg
+^_I\2
+CJ&G
+DZ&D
+le61
+4slpl q
+^#~Vz
+d[7+*e
++?\/
+m(/?
+} "y
+@"X^
+[G|K'
+G@?R
+pj%`
+r'9S
+10G^(/
+t)]I
+0=NO
+%QIU:)
+,UV*
+/;v8
+rPXE>
+SLFLw
+3 f`
+1CcF
+k. 3
+Dd&"3
+"r/"
+,Gd9"
+$"O"
+)DV!
+Fd5"
+Gd="
+9D6!
+M!bm
+1.jB
+F41~
+8SH+
+tB:!
+tCz =
+r	r	r	2
+CF #
+LB&!
+|RPo=
+P/8Jp
+P/8Jp
+P/8Jp
+@j 5
+CvAvAL
+h\fgf
+ /,p%
+mkNF
+"dLT
+\	GX}
+(%T'
+J[;L_
+FmQ{
+?[VM8
+endstream
+endobj
+1473 0 obj
+<</Filter/FlateDecode/Length 226>>
+stream
+qFJP
+endstream
+endobj
+1474 0 obj
+<</Filter/FlateDecode/Length 6918/Length1 14180>>
+stream
++imm,i
+Ik8i
+` /?
+"tUfH
+&1c<ct
+"//f
+5hsZ%:tEr
+(+@<ip)T
+.>93
+/).*,
+]}q^
+-f;^
+." q
+p!7t
+1ibf
+&f^>P
+kZXca
+cggav*D
+}QNh
+Q.HH
+zag7
+h:lz
+.	)-
+^n'7
+j>`~
+b(5B
+ G~#
+r .e
+g.)_
+fiBbYedaunN
+08IG
+\qK]m1
+ss3*1
+ed,%z?
+`),(.*
+}1`5
+k9^x
+liUM]}
+f4V/[^
+ff<b
+9/g]
+-W0o
+Ki=2~[
+`DlW
+u5bVzV:!
+NQZB
+H(+,GDuPT
+ "yE
+Fdp.h
+)(J^
+FIeJ	HC
+#1&k $y"
+rDS<"
+hQP}HvR+;G
+%(5b
+c::1
+D^xk
+L{L"
+c#uT
+{D`l
+&!Je
+=D#3
+$v$|o
+KtM*Lt2J5
+gK<B)
+hvPu
+7[Mb
+f1`X&i
+YeV>N
+k"uV
+XwiL
+bvUu
+>chq.
+%[Rs
+VDnZ
+j#Nv
+1"SC
+VoX'5NUz
+endstream
+endobj
+1475 0 obj
+[ 0[ 500]  131[ 458] ] 
+endobj
+1476 0 obj
+<</Type/Metadata/Subtype/XML/Length 3209>>
+stream
+<?xpacket begin="
+" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="3.1-701">
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<rdf:Description rdf:about=""  xmlns:pdf="http://ns.adobe.com/pdf/1.3/">
+<pdf:Producer>Microsoft
+ Word for Microsoft 365</pdf:Producer></rdf:Description>
+<rdf:Description rdf:about=""  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dc:title><rdf:Alt><rdf:li xml:lang="x-default">Microsoft Word - Gold Savings App features list</rdf:li></rdf:Alt></dc:title><dc:creator><rdf:Seq><rdf:li>BO Coord</rdf:li></rdf:Seq></dc:creator></rdf:Description>
+<rdf:Description rdf:about=""  xmlns:xmp="http://ns.adobe.com/xap/1.0/">
+<xmp:CreatorTool>Microsoft
+ Word for Microsoft 365</xmp:CreatorTool><xmp:CreateDate>2026-08-06T12:37:05+03:00</xmp:CreateDate><xmp:ModifyDate>2026-08-06T12:37:05+03:00</xmp:ModifyDate></rdf:Description>
+<rdf:Description rdf:about=""  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/">
+<xmpMM:DocumentID>uuid:8710C9A2-724F-443D-A8AF-71BE07D0EF33</xmpMM:DocumentID><xmpMM:InstanceID>uuid:8710C9A2-724F-443D-A8AF-71BE07D0EF33</xmpMM:InstanceID></rdf:Description>
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+</rdf:RDF></x:xmpmeta><?xpacket end="w"?>
+endstream
+endobj
+1477 0 obj
+<</DisplayDocTitle true>>
+endobj
+1478 0 obj
+<</Type/XRef/Size 1478/W[ 1 4 2] /Root 1 0 R/Info 65 0 R/ID[<A2C910874F723D44A8AF71BE07D0EF33><A2C910874F723D44A8AF71BE07D0EF33>] /Filter/FlateDecode/Length 3220>>
+stream
+]cww
+i_(L
+0bLa
+7fA?
+[cOl
+HeFO
+td7Z
+xGZ3
+WrT;
+Hr$9
+hqT;
+(s$9r
+HrT4
+<^/E
+Hr$9
+\Go3
+y0w;
+->E=
+K{}v
+A8	'
+`B3d
+/.sb
+o$9:
+:o*Hrt:
+NGE#
+(s$2K
+nFa#
+:Z\6
+=_t:
+NGv#
+HyT;
+;&FOL
+.tx]hfx[
+sbvtV
+SGJkD8z
+endstream
+endobj
+xref
+0 1479
+0000000066 65535 f
+0000000017 00000 n
+0000000167 00000 n
+0000000336 00000 n
+0000000686 00000 n
+0000003818 00000 n
+0000003998 00000 n
+0000004260 00000 n
+0000004313 00000 n
+0000004366 00000 n
+0000004542 00000 n
+0000004789 00000 n
+0000004928 00000 n
+0000004958 00000 n
+0000005125 00000 n
+0000005199 00000 n
+0000005446 00000 n
+0000005581 00000 n
+0000005611 00000 n
+0000005774 00000 n
+0000005848 00000 n
+0000006089 00000 n
+0000006260 00000 n
+0000006513 00000 n
+0000006685 00000 n
+0000006927 00000 n
+0000007107 00000 n
+0000007354 00000 n
+0000016891 00000 n
+0000017197 00000 n
+0000019928 00000 n
+0000020234 00000 n
+0000022973 00000 n
+0000023279 00000 n
+0000025491 00000 n
+0000025807 00000 n
+0000028792 00000 n
+0000028936 00000 n
+0000028966 00000 n
+0000029138 00000 n
+0000029212 00000 n
+0000029459 00000 n
+0000029775 00000 n
+0000033070 00000 n
+0000033386 00000 n
+0000036096 00000 n
+0000036412 00000 n
+0000038737 00000 n
+0000039044 00000 n
+0000041363 00000 n
+0000041679 00000 n
+0000043724 00000 n
+0000044032 00000 n
+0000046310 00000 n
+0000046627 00000 n
+0000049284 00000 n
+0000049601 00000 n
+0000052519 00000 n
+0000052836 00000 n
+0000055409 00000 n
+0000055717 00000 n
+0000058483 00000 n
+0000058791 00000 n
+0000060665 00000 n
+0000060973 00000 n
+0000063129 00000 n
+0000000067 65535 f
+0000000068 65535 f
+0000000069 65535 f
+0000000070 65535 f
+0000000071 65535 f
+0000000072 65535 f
+0000000073 65535 f
+0000000074 65535 f
+0000000075 65535 f
+0000000076 65535 f
+0000000079 65535 f
+0000069738 00000 n
+0000069799 00000 n
+0000000080 65535 f
+0000000081 65535 f
+0000000082 65535 f
+0000000084 65535 f
+0000069844 00000 n
+0000000085 65535 f
+0000000086 65535 f
+0000000087 65535 f
+0000000088 65535 f
+0000000090 65535 f
+0000069894 00000 n
+0000000091 65535 f
+0000000092 65535 f
+0000000093 65535 f
+0000000095 65535 f
+0000069944 00000 n
+0000000096 65535 f
+0000000097 65535 f
+0000000098 65535 f
+0000000099 65535 f
+0000000100 65535 f
+0000000101 65535 f
+0000000102 65535 f
+0000000103 65535 f
+0000000104 65535 f
+0000000106 65535 f
+0000069996 00000 n
+0000000107 65535 f
+0000000108 65535 f
+0000000109 65535 f
+0000000110 65535 f
+0000000111 65535 f
+0000000112 65535 f
+0000000113 65535 f
+0000000114 65535 f
+0000000115 65535 f
+0000000117 65535 f
+0000070049 00000 n
+0000000118 65535 f
+0000000119 65535 f
+0000000120 65535 f
+0000000121 65535 f
+0000000122 65535 f
+0000000123 65535 f
+0000000124 65535 f
+0000000125 65535 f
+0000000126 65535 f
+0000000127 65535 f
+0000000128 65535 f
+0000000129 65535 f
+0000000130 65535 f
+0000000131 65535 f
+0000000132 65535 f
+0000000134 65535 f
+0000070102 00000 n
+0000000135 65535 f
+0000000136 65535 f
+0000000137 65535 f
+0000000138 65535 f
+0000000139 65535 f
+0000000140 65535 f
+0000000141 65535 f
+0000000142 65535 f
+0000000144 65535 f
+0000070155 00000 n
+0000000145 65535 f
+0000000146 65535 f
+0000000147 65535 f
+0000000148 65535 f
+0000000149 65535 f
+0000000150 65535 f
+0000000151 65535 f
+0000000152 65535 f
+0000000153 65535 f
+0000000155 65535 f
+0000070206 00000 n
+0000000156 65535 f
+0000000157 65535 f
+0000000158 65535 f
+0000000159 65535 f
+0000000160 65535 f
+0000000161 65535 f
+0000000162 65535 f
+0000000163 65535 f
+0000000164 65535 f
+0000000165 65535 f
+0000000166 65535 f
+0000000167 65535 f
+0000000168 65535 f
+0000000169 65535 f
+0000000170 65535 f
+0000000171 65535 f
+0000000172 65535 f
+0000000173 65535 f
+0000000175 65535 f
+0000070259 00000 n
+0000000176 65535 f
+0000000177 65535 f
+0000000178 65535 f
+0000000179 65535 f
+0000000181 65535 f
+0000070312 00000 n
+0000000182 65535 f
+0000000183 65535 f
+0000000184 65535 f
+0000000185 65535 f
+0000000186 65535 f
+0000000187 65535 f
+0000000189 65535 f
+0000070363 00000 n
+0000000190 65535 f
+0000000191 65535 f
+0000000192 65535 f
+0000000193 65535 f
+0000000194 65535 f
+0000000195 65535 f
+0000000196 65535 f
+0000000197 65535 f
+0000000198 65535 f
+0000000199 65535 f
+0000000200 65535 f
+0000000201 65535 f
+0000000202 65535 f
+0000000203 65535 f
+0000000204 65535 f
+0000000206 65535 f
+0000070416 00000 n
+0000000207 65535 f
+0000000208 65535 f
+0000000209 65535 f
+0000000210 65535 f
+0000000211 65535 f
+0000000212 65535 f
+0000000213 65535 f
+0000000214 65535 f
+0000000215 65535 f
+0000000216 65535 f
+0000000217 65535 f
+0000000218 65535 f
+0000000219 65535 f
+0000000220 65535 f
+0000000221 65535 f
+0000000222 65535 f
+0000000223 65535 f
+0000000224 65535 f
+0000000226 65535 f
+0000070469 00000 n
+0000000227 65535 f
+0000000228 65535 f
+0000000229 65535 f
+0000000230 65535 f
+0000000231 65535 f
+0000000232 65535 f
+0000000233 65535 f
+0000000234 65535 f
+0000000235 65535 f
+0000000236 65535 f
+0000000237 65535 f
+0000000238 65535 f
+0000000239 65535 f
+0000000240 65535 f
+0000000241 65535 f
+0000000242 65535 f
+0000000243 65535 f
+0000000244 65535 f
+0000000246 65535 f
+0000070522 00000 n
+0000000247 65535 f
+0000000248 65535 f
+0000000249 65535 f
+0000000250 65535 f
+0000000252 65535 f
+0000070573 00000 n
+0000000253 65535 f
+0000000254 65535 f
+0000000255 65535 f
+0000000256 65535 f
+0000000257 65535 f
+0000000258 65535 f
+0000000260 65535 f
+0000070624 00000 n
+0000000261 65535 f
+0000000262 65535 f
+0000000263 65535 f
+0000000264 65535 f
+0000000265 65535 f
+0000000266 65535 f
+0000000267 65535 f
+0000000268 65535 f
+0000000269 65535 f
+0000000270 65535 f
+0000000271 65535 f
+0000000272 65535 f
+0000000273 65535 f
+0000000274 65535 f
+0000000275 65535 f
+0000000277 65535 f
+0000070677 00000 n
+0000000278 65535 f
+0000000279 65535 f
+0000000280 65535 f
+0000000281 65535 f
+0000000282 65535 f
+0000000283 65535 f
+0000000284 65535 f
+0000000285 65535 f
+0000000286 65535 f
+0000000287 65535 f
+0000000288 65535 f
+0000000289 65535 f
+0000000291 65535 f
+0000070730 00000 n
+0000000292 65535 f
+0000000293 65535 f
+0000000294 65535 f
+0000000295 65535 f
+0000000296 65535 f
+0000000297 65535 f
+0000000298 65535 f
+0000000299 65535 f
+0000000300 65535 f
+0000000301 65535 f
+0000000302 65535 f
+0000000303 65535 f
+0000000304 65535 f
+0000000305 65535 f
+0000000306 65535 f
+0000000308 65535 f
+0000070783 00000 n
+0000000309 65535 f
+0000000310 65535 f
+0000000311 65535 f
+0000000312 65535 f
+0000000313 65535 f
+0000000314 65535 f
+0000000315 65535 f
+0000000316 65535 f
+0000000317 65535 f
+0000000318 65535 f
+0000000319 65535 f
+0000000320 65535 f
+0000000321 65535 f
+0000000322 65535 f
+0000000324 65535 f
+0000070836 00000 n
+0000000325 65535 f
+0000000326 65535 f
+0000000327 65535 f
+0000000328 65535 f
+0000000329 65535 f
+0000000330 65535 f
+0000000331 65535 f
+0000000332 65535 f
+0000000333 65535 f
+0000000334 65535 f
+0000000335 65535 f
+0000000336 65535 f
+0000000338 65535 f
+0000070887 00000 n
+0000000339 65535 f
+0000000340 65535 f
+0000000341 65535 f
+0000000342 65535 f
+0000000343 65535 f
+0000000344 65535 f
+0000000345 65535 f
+0000000346 65535 f
+0000000347 65535 f
+0000000348 65535 f
+0000000349 65535 f
+0000000350 65535 f
+0000000351 65535 f
+0000000352 65535 f
+0000000353 65535 f
+0000000354 65535 f
+0000000356 65535 f
+0000070940 00000 n
+0000000357 65535 f
+0000000358 65535 f
+0000000359 65535 f
+0000000361 65535 f
+0000070991 00000 n
+0000000362 65535 f
+0000000363 65535 f
+0000000364 65535 f
+0000000365 65535 f
+0000000366 65535 f
+0000000367 65535 f
+0000000368 65535 f
+0000000369 65535 f
+0000000370 65535 f
+0000000371 65535 f
+0000000372 65535 f
+0000000373 65535 f
+0000000374 65535 f
+0000000375 65535 f
+0000000376 65535 f
+0000000377 65535 f
+0000000378 65535 f
+0000000379 65535 f
+0000000380 65535 f
+0000000381 65535 f
+0000000382 65535 f
+0000000383 65535 f
+0000000384 65535 f
+0000000385 65535 f
+0000000386 65535 f
+0000000387 65535 f
+0000000388 65535 f
+0000000389 65535 f
+0000000391 65535 f
+0000071044 00000 n
+0000000392 65535 f
+0000000393 65535 f
+0000000394 65535 f
+0000000395 65535 f
+0000000396 65535 f
+0000000397 65535 f
+0000000398 65535 f
+0000000399 65535 f
+0000000400 65535 f
+0000000402 65535 f
+0000071095 00000 n
+0000000403 65535 f
+0000000404 65535 f
+0000000405 65535 f
+0000000406 65535 f
+0000000407 65535 f
+0000000408 65535 f
+0000000410 65535 f
+0000071148 00000 n
+0000000411 65535 f
+0000000412 65535 f
+0000000413 65535 f
+0000000414 65535 f
+0000000415 65535 f
+0000000416 65535 f
+0000000417 65535 f
+0000000418 65535 f
+0000000419 65535 f
+0000000420 65535 f
+0000000421 65535 f
+0000000422 65535 f
+0000000423 65535 f
+0000000424 65535 f
+0000000425 65535 f
+0000000427 65535 f
+0000071201 00000 n
+0000000428 65535 f
+0000000429 65535 f
+0000000430 65535 f
+0000000431 65535 f
+0000000432 65535 f
+0000000433 65535 f
+0000000434 65535 f
+0000000435 65535 f
+0000000436 65535 f
+0000000437 65535 f
+0000000438 65535 f
+0000000439 65535 f
+0000000440 65535 f
+0000000441 65535 f
+0000000442 65535 f
+0000000443 65535 f
+0000000444 65535 f
+0000000445 65535 f
+0000000446 65535 f
+0000000447 65535 f
+0000000448 65535 f
+0000000449 65535 f
+0000000450 65535 f
+0000000451 65535 f
+0000000452 65535 f
+0000000453 65535 f
+0000000454 65535 f
+0000000456 65535 f
+0000071254 00000 n
+0000000457 65535 f
+0000000458 65535 f
+0000000459 65535 f
+0000000460 65535 f
+0000000461 65535 f
+0000000462 65535 f
+0000000463 65535 f
+0000000464 65535 f
+0000000465 65535 f
+0000000466 65535 f
+0000000467 65535 f
+0000000468 65535 f
+0000000469 65535 f
+0000000470 65535 f
+0000000471 65535 f
+0000000472 65535 f
+0000000473 65535 f
+0000000474 65535 f
+0000000475 65535 f
+0000000476 65535 f
+0000000477 65535 f
+0000000478 65535 f
+0000000479 65535 f
+0000000480 65535 f
+0000000481 65535 f
+0000000482 65535 f
+0000000483 65535 f
+0000000484 65535 f
+0000000485 65535 f
+0000000486 65535 f
+0000000487 65535 f
+0000000488 65535 f
+0000000489 65535 f
+0000000490 65535 f
+0000000491 65535 f
+0000000492 65535 f
+0000000493 65535 f
+0000000494 65535 f
+0000000495 65535 f
+0000000496 65535 f
+0000000497 65535 f
+0000000498 65535 f
+0000000499 65535 f
+0000000500 65535 f
+0000000501 65535 f
+0000000502 65535 f
+0000000503 65535 f
+0000000504 65535 f
+0000000505 65535 f
+0000000506 65535 f
+0000000508 65535 f
+0000071307 00000 n
+0000000509 65535 f
+0000000510 65535 f
+0000000511 65535 f
+0000000512 65535 f
+0000000513 65535 f
+0000000514 65535 f
+0000000515 65535 f
+0000000516 65535 f
+0000000517 65535 f
+0000000518 65535 f
+0000000519 65535 f
+0000000520 65535 f
+0000000521 65535 f
+0000000522 65535 f
+0000000523 65535 f
+0000000524 65535 f
+0000000525 65535 f
+0000000526 65535 f
+0000000527 65535 f
+0000000528 65535 f
+0000000529 65535 f
+0000000530 65535 f
+0000000531 65535 f
+0000000532 65535 f
+0000000533 65535 f
+0000000534 65535 f
+0000000535 65535 f
+0000000537 65535 f
+0000071360 00000 n
+0000000538 65535 f
+0000000539 65535 f
+0000000540 65535 f
+0000000541 65535 f
+0000000542 65535 f
+0000000543 65535 f
+0000000544 65535 f
+0000000545 65535 f
+0000000546 65535 f
+0000000547 65535 f
+0000000548 65535 f
+0000000549 65535 f
+0000000550 65535 f
+0000000551 65535 f
+0000000552 65535 f
+0000000553 65535 f
+0000000554 65535 f
+0000000555 65535 f
+0000000556 65535 f
+0000000557 65535 f
+0000000558 65535 f
+0000000559 65535 f
+0000000561 65535 f
+0000071413 00000 n
+0000000562 65535 f
+0000000563 65535 f
+0000000564 65535 f
+0000000565 65535 f
+0000000566 65535 f
+0000000567 65535 f
+0000000568 65535 f
+0000000569 65535 f
+0000000570 65535 f
+0000000571 65535 f
+0000000572 65535 f
+0000000573 65535 f
+0000000574 65535 f
+0000000575 65535 f
+0000000576 65535 f
+0000000577 65535 f
+0000000578 65535 f
+0000000579 65535 f
+0000000580 65535 f
+0000000581 65535 f
+0000000583 65535 f
+0000071464 00000 n
+0000000584 65535 f
+0000000585 65535 f
+0000000586 65535 f
+0000000587 65535 f
+0000000588 65535 f
+0000000589 65535 f
+0000000590 65535 f
+0000000591 65535 f
+0000000592 65535 f
+0000000593 65535 f
+0000000594 65535 f
+0000000595 65535 f
+0000000596 65535 f
+0000000597 65535 f
+0000000598 65535 f
+0000000600 65535 f
+0000071515 00000 n
+0000000601 65535 f
+0000000602 65535 f
+0000000603 65535 f
+0000000605 65535 f
+0000071566 00000 n
+0000000606 65535 f
+0000000607 65535 f
+0000000608 65535 f
+0000000609 65535 f
+0000000610 65535 f
+0000000611 65535 f
+0000000613 65535 f
+0000071619 00000 n
+0000000614 65535 f
+0000000615 65535 f
+0000000616 65535 f
+0000000617 65535 f
+0000000618 65535 f
+0000000619 65535 f
+0000000620 65535 f
+0000000621 65535 f
+0000000622 65535 f
+0000000623 65535 f
+0000000624 65535 f
+0000000625 65535 f
+0000000626 65535 f
+0000000627 65535 f
+0000000628 65535 f
+0000000629 65535 f
+0000000630 65535 f
+0000000631 65535 f
+0000000632 65535 f
+0000000634 65535 f
+0000078084 00000 n
+0000000635 65535 f
+0000000636 65535 f
+0000000637 65535 f
+0000000639 65535 f
+0000078137 00000 n
+0000000640 65535 f
+0000000641 65535 f
+0000000642 65535 f
+0000000643 65535 f
+0000000644 65535 f
+0000000645 65535 f
+0000000647 65535 f
+0000078190 00000 n
+0000000648 65535 f
+0000000649 65535 f
+0000000650 65535 f
+0000000651 65535 f
+0000000652 65535 f
+0000000653 65535 f
+0000000655 65535 f
+0000078243 00000 n
+0000000656 65535 f
+0000000657 65535 f
+0000000658 65535 f
+0000000659 65535 f
+0000000660 65535 f
+0000000661 65535 f
+0000000662 65535 f
+0000000663 65535 f
+0000000664 65535 f
+0000000665 65535 f
+0000000666 65535 f
+0000000667 65535 f
+0000000668 65535 f
+0000000669 65535 f
+0000000670 65535 f
+0000000671 65535 f
+0000000672 65535 f
+0000000673 65535 f
+0000000675 65535 f
+0000078296 00000 n
+0000000676 65535 f
+0000000677 65535 f
+0000000678 65535 f
+0000000679 65535 f
+0000000680 65535 f
+0000000681 65535 f
+0000000682 65535 f
+0000000683 65535 f
+0000000684 65535 f
+0000000686 65535 f
+0000078349 00000 n
+0000000687 65535 f
+0000000688 65535 f
+0000000689 65535 f
+0000000690 65535 f
+0000000691 65535 f
+0000000692 65535 f
+0000000693 65535 f
+0000000694 65535 f
+0000000695 65535 f
+0000000696 65535 f
+0000000697 65535 f
+0000000698 65535 f
+0000000699 65535 f
+0000000701 65535 f
+0000078402 00000 n
+0000000702 65535 f
+0000000703 65535 f
+0000000704 65535 f
+0000000705 65535 f
+0000000706 65535 f
+0000000707 65535 f
+0000000708 65535 f
+0000000709 65535 f
+0000000710 65535 f
+0000000711 65535 f
+0000000712 65535 f
+0000000713 65535 f
+0000000715 65535 f
+0000078455 00000 n
+0000000716 65535 f
+0000000717 65535 f
+0000000718 65535 f
+0000000719 65535 f
+0000000720 65535 f
+0000000721 65535 f
+0000000723 65535 f
+0000078508 00000 n
+0000000724 65535 f
+0000000725 65535 f
+0000000726 65535 f
+0000000727 65535 f
+0000000728 65535 f
+0000000729 65535 f
+0000000730 65535 f
+0000000731 65535 f
+0000000732 65535 f
+0000000733 65535 f
+0000000734 65535 f
+0000000735 65535 f
+0000000736 65535 f
+0000000737 65535 f
+0000000738 65535 f
+0000000739 65535 f
+0000000740 65535 f
+0000000741 65535 f
+0000000742 65535 f
+0000000743 65535 f
+0000000744 65535 f
+0000000745 65535 f
+0000000746 65535 f
+0000000747 65535 f
+0000000748 65535 f
+0000000749 65535 f
+0000000750 65535 f
+0000000751 65535 f
+0000000752 65535 f
+0000000753 65535 f
+0000000754 65535 f
+0000000755 65535 f
+0000000756 65535 f
+0000000758 65535 f
+0000078561 00000 n
+0000000759 65535 f
+0000000760 65535 f
+0000000761 65535 f
+0000000762 65535 f
+0000000763 65535 f
+0000000764 65535 f
+0000000765 65535 f
+0000000766 65535 f
+0000000767 65535 f
+0000000768 65535 f
+0000000769 65535 f
+0000000770 65535 f
+0000000771 65535 f
+0000000772 65535 f
+0000000773 65535 f
+0000000774 65535 f
+0000000775 65535 f
+0000000776 65535 f
+0000000777 65535 f
+0000000778 65535 f
+0000000779 65535 f
+0000000780 65535 f
+0000000781 65535 f
+0000000782 65535 f
+0000000783 65535 f
+0000000784 65535 f
+0000000785 65535 f
+0000000786 65535 f
+0000000787 65535 f
+0000000788 65535 f
+0000000789 65535 f
+0000000790 65535 f
+0000000791 65535 f
+0000000792 65535 f
+0000000793 65535 f
+0000000794 65535 f
+0000000795 65535 f
+0000000796 65535 f
+0000000797 65535 f
+0000000798 65535 f
+0000000799 65535 f
+0000000800 65535 f
+0000000801 65535 f
+0000000802 65535 f
+0000000803 65535 f
+0000000804 65535 f
+0000000805 65535 f
+0000000806 65535 f
+0000000807 65535 f
+0000000808 65535 f
+0000000809 65535 f
+0000000810 65535 f
+0000000811 65535 f
+0000000812 65535 f
+0000000813 65535 f
+0000000814 65535 f
+0000000815 65535 f
+0000000817 65535 f
+0000078614 00000 n
+0000000818 65535 f
+0000000819 65535 f
+0000000820 65535 f
+0000000821 65535 f
+0000000822 65535 f
+0000000823 65535 f
+0000000824 65535 f
+0000000825 65535 f
+0000000826 65535 f
+0000000827 65535 f
+0000000829 65535 f
+0000078665 00000 n
+0000000830 65535 f
+0000000831 65535 f
+0000000832 65535 f
+0000000833 65535 f
+0000000834 65535 f
+0000000835 65535 f
+0000000836 65535 f
+0000000837 65535 f
+0000000838 65535 f
+0000000839 65535 f
+0000000840 65535 f
+0000000841 65535 f
+0000000842 65535 f
+0000000843 65535 f
+0000000844 65535 f
+0000000846 65535 f
+0000078716 00000 n
+0000000847 65535 f
+0000000848 65535 f
+0000000849 65535 f
+0000000851 65535 f
+0000078767 00000 n
+0000000852 65535 f
+0000000853 65535 f
+0000000854 65535 f
+0000000855 65535 f
+0000000856 65535 f
+0000000857 65535 f
+0000000859 65535 f
+0000078820 00000 n
+0000000860 65535 f
+0000000861 65535 f
+0000000862 65535 f
+0000000864 65535 f
+0000078871 00000 n
+0000000865 65535 f
+0000000866 65535 f
+0000000867 65535 f
+0000000868 65535 f
+0000000869 65535 f
+0000000870 65535 f
+0000000871 65535 f
+0000000872 65535 f
+0000000873 65535 f
+0000000874 65535 f
+0000000875 65535 f
+0000000876 65535 f
+0000000877 65535 f
+0000000878 65535 f
+0000000879 65535 f
+0000000881 65535 f
+0000078924 00000 n
+0000000882 65535 f
+0000000883 65535 f
+0000000884 65535 f
+0000000885 65535 f
+0000000886 65535 f
+0000000887 65535 f
+0000000888 65535 f
+0000000889 65535 f
+0000000890 65535 f
+0000000891 65535 f
+0000000892 65535 f
+0000000893 65535 f
+0000000895 65535 f
+0000078977 00000 n
+0000000896 65535 f
+0000000897 65535 f
+0000000898 65535 f
+0000000899 65535 f
+0000000900 65535 f
+0000000901 65535 f
+0000000902 65535 f
+0000000903 65535 f
+0000000904 65535 f
+0000000905 65535 f
+0000000906 65535 f
+0000000907 65535 f
+0000000909 65535 f
+0000079030 00000 n
+0000000910 65535 f
+0000000911 65535 f
+0000000912 65535 f
+0000000913 65535 f
+0000000914 65535 f
+0000000915 65535 f
+0000000917 65535 f
+0000079083 00000 n
+0000000918 65535 f
+0000000919 65535 f
+0000000920 65535 f
+0000000921 65535 f
+0000000922 65535 f
+0000000923 65535 f
+0000000925 65535 f
+0000079136 00000 n
+0000000926 65535 f
+0000000927 65535 f
+0000000928 65535 f
+0000000929 65535 f
+0000000930 65535 f
+0000000931 65535 f
+0000000933 65535 f
+0000079189 00000 n
+0000000934 65535 f
+0000000935 65535 f
+0000000936 65535 f
+0000000937 65535 f
+0000000938 65535 f
+0000000939 65535 f
+0000000941 65535 f
+0000079242 00000 n
+0000000942 65535 f
+0000000943 65535 f
+0000000944 65535 f
+0000000946 65535 f
+0000079295 00000 n
+0000000947 65535 f
+0000000948 65535 f
+0000000949 65535 f
+0000000950 65535 f
+0000000951 65535 f
+0000000952 65535 f
+0000000953 65535 f
+0000000954 65535 f
+0000000955 65535 f
+0000000956 65535 f
+0000000957 65535 f
+0000000958 65535 f
+0000000959 65535 f
+0000000960 65535 f
+0000000961 65535 f
+0000000962 65535 f
+0000000963 65535 f
+0000000964 65535 f
+0000000965 65535 f
+0000000966 65535 f
+0000000967 65535 f
+0000000968 65535 f
+0000000970 65535 f
+0000079348 00000 n
+0000000971 65535 f
+0000000972 65535 f
+0000000973 65535 f
+0000000974 65535 f
+0000000975 65535 f
+0000000976 65535 f
+0000000977 65535 f
+0000000978 65535 f
+0000000979 65535 f
+0000000980 65535 f
+0000000981 65535 f
+0000000982 65535 f
+0000000983 65535 f
+0000000984 65535 f
+0000000985 65535 f
+0000000986 65535 f
+0000000987 65535 f
+0000000988 65535 f
+0000000989 65535 f
+0000000990 65535 f
+0000000992 65535 f
+0000079401 00000 n
+0000000993 65535 f
+0000000994 65535 f
+0000000995 65535 f
+0000000996 65535 f
+0000000997 65535 f
+0000000998 65535 f
+0000001000 65535 f
+0000079452 00000 n
+0000001001 65535 f
+0000001002 65535 f
+0000001003 65535 f
+0000001005 65535 f
+0000079503 00000 n
+0000001006 65535 f
+0000001007 65535 f
+0000001008 65535 f
+0000001009 65535 f
+0000001010 65535 f
+0000001011 65535 f
+0000001013 65535 f
+0000079557 00000 n
+0000001014 65535 f
+0000001015 65535 f
+0000001016 65535 f
+0000001017 65535 f
+0000001018 65535 f
+0000001019 65535 f
+0000001020 65535 f
+0000001021 65535 f
+0000001022 65535 f
+0000001023 65535 f
+0000001024 65535 f
+0000001025 65535 f
+0000001026 65535 f
+0000001027 65535 f
+0000001028 65535 f
+0000001029 65535 f
+0000001030 65535 f
+0000001031 65535 f
+0000001032 65535 f
+0000001033 65535 f
+0000001034 65535 f
+0000001035 65535 f
+0000001036 65535 f
+0000001037 65535 f
+0000001038 65535 f
+0000001039 65535 f
+0000001040 65535 f
+0000001041 65535 f
+0000001042 65535 f
+0000001043 65535 f
+0000001044 65535 f
+0000001045 65535 f
+0000001046 65535 f
+0000001047 65535 f
+0000001048 65535 f
+0000001049 65535 f
+0000001050 65535 f
+0000001051 65535 f
+0000001052 65535 f
+0000001053 65535 f
+0000001054 65535 f
+0000001055 65535 f
+0000001056 65535 f
+0000001057 65535 f
+0000001058 65535 f
+0000001059 65535 f
+0000001060 65535 f
+0000001061 65535 f
+0000001062 65535 f
+0000001064 65535 f
+0000079611 00000 n
+0000001065 65535 f
+0000001066 65535 f
+0000001067 65535 f
+0000001068 65535 f
+0000001069 65535 f
+0000001070 65535 f
+0000001071 65535 f
+0000001072 65535 f
+0000001073 65535 f
+0000001074 65535 f
+0000001075 65535 f
+0000001076 65535 f
+0000001077 65535 f
+0000001078 65535 f
+0000001079 65535 f
+0000001081 65535 f
+0000079665 00000 n
+0000001082 65535 f
+0000001083 65535 f
+0000001084 65535 f
+0000001085 65535 f
+0000001086 65535 f
+0000001087 65535 f
+0000001088 65535 f
+0000001089 65535 f
+0000001090 65535 f
+0000001091 65535 f
+0000001092 65535 f
+0000001093 65535 f
+0000001094 65535 f
+0000001095 65535 f
+0000001096 65535 f
+0000001097 65535 f
+0000001099 65535 f
+0000079719 00000 n
+0000001100 65535 f
+0000001101 65535 f
+0000001102 65535 f
+0000001104 65535 f
+0000079773 00000 n
+0000001105 65535 f
+0000001106 65535 f
+0000001107 65535 f
+0000001108 65535 f
+0000001109 65535 f
+0000001110 65535 f
+0000001111 65535 f
+0000001112 65535 f
+0000001113 65535 f
+0000001114 65535 f
+0000001115 65535 f
+0000001116 65535 f
+0000001117 65535 f
+0000001118 65535 f
+0000001119 65535 f
+0000001120 65535 f
+0000001121 65535 f
+0000001122 65535 f
+0000001123 65535 f
+0000001124 65535 f
+0000001125 65535 f
+0000001126 65535 f
+0000001127 65535 f
+0000001128 65535 f
+0000001129 65535 f
+0000001130 65535 f
+0000001132 65535 f
+0000079827 00000 n
+0000001133 65535 f
+0000001134 65535 f
+0000001135 65535 f
+0000001136 65535 f
+0000001137 65535 f
+0000001138 65535 f
+0000001139 65535 f
+0000001140 65535 f
+0000001141 65535 f
+0000001142 65535 f
+0000001143 65535 f
+0000001144 65535 f
+0000001145 65535 f
+0000001146 65535 f
+0000001147 65535 f
+0000001148 65535 f
+0000001149 65535 f
+0000001151 65535 f
+0000079879 00000 n
+0000001152 65535 f
+0000001153 65535 f
+0000001154 65535 f
+0000001155 65535 f
+0000001156 65535 f
+0000001158 65535 f
+0000079931 00000 n
+0000001159 65535 f
+0000001160 65535 f
+0000001161 65535 f
+0000001163 65535 f
+0000079983 00000 n
+0000001164 65535 f
+0000001165 65535 f
+0000001166 65535 f
+0000001168 65535 f
+0000080037 00000 n
+0000001169 65535 f
+0000001170 65535 f
+0000001171 65535 f
+0000001172 65535 f
+0000001173 65535 f
+0000001174 65535 f
+0000001175 65535 f
+0000001176 65535 f
+0000001177 65535 f
+0000001178 65535 f
+0000001179 65535 f
+0000001180 65535 f
+0000001181 65535 f
+0000001182 65535 f
+0000001183 65535 f
+0000001184 65535 f
+0000001186 65535 f
+0000086344 00000 n
+0000001187 65535 f
+0000001188 65535 f
+0000001189 65535 f
+0000001190 65535 f
+0000001191 65535 f
+0000001192 65535 f
+0000001193 65535 f
+0000001194 65535 f
+0000001195 65535 f
+0000001196 65535 f
+0000001197 65535 f
+0000001198 65535 f
+0000001199 65535 f
+0000001201 65535 f
+0000086398 00000 n
+0000001202 65535 f
+0000001203 65535 f
+0000001204 65535 f
+0000001205 65535 f
+0000001206 65535 f
+0000001207 65535 f
+0000001208 65535 f
+0000001209 65535 f
+0000001210 65535 f
+0000001211 65535 f
+0000001212 65535 f
+0000001213 65535 f
+0000001215 65535 f
+0000086452 00000 n
+0000001216 65535 f
+0000001217 65535 f
+0000001218 65535 f
+0000001219 65535 f
+0000001220 65535 f
+0000001221 65535 f
+0000001222 65535 f
+0000001223 65535 f
+0000001224 65535 f
+0000001225 65535 f
+0000001226 65535 f
+0000001227 65535 f
+0000001229 65535 f
+0000086506 00000 n
+0000001230 65535 f
+0000001231 65535 f
+0000001232 65535 f
+0000001233 65535 f
+0000001234 65535 f
+0000001235 65535 f
+0000001236 65535 f
+0000001237 65535 f
+0000001238 65535 f
+0000001240 65535 f
+0000086560 00000 n
+0000001241 65535 f
+0000001242 65535 f
+0000001243 65535 f
+0000001244 65535 f
+0000001245 65535 f
+0000001246 65535 f
+0000001247 65535 f
+0000001248 65535 f
+0000001249 65535 f
+0000001251 65535 f
+0000086614 00000 n
+0000001252 65535 f
+0000001253 65535 f
+0000001254 65535 f
+0000001255 65535 f
+0000001256 65535 f
+0000001257 65535 f
+0000001258 65535 f
+0000001259 65535 f
+0000001260 65535 f
+0000001261 65535 f
+0000001262 65535 f
+0000001263 65535 f
+0000001264 65535 f
+0000001265 65535 f
+0000001266 65535 f
+0000001267 65535 f
+0000001268 65535 f
+0000001269 65535 f
+0000001270 65535 f
+0000001271 65535 f
+0000001272 65535 f
+0000001273 65535 f
+0000001274 65535 f
+0000001275 65535 f
+0000001276 65535 f
+0000001277 65535 f
+0000001278 65535 f
+0000001279 65535 f
+0000001281 65535 f
+0000086668 00000 n
+0000001282 65535 f
+0000001283 65535 f
+0000001284 65535 f
+0000001285 65535 f
+0000001286 65535 f
+0000001287 65535 f
+0000001288 65535 f
+0000001289 65535 f
+0000001290 65535 f
+0000001291 65535 f
+0000001292 65535 f
+0000001293 65535 f
+0000001294 65535 f
+0000001295 65535 f
+0000001296 65535 f
+0000001297 65535 f
+0000001298 65535 f
+0000001299 65535 f
+0000001301 65535 f
+0000086722 00000 n
+0000001302 65535 f
+0000001303 65535 f
+0000001304 65535 f
+0000001305 65535 f
+0000001306 65535 f
+0000001307 65535 f
+0000001308 65535 f
+0000001309 65535 f
+0000001310 65535 f
+0000001311 65535 f
+0000001312 65535 f
+0000001313 65535 f
+0000001315 65535 f
+0000086776 00000 n
+0000001316 65535 f
+0000001317 65535 f
+0000001318 65535 f
+0000001319 65535 f
+0000001320 65535 f
+0000001321 65535 f
+0000001322 65535 f
+0000001323 65535 f
+0000001324 65535 f
+0000001325 65535 f
+0000001326 65535 f
+0000001327 65535 f
+0000001328 65535 f
+0000001329 65535 f
+0000001330 65535 f
+0000001332 65535 f
+0000086830 00000 n
+0000001333 65535 f
+0000001334 65535 f
+0000001335 65535 f
+0000001336 65535 f
+0000001337 65535 f
+0000001338 65535 f
+0000001339 65535 f
+0000001340 65535 f
+0000001341 65535 f
+0000001342 65535 f
+0000001343 65535 f
+0000001344 65535 f
+0000001346 65535 f
+0000086884 00000 n
+0000001347 65535 f
+0000001348 65535 f
+0000001349 65535 f
+0000001351 65535 f
+0000086938 00000 n
+0000001352 65535 f
+0000001353 65535 f
+0000001354 65535 f
+0000001355 65535 f
+0000001356 65535 f
+0000001357 65535 f
+0000001358 65535 f
+0000001359 65535 f
+0000001360 65535 f
+0000001361 65535 f
+0000001362 65535 f
+0000001363 65535 f
+0000001364 65535 f
+0000001366 65535 f
+0000086992 00000 n
+0000001367 65535 f
+0000001368 65535 f
+0000001369 65535 f
+0000001370 65535 f
+0000001371 65535 f
+0000001372 65535 f
+0000001373 65535 f
+0000001374 65535 f
+0000001375 65535 f
+0000001376 65535 f
+0000001377 65535 f
+0000001378 65535 f
+0000001379 65535 f
+0000001380 65535 f
+0000001381 65535 f
+0000001383 65535 f
+0000087046 00000 n
+0000001384 65535 f
+0000001385 65535 f
+0000001386 65535 f
+0000001387 65535 f
+0000001388 65535 f
+0000001389 65535 f
+0000001390 65535 f
+0000001391 65535 f
+0000001392 65535 f
+0000001393 65535 f
+0000001394 65535 f
+0000001395 65535 f
+0000001397 65535 f
+0000087100 00000 n
+0000001398 65535 f
+0000001399 65535 f
+0000001400 65535 f
+0000001401 65535 f
+0000001402 65535 f
+0000001403 65535 f
+0000001404 65535 f
+0000001405 65535 f
+0000001406 65535 f
+0000001407 65535 f
+0000001408 65535 f
+0000001409 65535 f
+0000001411 65535 f
+0000087154 00000 n
+0000001412 65535 f
+0000001413 65535 f
+0000001414 65535 f
+0000001415 65535 f
+0000001416 65535 f
+0000001417 65535 f
+0000001418 65535 f
+0000001419 65535 f
+0000001420 65535 f
+0000001421 65535 f
+0000001422 65535 f
+0000001423 65535 f
+0000001425 65535 f
+0000087208 00000 n
+0000001426 65535 f
+0000001427 65535 f
+0000001428 65535 f
+0000001429 65535 f
+0000001430 65535 f
+0000001431 65535 f
+0000001432 65535 f
+0000001433 65535 f
+0000001434 65535 f
+0000001435 65535 f
+0000001436 65535 f
+0000001437 65535 f
+0000001438 65535 f
+0000001440 65535 f
+0000087262 00000 n
+0000001441 65535 f
+0000001442 65535 f
+0000001443 65535 f
+0000001444 65535 f
+0000001446 65535 f
+0000087314 00000 n
+0000001447 65535 f
+0000001448 65535 f
+0000001449 65535 f
+0000001450 65535 f
+0000001451 65535 f
+0000001452 65535 f
+0000001453 65535 f
+0000001455 65535 f
+0000087366 00000 n
+0000001456 65535 f
+0000001457 65535 f
+0000000000 65535 f
+0000087418 00000 n
+0000087671 00000 n
+0000118432 00000 n
+0000118736 00000 n
+0000203539 00000 n
+0000204046 00000 n
+0000204349 00000 n
+0000204652 00000 n
+0000210777 00000 n
+0000210822 00000 n
+0000210851 00000 n
+0000224392 00000 n
+0000224711 00000 n
+0000319637 00000 n
+0000319666 00000 n
+0000340911 00000 n
+0000341214 00000 n
+0000348224 00000 n
+0000348269 00000 n
+0000351563 00000 n
+0000351610 00000 n
+trailer
+<</Size 1479/Root 1 0 R/Info 65 0 R/ID[<A2C910874F723D44A8AF71BE07D0EF33><A2C910874F723D44A8AF71BE07D0EF33>] >>
+startxref
+355036
+%%EOF
+xref
+trailer
+<</Size 1479/Root 1 0 R/Info 65 0 R/ID[<A2C910874F723D44A8AF71BE07D0EF33><A2C910874F723D44A8AF71BE07D0EF33>] /Prev 355036/XRefStm 351610>>
+startxref
+384778
+%%EOF
