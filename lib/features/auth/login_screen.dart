@@ -26,169 +26,267 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
   @override
   Widget build(BuildContext context) {
     final authState = ref.watch(authProvider);
-    final isDark = Theme.of(context).brightness == Brightness.dark;
+    final size = MediaQuery.of(context).size;
 
     return Scaffold(
-      body: SafeArea(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.all(24.0),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              const SizedBox(height: 20),
-              // Header Branding
-              Row(
-                children: [
-                  Container(
-                    padding: const EdgeInsets.all(10),
-                    decoration: BoxDecoration(
-                      color: AppColors.primary,
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: const Icon(Icons.corporate_fare_rounded, color: Colors.white, size: 28),
+      body: Stack(
+        children: [
+          // ── Gradient Header Panel ────────────────────────────────────────
+          Positioned(
+            top: 0,
+            left: 0,
+            right: 0,
+            height: size.height * 0.34,
+            child: Container(
+              decoration: const BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                  colors: [AppColors.gradientStart, AppColors.gradientEnd],
+                ),
+                borderRadius: BorderRadius.only(
+                  bottomLeft: Radius.circular(AppConstants.radiusXXL),
+                  bottomRight: Radius.circular(AppConstants.radiusXXL),
+                ),
+              ),
+              child: SafeArea(
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: AppConstants.pagePaddingH + 4,
+                    vertical: AppConstants.spaceXXL,
                   ),
-                  const SizedBox(width: 12),
-                  Column(
+                  child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(
-                        'LUSAIL GSS',
-                        style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                              fontWeight: FontWeight.bold,
-                              letterSpacing: 1,
+                      // Logo lockup
+                      Row(
+                        children: [
+                          Container(
+                            width: 44,
+                            height: 44,
+                            decoration: BoxDecoration(
+                              color: Colors.white.withValues(alpha: 0.15),
+                              borderRadius: BorderRadius.circular(AppConstants.radiusM),
+                              border: Border.all(
+                                color: Colors.white.withValues(alpha: 0.3),
+                              ),
                             ),
+                            child: const Icon(
+                              Icons.corporate_fare_rounded,
+                              color: Colors.white,
+                              size: 24,
+                            ),
+                          ),
+                          const SizedBox(width: AppConstants.spaceM),
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              const Text(
+                                'LUSAIL GSS',
+                                style: TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 17,
+                                  fontWeight: FontWeight.w800,
+                                  letterSpacing: 1.5,
+                                ),
+                              ),
+                              Text(
+                                AppConstants.companyTagline,
+                                style: TextStyle(
+                                  color: Colors.white.withValues(alpha: 0.65),
+                                  fontSize: 11,
+                                  letterSpacing: 0.2,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ],
                       ),
+
+                      const Spacer(),
+
+                      const Text(
+                        'Sign In',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 28,
+                          fontWeight: FontWeight.w800,
+                          letterSpacing: -0.3,
+                        ),
+                      ),
+                      const SizedBox(height: AppConstants.spaceXS),
                       Text(
-                        'Corporate Operations Portal',
-                        style: Theme.of(context).textTheme.bodyMedium?.copyWith(fontSize: 12),
+                        'Access your corporate account',
+                        style: TextStyle(
+                          color: Colors.white.withValues(alpha: 0.65),
+                          fontSize: 13,
+                        ),
                       ),
                     ],
                   ),
-                ],
-              ),
-
-              const SizedBox(height: 36),
-              Text(
-                'Welcome Back',
-                style: Theme.of(context).textTheme.displayLarge?.copyWith(
-                      fontSize: 28,
-                      fontWeight: FontWeight.bold,
-                    ),
-              ),
-              const SizedBox(height: 6),
-              Text(
-                'Please sign in with your corporate credentials',
-                style: Theme.of(context).textTheme.bodyMedium,
-              ),
-
-              const SizedBox(height: 28),
-              
-              // MOCK ROLE SELECTOR BANNER (Riverpod Reactive)
-              Container(
-                padding: const EdgeInsets.all(12),
-                decoration: BoxDecoration(
-                  color: isDark ? AppColors.surfaceDark : AppColors.primaryContainer.withOpacity(0.4),
-                  borderRadius: BorderRadius.circular(AppConstants.radiusM),
-                  border: Border.all(color: AppColors.primary.withOpacity(0.2)),
                 ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
+              ),
+            ),
+          ),
+
+          // ── Form Panel ──────────────────────────────────────────────────
+          Positioned(
+            top: size.height * 0.29,
+            left: 0,
+            right: 0,
+            bottom: 0,
+            child: SingleChildScrollView(
+              padding: EdgeInsets.only(
+                top: size.height * 0.06,
+                left: AppConstants.pagePaddingH,
+                right: AppConstants.pagePaddingH,
+                bottom: 32,
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  // Role Selector Label
+                  Text(
+                    'Select Portal Role',
+                    style: Theme.of(context).textTheme.labelLarge?.copyWith(
+                          fontWeight: FontWeight.w700,
+                        ),
+                  ),
+                  const SizedBox(height: AppConstants.spaceM),
+
+                  // ── Role Chip Row ──────────────────────────────────────
+                  SizedBox(
+                    height: 42,
+                    child: ListView(
+                      scrollDirection: Axis.horizontal,
+                      children: UserRole.values.map((role) {
+                        final isSelected = role == _selectedRole;
+                        return Padding(
+                          padding: const EdgeInsets.only(right: AppConstants.spaceS),
+                          child: FilterChip(
+                            label: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Icon(
+                                  _getRoleIcon(role),
+                                  size: 14,
+                                  color: isSelected ? Colors.white : AppColors.textSecondaryLight,
+                                ),
+                                const SizedBox(width: 5),
+                                Text(role.label),
+                              ],
+                            ),
+                            selected: isSelected,
+                            onSelected: (_) => setState(() => _selectedRole = role),
+                            selectedColor: AppColors.primary,
+                            checkmarkColor: Colors.white,
+                            labelStyle: TextStyle(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w600,
+                              color: isSelected ? Colors.white : AppColors.textSecondaryLight,
+                            ),
+                            backgroundColor: Theme.of(context).colorScheme.surfaceContainerHighest,
+                            side: BorderSide(
+                              color: isSelected ? AppColors.primary : AppColors.cardBorderLight,
+                            ),
+                            shape: RoundedRectangleBorder(
+                              borderRadius: BorderRadius.circular(AppConstants.radiusCircle),
+                            ),
+                            showCheckmark: false,
+                            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+                          ),
+                        );
+                      }).toList(),
+                    ),
+                  ),
+
+                  const SizedBox(height: AppConstants.spaceXXL),
+
+                  AppTextField(
+                    label: 'Employee ID',
+                    hint: 'e.g. EMP001',
+                    prefixIcon: Icons.badge_outlined,
+                    controller: _idController,
+                  ),
+                  const SizedBox(height: AppConstants.spaceXL),
+                  AppTextField(
+                    label: 'Password',
+                    hint: 'Enter your password',
+                    prefixIcon: Icons.lock_outline_rounded,
+                    controller: _passwordController,
+                    obscureText: _obscurePassword,
+                    suffixIcon: IconButton(
+                      icon: Icon(
+                        _obscurePassword
+                            ? Icons.visibility_off_outlined
+                            : Icons.visibility_outlined,
+                        size: 18,
+                      ),
+                      onPressed: () =>
+                          setState(() => _obscurePassword = !_obscurePassword),
+                    ),
+                  ),
+
+                  Align(
+                    alignment: Alignment.centerRight,
+                    child: TextButton(
+                      onPressed: () {},
+                      child: const Text('Forgot Password?'),
+                    ),
+                  ),
+
+                  const SizedBox(height: AppConstants.spaceL),
+
+                  AppPrimaryButton(
+                    text: 'Sign in as ${_selectedRole.label}',
+                    icon: Icons.login_rounded,
+                    isLoading: authState.isLoading,
+                    onPressed: _handleLogin,
+                  ),
+
+                  const SizedBox(height: AppConstants.spaceXXL),
+
+                  // Security note
+                  Center(
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
                       children: [
-                        const Icon(Icons.swap_horiz_rounded, size: 18, color: AppColors.primary),
+                        Icon(
+                          Icons.lock_outlined,
+                          size: 12,
+                          color: AppColors.textMutedLight,
+                        ),
                         const SizedBox(width: 6),
                         Text(
-                          'UI MODE SWITCHER (TEST ROLES)',
-                          style: TextStyle(
-                            fontSize: 11,
-                            fontWeight: FontWeight.bold,
-                            color: isDark ? Colors.white70 : AppColors.primary,
-                            letterSpacing: 0.5,
-                          ),
+                          'Secured by 256-bit TLS encryption',
+                          style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                                color: AppColors.textMutedLight,
+                              ),
                         ),
                       ],
                     ),
-                    const SizedBox(height: 8),
-                    DropdownButtonHideUnderline(
-                      child: DropdownButton<UserRole>(
-                        value: _selectedRole,
-                        isExpanded: true,
-                        icon: const Icon(Icons.arrow_drop_down_circle_outlined, color: AppColors.primary),
-                        items: UserRole.values.map((role) {
-                          return DropdownMenuItem<UserRole>(
-                            value: role,
-                            child: Row(
-                              children: [
-                                Icon(_getRoleIcon(role), size: 18, color: AppColors.primary),
-                                const SizedBox(width: 8),
-                                Text(
-                                  role.label,
-                                  style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
-                                ),
-                              ],
-                            ),
-                          );
-                        }).toList(),
-                        onChanged: (role) {
-                          if (role != null) setState(() => _selectedRole = role);
-                        },
-                      ),
-                    ),
-                  ],
-                ),
+                  ),
+                ],
               ),
-
-              const SizedBox(height: 24),
-              AppTextField(
-                label: 'Employee ID / Username',
-                hint: 'e.g. EMP001',
-                prefixIcon: Icons.badge_outlined,
-                controller: _idController,
-              ),
-              const SizedBox(height: 16),
-              AppTextField(
-                label: 'Password',
-                hint: 'Enter your password',
-                prefixIcon: Icons.lock_outline_rounded,
-                controller: _passwordController,
-                obscureText: _obscurePassword,
-                suffixIcon: IconButton(
-                  icon: Icon(_obscurePassword ? Icons.visibility_off : Icons.visibility, size: 20),
-                  onPressed: () => setState(() => _obscurePassword = !_obscurePassword),
-                ),
-              ),
-              
-              const SizedBox(height: 12),
-              Align(
-                alignment: Alignment.centerRight,
-                child: TextButton(
-                  onPressed: () {},
-                  child: const Text('Forgot Password?'),
-                ),
-              ),
-
-              const SizedBox(height: 24),
-              AppPrimaryButton(
-                text: 'Sign In as ${_selectedRole.label}',
-                icon: Icons.login_rounded,
-                isLoading: authState.isLoading,
-                onPressed: _handleLogin,
-              ),
-            ],
+            ),
           ),
-        ),
+        ],
       ),
     );
   }
 
   IconData _getRoleIcon(UserRole role) {
     switch (role) {
-      case UserRole.employee: return Icons.person_outline;
-      case UserRole.driver: return Icons.directions_car_outlined;
-      case UserRole.hr: return Icons.people_alt_outlined;
-      case UserRole.accounts: return Icons.account_balance_wallet_outlined;
-      case UserRole.admin: return Icons.admin_panel_settings_outlined;
+      case UserRole.employee:
+        return Icons.person_outline;
+      case UserRole.driver:
+        return Icons.directions_car_outlined;
+      case UserRole.hr:
+        return Icons.people_alt_outlined;
+      case UserRole.accounts:
+        return Icons.account_balance_wallet_outlined;
+      case UserRole.admin:
+        return Icons.admin_panel_settings_outlined;
     }
   }
 }

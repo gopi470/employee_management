@@ -50,7 +50,7 @@ class VehicleInspectionScreen extends ConsumerWidget {
                 child: SwitchListTile(
                   title: Text(item, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
                   value: isPassed,
-                  activeColor: AppColors.success,
+                  activeThumbColor: AppColors.success,
                   secondary: Icon(
                     isPassed ? Icons.check_circle_outlined : Icons.warning_amber_rounded,
                     color: isPassed ? AppColors.success : AppColors.error,
@@ -60,7 +60,7 @@ class VehicleInspectionScreen extends ConsumerWidget {
                   },
                 ),
               );
-            }).toList(),
+            }),
 
             const SizedBox(height: 20),
             AppPrimaryButton(

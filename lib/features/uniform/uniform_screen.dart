@@ -24,14 +24,13 @@ class _UniformScreenState extends State<UniformScreen> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Card(
-              color: AppColors.primaryContainer.withOpacity(0.4),
-              child: const Padding(
-                padding: EdgeInsets.all(14.0),
+              child: Padding(
+                padding: const EdgeInsets.all(14.0),
                 child: Row(
                   children: [
-                    Icon(Icons.info_outline, color: AppColors.primary),
-                    SizedBox(width: 10),
-                    Expanded(
+                    const Icon(Icons.info_outline, color: AppColors.primary),
+                    const SizedBox(width: 10),
+                    const Expanded(
                       child: Text(
                         'Requests are fulfilled by HR & Logistics depot upon manager approval.',
                         style: TextStyle(fontSize: 12, fontWeight: FontWeight.w500),
@@ -46,7 +45,7 @@ class _UniformScreenState extends State<UniformScreen> {
             const Text('Item Type', style: TextStyle(fontWeight: FontWeight.w600)),
             const SizedBox(height: 8),
             DropdownButtonFormField<String>(
-              value: _selectedItem,
+              initialValue: _selectedItem,
               decoration: const InputDecoration(prefixIcon: Icon(Icons.checkroom_outlined)),
               items: ['Work Uniform Shirt', 'Safety Steel Boots', 'Lusail ID Card Re-issue', 'Company Tie', 'Safety Helmet']
                   .map((item) => DropdownMenuItem(value: item, child: Text(item)))

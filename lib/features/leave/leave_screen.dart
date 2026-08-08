@@ -55,7 +55,7 @@ class _LeaveScreenState extends ConsumerState<LeaveScreen> with SingleTickerProv
                 const Text('Leave Type', style: TextStyle(fontWeight: FontWeight.w600)),
                 const SizedBox(height: 8),
                 DropdownButtonFormField<String>(
-                  value: _selectedLeaveType,
+                  initialValue: _selectedLeaveType,
                   decoration: const InputDecoration(prefixIcon: Icon(Icons.category_outlined)),
                   items: ['Annual Leave', 'Sick Leave', 'Casual Leave', 'Emergency Leave']
                       .map((type) => DropdownMenuItem(value: type, child: Text(type)))

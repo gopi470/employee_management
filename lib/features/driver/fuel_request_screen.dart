@@ -97,9 +97,9 @@ class _FuelRequestScreenState extends ConsumerState<FuelRequestScreen> {
             Container(
               height: 120,
               decoration: BoxDecoration(
-                color: AppColors.primaryContainer.withOpacity(0.3),
+                color: AppColors.primaryContainer.withValues(alpha: 0.3),
                 borderRadius: BorderRadius.circular(12),
-                border: Border.all(color: AppColors.primary.withOpacity(0.3), style: BorderStyle.solid),
+                border: Border.all(color: AppColors.primary.withValues(alpha: 0.3), style: BorderStyle.solid),
               ),
               child: Center(
                 child: Column(

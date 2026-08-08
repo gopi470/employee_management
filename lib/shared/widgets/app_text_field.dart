@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import '../../core/constants/app_colors.dart';
 import '../../core/constants/app_constants.dart';
 
 class AppTextField extends StatelessWidget {
@@ -12,6 +11,7 @@ class AppTextField extends StatelessWidget {
   final TextInputType keyboardType;
   final int maxLines;
   final ValueChanged<String>? onChanged;
+  final String? helperText;
 
   const AppTextField({
     super.key,
@@ -24,6 +24,7 @@ class AppTextField extends StatelessWidget {
     this.keyboardType = TextInputType.text,
     this.maxLines = 1,
     this.onChanged,
+    this.helperText,
   });
 
   @override
@@ -33,23 +34,24 @@ class AppTextField extends StatelessWidget {
       children: [
         Text(
           label,
-          style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+          style: Theme.of(context).textTheme.labelLarge?.copyWith(
                 fontWeight: FontWeight.w600,
-                color: Theme.of(context).brightness == Brightness.light
-                    ? AppColors.textPrimaryLight
-                    : AppColors.textPrimaryDark,
               ),
         ),
-        const SizedBox(height: 6),
+        const SizedBox(height: AppConstants.spaceS),
         TextField(
           controller: controller,
           obscureText: obscureText,
           keyboardType: keyboardType,
           maxLines: maxLines,
           onChanged: onChanged,
+          style: Theme.of(context).textTheme.bodyLarge,
           decoration: InputDecoration(
             hintText: hint,
-            prefixIcon: prefixIcon != null ? Icon(prefixIcon, size: 20) : null,
+            helperText: helperText,
+            prefixIcon: prefixIcon != null
+                ? Icon(prefixIcon, size: AppConstants.iconS)
+                : null,
             suffixIcon: suffixIcon,
           ),
         ),

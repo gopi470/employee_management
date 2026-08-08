@@ -46,7 +46,7 @@ class _LusailGSSAppState extends ConsumerState<LusailGSSApp> {
     final settingsState = ref.watch(settingsProvider);
 
     return MaterialApp(
-      title: 'LusailGSS Employee Portal',
+      title: AppConstants.appName,
       debugShowCheckedModeBanner: false,
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
@@ -62,21 +62,34 @@ class _LusailGSSAppState extends ConsumerState<LusailGSSApp> {
   }
 
   Widget _buildMainShell(UserRole role) {
-    final List<Widget> pages = _getPagesForRole(role);
-    final List<BottomNavigationBarItem> navItems = _getNavItemsForRole(role);
+    final pages = _getPagesForRole(role);
+    final destinations = _getDestinationsForRole(role);
+
+    // Clamp index in case role switched and new role has fewer tabs
+    final safeIndex = _currentIndex < pages.length ? _currentIndex : 0;
 
     return Scaffold(
       body: IndexedStack(
-        index: _currentIndex < pages.length ? _currentIndex : 0,
+        index: safeIndex,
         children: pages,
       ),
-      bottomNavigationBar: BottomNavigationBar(
-        currentIndex: _currentIndex < navItems.length ? _currentIndex : 0,
-        onTap: (index) => setState(() => _currentIndex = index),
-        type: BottomNavigationBarType.fixed,
-        selectedItemColor: Theme.of(context).primaryColor,
-        unselectedItemColor: Colors.grey,
-        items: navItems,
+      bottomNavigationBar: Container(
+        decoration: BoxDecoration(
+          border: Border(
+            top: BorderSide(
+              color: Theme.of(context).colorScheme.outline,
+              width: 0.5,
+            ),
+          ),
+        ),
+        child: NavigationBar(
+          selectedIndex: safeIndex,
+          onDestinationSelected: (index) {
+            setState(() => _currentIndex = index);
+          },
+          destinations: destinations,
+          animationDuration: const Duration(milliseconds: 300),
+        ),
       ),
     );
   }
@@ -124,45 +137,45 @@ class _LusailGSSAppState extends ConsumerState<LusailGSSApp> {
     }
   }
 
-  List<BottomNavigationBarItem> _getNavItemsForRole(UserRole role) {
+  List<NavigationDestination> _getDestinationsForRole(UserRole role) {
     switch (role) {
       case UserRole.employee:
         return const [
-          BottomNavigationBarItem(icon: Icon(Icons.dashboard_outlined), label: 'Home'),
-          BottomNavigationBarItem(icon: Icon(Icons.fingerprint), label: 'Attendance'),
-          BottomNavigationBarItem(icon: Icon(Icons.event_note), label: 'Leave'),
-          BottomNavigationBarItem(icon: Icon(Icons.checkroom), label: 'Uniform'),
-          BottomNavigationBarItem(icon: Icon(Icons.person_outline), label: 'Profile'),
+          NavigationDestination(icon: Icon(Icons.dashboard_outlined), selectedIcon: Icon(Icons.dashboard_rounded), label: 'Home'),
+          NavigationDestination(icon: Icon(Icons.fingerprint), selectedIcon: Icon(Icons.fingerprint), label: 'Attendance'),
+          NavigationDestination(icon: Icon(Icons.event_note_outlined), selectedIcon: Icon(Icons.event_note_rounded), label: 'Leave'),
+          NavigationDestination(icon: Icon(Icons.checkroom_outlined), selectedIcon: Icon(Icons.checkroom_rounded), label: 'Uniforms'),
+          NavigationDestination(icon: Icon(Icons.person_outline_rounded), selectedIcon: Icon(Icons.person_rounded), label: 'Profile'),
         ];
       case UserRole.driver:
         return const [
-          BottomNavigationBarItem(icon: Icon(Icons.directions_car_outlined), label: 'Trips'),
-          BottomNavigationBarItem(icon: Icon(Icons.fingerprint), label: 'Attendance'),
-          BottomNavigationBarItem(icon: Icon(Icons.local_gas_station_outlined), label: 'Fuel'),
-          BottomNavigationBarItem(icon: Icon(Icons.fact_check_outlined), label: 'Inspection'),
-          BottomNavigationBarItem(icon: Icon(Icons.person_outline), label: 'Profile'),
+          NavigationDestination(icon: Icon(Icons.directions_car_outlined), selectedIcon: Icon(Icons.directions_car_rounded), label: 'Trips'),
+          NavigationDestination(icon: Icon(Icons.fingerprint), selectedIcon: Icon(Icons.fingerprint), label: 'Attendance'),
+          NavigationDestination(icon: Icon(Icons.local_gas_station_outlined), selectedIcon: Icon(Icons.local_gas_station_rounded), label: 'Fuel'),
+          NavigationDestination(icon: Icon(Icons.fact_check_outlined), selectedIcon: Icon(Icons.fact_check_rounded), label: 'Inspection'),
+          NavigationDestination(icon: Icon(Icons.person_outline_rounded), selectedIcon: Icon(Icons.person_rounded), label: 'Profile'),
         ];
       case UserRole.hr:
         return const [
-          BottomNavigationBarItem(icon: Icon(Icons.dashboard_outlined), label: 'HR Home'),
-          BottomNavigationBarItem(icon: Icon(Icons.people_alt_outlined), label: 'Staff'),
-          BottomNavigationBarItem(icon: Icon(Icons.event_available), label: 'Leaves'),
-          BottomNavigationBarItem(icon: Icon(Icons.notifications_none), label: 'Alerts'),
-          BottomNavigationBarItem(icon: Icon(Icons.person_outline), label: 'Profile'),
+          NavigationDestination(icon: Icon(Icons.dashboard_outlined), selectedIcon: Icon(Icons.dashboard_rounded), label: 'HR Home'),
+          NavigationDestination(icon: Icon(Icons.people_alt_outlined), selectedIcon: Icon(Icons.people_alt_rounded), label: 'Staff'),
+          NavigationDestination(icon: Icon(Icons.event_available_outlined), selectedIcon: Icon(Icons.event_available_rounded), label: 'Leaves'),
+          NavigationDestination(icon: Icon(Icons.notifications_outlined), selectedIcon: Icon(Icons.notifications_rounded), label: 'Alerts'),
+          NavigationDestination(icon: Icon(Icons.person_outline_rounded), selectedIcon: Icon(Icons.person_rounded), label: 'Profile'),
         ];
       case UserRole.accounts:
         return const [
-          BottomNavigationBarItem(icon: Icon(Icons.account_balance_wallet_outlined), label: 'Accounts'),
-          BottomNavigationBarItem(icon: Icon(Icons.payments_outlined), label: 'Payroll'),
-          BottomNavigationBarItem(icon: Icon(Icons.notifications_none), label: 'Alerts'),
-          BottomNavigationBarItem(icon: Icon(Icons.person_outline), label: 'Profile'),
+          NavigationDestination(icon: Icon(Icons.account_balance_wallet_outlined), selectedIcon: Icon(Icons.account_balance_wallet_rounded), label: 'Accounts'),
+          NavigationDestination(icon: Icon(Icons.payments_outlined), selectedIcon: Icon(Icons.payments_rounded), label: 'Payroll'),
+          NavigationDestination(icon: Icon(Icons.notifications_outlined), selectedIcon: Icon(Icons.notifications_rounded), label: 'Alerts'),
+          NavigationDestination(icon: Icon(Icons.person_outline_rounded), selectedIcon: Icon(Icons.person_rounded), label: 'Profile'),
         ];
       case UserRole.admin:
         return const [
-          BottomNavigationBarItem(icon: Icon(Icons.admin_panel_settings_outlined), label: 'Admin'),
-          BottomNavigationBarItem(icon: Icon(Icons.people_alt_outlined), label: 'Staff'),
-          BottomNavigationBarItem(icon: Icon(Icons.payments_outlined), label: 'Payroll'),
-          BottomNavigationBarItem(icon: Icon(Icons.person_outline), label: 'Profile'),
+          NavigationDestination(icon: Icon(Icons.admin_panel_settings_outlined), selectedIcon: Icon(Icons.admin_panel_settings_rounded), label: 'Admin'),
+          NavigationDestination(icon: Icon(Icons.people_alt_outlined), selectedIcon: Icon(Icons.people_alt_rounded), label: 'Staff'),
+          NavigationDestination(icon: Icon(Icons.payments_outlined), selectedIcon: Icon(Icons.payments_rounded), label: 'Payroll'),
+          NavigationDestination(icon: Icon(Icons.person_outline_rounded), selectedIcon: Icon(Icons.person_rounded), label: 'Profile'),
         ];
     }
   }
