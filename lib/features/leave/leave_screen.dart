@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../core/constants/app_colors.dart';
+import '../../core/constants/app_constants.dart';
 import '../../core/providers/leave_provider.dart';
 import '../../shared/widgets/app_buttons.dart';
 import '../../shared/widgets/app_cards.dart';
+import '../../shared/widgets/app_error_widget.dart';
 import '../../shared/widgets/app_text_field.dart';
 
 class LeaveScreen extends ConsumerStatefulWidget {
@@ -27,6 +28,15 @@ class _LeaveScreenState extends ConsumerState<LeaveScreen> with SingleTickerProv
   }
 
   @override
+  void dispose() {
+    _tabController.dispose();
+    _reasonController.dispose();
+    _fromDateController.dispose();
+    _toDateController.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     final leaveState = ref.watch(leaveProvider);
 
@@ -35,8 +45,6 @@ class _LeaveScreenState extends ConsumerState<LeaveScreen> with SingleTickerProv
         title: const Text('Leave Management'),
         bottom: TabBar(
           controller: _tabController,
-          labelColor: AppColors.primary,
-          indicatorColor: AppColors.primary,
           tabs: const [
             Tab(text: 'Apply Leave'),
             Tab(text: 'My Leave History'),
@@ -46,14 +54,24 @@ class _LeaveScreenState extends ConsumerState<LeaveScreen> with SingleTickerProv
       body: TabBarView(
         controller: _tabController,
         children: [
-          // Apply Leave Tab (Riverpod Submit Action)
+          // Apply Leave Tab
           SingleChildScrollView(
-            padding: const EdgeInsets.all(16.0),
+            padding: const EdgeInsets.symmetric(
+              horizontal: AppConstants.pagePaddingH,
+              vertical: AppConstants.pagePaddingV,
+            ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Text('Leave Type', style: TextStyle(fontWeight: FontWeight.w600)),
-                const SizedBox(height: 8),
+                if (leaveState.error != null)
+                  AppErrorWidget(
+                    message: leaveState.error!,
+                    compact: true,
+                    onRetry: () => ref.read(leaveProvider.notifier).clearError(),
+                  ),
+
+                Text('Leave Type', style: Theme.of(context).textTheme.labelLarge?.copyWith(fontWeight: FontWeight.w700)),
+                const SizedBox(height: AppConstants.spaceS),
                 DropdownButtonFormField<String>(
                   initialValue: _selectedLeaveType,
                   decoration: const InputDecoration(prefixIcon: Icon(Icons.category_outlined)),
@@ -64,16 +82,16 @@ class _LeaveScreenState extends ConsumerState<LeaveScreen> with SingleTickerProv
                     if (val != null) setState(() => _selectedLeaveType = val);
                   },
                 ),
-                const SizedBox(height: 16),
+                const SizedBox(height: AppConstants.spaceL),
 
                 Row(
                   children: [
                     Expanded(child: AppTextField(label: 'From Date', hint: '2026-08-15', prefixIcon: Icons.calendar_month_outlined, controller: _fromDateController)),
-                    const SizedBox(width: 12),
+                    const SizedBox(width: AppConstants.spaceM),
                     Expanded(child: AppTextField(label: 'To Date', hint: '2026-08-22', prefixIcon: Icons.calendar_month_outlined, controller: _toDateController)),
                   ],
                 ),
-                const SizedBox(height: 16),
+                const SizedBox(height: AppConstants.spaceL),
 
                 AppTextField(
                   label: 'Reason for Leave',
@@ -82,64 +100,79 @@ class _LeaveScreenState extends ConsumerState<LeaveScreen> with SingleTickerProv
                   controller: _reasonController,
                 ),
 
-                const SizedBox(height: 24),
+                const SizedBox(height: AppConstants.spaceXXL),
                 AppPrimaryButton(
                   text: 'Submit Leave Request',
                   icon: Icons.send_rounded,
-                  isLoading: leaveState.isSubmitting,
-                  onPressed: () {
+                  isLoading: leaveState.isLoading,
+                  onPressed: () async {
                     if (_reasonController.text.isEmpty) {
                       ScaffoldMessenger.of(context).showSnackBar(
                         const SnackBar(content: Text('Please enter a reason for leave request.')),
                       );
                       return;
                     }
-                    ref.read(leaveProvider.notifier).applyLeave(
+                    final messenger = ScaffoldMessenger.of(context);
+                    await ref.read(leaveProvider.notifier).applyLeave(
                       type: _selectedLeaveType,
                       fromDate: _fromDateController.text,
                       toDate: _toDateController.text,
                       reason: _reasonController.text,
                       days: 7,
                     );
-                    _reasonController.clear();
-                    _tabController.animateTo(1);
-                    ScaffoldMessenger.of(context).showSnackBar(
-                      const SnackBar(content: Text('Leave Request Submitted Successfully!')),
-                    );
+                    if (mounted && ref.read(leaveProvider).error == null) {
+                      _reasonController.clear();
+                      _tabController.animateTo(1);
+                      messenger.showSnackBar(
+                        SnackBar(content: Text(ref.read(leaveProvider).successMessage ?? 'Leave Request Submitted Successfully!')),
+                      );
+                    }
                   },
                 ),
               ],
             ),
           ),
 
-          // Leave History Tab (Reactive State Stream)
-          ListView(
-            padding: const EdgeInsets.all(16.0),
-            children: leaveState.leaveRequests.map((req) => Card(
-              margin: const EdgeInsets.only(bottom: 12),
-              child: Padding(
-                padding: const EdgeInsets.all(16.0),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: [
-                        Text(req['id'], style: const TextStyle(fontWeight: FontWeight.bold, color: AppColors.textSecondaryLight)),
-                        AppStatusBadge(status: req['status']),
-                      ],
-                    ),
-                    const SizedBox(height: 8),
-                    Text(req['type'], style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
-                    const SizedBox(height: 4),
-                    Text('${req['fromDate']}  ➔  ${req['toDate']} (${req['days']} Days)', style: const TextStyle(fontSize: 13)),
-                    const SizedBox(height: 8),
-                    Text('Reason: ${req['reason']}', style: const TextStyle(fontSize: 12, color: AppColors.textSecondaryLight)),
-                  ],
+          // Leave History Tab
+          leaveState.isLoading && leaveState.requests.isEmpty
+              ? const Padding(
+                  padding: EdgeInsets.all(AppConstants.pagePaddingH),
+                  child: AppSkeletonLoader(itemCount: 4),
+                )
+              : ListView.builder(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: AppConstants.pagePaddingH,
+                    vertical: AppConstants.pagePaddingV,
+                  ),
+                  itemCount: leaveState.requests.length,
+                  itemBuilder: (context, index) {
+                    final req = leaveState.requests[index];
+                    return Card(
+                      margin: const EdgeInsets.only(bottom: AppConstants.spaceM),
+                      child: Padding(
+                        padding: const EdgeInsets.all(AppConstants.cardPaddingH),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Row(
+                              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                              children: [
+                                Text(req.id, style: Theme.of(context).textTheme.labelSmall?.copyWith(fontWeight: FontWeight.w700)),
+                                AppStatusBadge(status: req.status),
+                              ],
+                            ),
+                            const SizedBox(height: AppConstants.spaceS),
+                            Text(req.type, style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
+                            const SizedBox(height: AppConstants.spaceXS),
+                            Text('${req.fromDate}  ➔  ${req.toDate} (${req.days} Days)', style: Theme.of(context).textTheme.bodyMedium),
+                            const SizedBox(height: AppConstants.spaceS),
+                            Text('Reason: ${req.reason}', style: Theme.of(context).textTheme.bodySmall),
+                          ],
+                        ),
+                      ),
+                    );
+                  },
                 ),
-              ),
-            )).toList(),
-          ),
         ],
       ),
     );

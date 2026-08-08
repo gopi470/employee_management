@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
+import '../../core/constants/app_constants.dart';
 import '../../core/providers/driver_provider.dart';
 import '../../shared/widgets/app_buttons.dart';
 import '../../shared/widgets/app_cards.dart';
@@ -19,19 +20,31 @@ class _FuelRequestScreenState extends ConsumerState<FuelRequestScreen> {
   final _stationController = TextEditingController(text: 'Woqod Lusail Express');
 
   @override
+  void dispose() {
+    _odometerController.dispose();
+    _amountController.dispose();
+    _litersController.dispose();
+    _stationController.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     final driverState = ref.watch(driverProvider);
 
     return Scaffold(
       appBar: AppBar(title: const Text('Fuel Refill & Reimbursement')),
       body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16.0),
+        padding: const EdgeInsets.symmetric(
+          horizontal: AppConstants.pagePaddingH,
+          vertical: AppConstants.pagePaddingV,
+        ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Card(
               child: Padding(
-                padding: const EdgeInsets.all(16.0),
+                padding: const EdgeInsets.all(AppConstants.cardPaddingH),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: const [
@@ -48,7 +61,7 @@ class _FuelRequestScreenState extends ConsumerState<FuelRequestScreen> {
                 ),
               ),
             ),
-            const SizedBox(height: 20),
+            const SizedBox(height: AppConstants.spaceL),
 
             TextField(
               controller: _odometerController,
@@ -59,7 +72,7 @@ class _FuelRequestScreenState extends ConsumerState<FuelRequestScreen> {
               ),
               keyboardType: TextInputType.number,
             ),
-            const SizedBox(height: 14),
+            const SizedBox(height: AppConstants.spaceM),
 
             TextField(
               controller: _amountController,
@@ -70,7 +83,7 @@ class _FuelRequestScreenState extends ConsumerState<FuelRequestScreen> {
               ),
               keyboardType: TextInputType.number,
             ),
-            const SizedBox(height: 14),
+            const SizedBox(height: AppConstants.spaceM),
 
             TextField(
               controller: _litersController,
@@ -81,7 +94,7 @@ class _FuelRequestScreenState extends ConsumerState<FuelRequestScreen> {
               ),
               keyboardType: TextInputType.number,
             ),
-            const SizedBox(height: 14),
+            const SizedBox(height: AppConstants.spaceM),
 
             TextField(
               controller: _stationController,
@@ -91,14 +104,14 @@ class _FuelRequestScreenState extends ConsumerState<FuelRequestScreen> {
                 prefixIcon: Icon(Icons.location_on_outlined),
               ),
             ),
-            const SizedBox(height: 16),
+            const SizedBox(height: AppConstants.spaceL),
 
             // Receipt Photo Placeholder Upload Widget
             Container(
               height: 120,
               decoration: BoxDecoration(
                 color: AppColors.primaryContainer.withValues(alpha: 0.3),
-                borderRadius: BorderRadius.circular(12),
+                borderRadius: BorderRadius.circular(AppConstants.radiusM),
                 border: Border.all(color: AppColors.primary.withValues(alpha: 0.3), style: BorderStyle.solid),
               ),
               child: Center(
@@ -113,44 +126,53 @@ class _FuelRequestScreenState extends ConsumerState<FuelRequestScreen> {
               ),
             ),
 
-            const SizedBox(height: 24),
+            const SizedBox(height: AppConstants.spaceXXL),
             AppPrimaryButton(
               text: 'Submit Fuel Claim for Approval',
               icon: Icons.send_rounded,
-              onPressed: () {
+              isLoading: driverState.isLoading,
+              onPressed: () async {
                 if (_amountController.text.isEmpty) {
                   ScaffoldMessenger.of(context).showSnackBar(
                     const SnackBar(content: Text('Please enter refill amount.')),
                   );
                   return;
                 }
-                ref.read(driverProvider.notifier).submitFuelClaim(
+                final messenger = ScaffoldMessenger.of(context);
+                await ref.read(driverProvider.notifier).submitFuelClaim(
                   vehicle: 'QATAR-44912',
                   amount: _amountController.text,
                   liters: _litersController.text.isEmpty ? '65' : _litersController.text,
                   station: _stationController.text,
                 );
-                _amountController.clear();
-                _litersController.clear();
-                ScaffoldMessenger.of(context).showSnackBar(
-                  const SnackBar(content: Text('Fuel Refill Claim Submitted to Accounts!')),
-                );
+                if (mounted) {
+                  _amountController.clear();
+                  _litersController.clear();
+                  messenger.showSnackBar(
+                    const SnackBar(content: Text('Fuel Refill Claim Submitted to Accounts!')),
+                  );
+                }
               },
             ),
 
-            const SizedBox(height: 24),
+            const SizedBox(height: AppConstants.sectionSpacing),
             Text('Submitted Fuel Claims', style: Theme.of(context).textTheme.titleMedium),
-            const SizedBox(height: 10),
+            const SizedBox(height: AppConstants.itemSpacing),
             ...driverState.fuelRequests.map((fuel) => Card(
-              margin: const EdgeInsets.only(bottom: 8),
+              margin: const EdgeInsets.only(bottom: AppConstants.spaceS),
               child: ListTile(
-                leading: CircleAvatar(
-                  backgroundColor: AppColors.primaryContainer,
+                leading: Container(
+                  width: 40,
+                  height: 40,
+                  decoration: BoxDecoration(
+                    color: AppColors.primaryContainer,
+                    borderRadius: BorderRadius.circular(AppConstants.radiusS),
+                  ),
                   child: const Icon(Icons.local_gas_station, color: AppColors.primary),
                 ),
-                title: Text('${fuel['vehicle']} • ${fuel['amount']}', style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
-                subtitle: Text('Station: ${fuel['station']} • Liters: ${fuel['liters']}'),
-                trailing: AppStatusBadge(status: fuel['status']),
+                title: Text('${fuel.vehicle} • ${fuel.amount}', style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
+                subtitle: Text('Station: ${fuel.station} • Liters: ${fuel.liters}'),
+                trailing: AppStatusBadge(status: fuel.status),
               ),
             )),
           ],

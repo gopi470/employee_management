@@ -1,68 +1,107 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../shared/dummy_data/mock_data.dart';
+import '../models/attendance_model.dart';
+import '../repositories/attendance_repository.dart';
+import 'repository_providers.dart';
+import 'auth_provider.dart';
 
-class AttendanceState {
+class AttendanceProviderState {
   final bool isCheckedIn;
   final String checkInTime;
   final String checkOutTime;
   final String workingHours;
-  final List<Map<String, dynamic>> history;
+  final List<AttendanceRecord> history;
+  final bool isLoading;
+  final String? error;
 
-  const AttendanceState({
-    this.isCheckedIn = true,
-    this.checkInTime = '07:45 AM',
+  const AttendanceProviderState({
+    this.isCheckedIn = false,
+    this.checkInTime = '--:--',
     this.checkOutTime = '--:--',
-    this.workingHours = '04h 57m',
-    this.history = MockData.attendanceHistory,
+    this.workingHours = '0h 0m',
+    this.history = const [],
+    this.isLoading = false,
+    this.error,
   });
 
-  AttendanceState copyWith({
+  AttendanceProviderState copyWith({
     bool? isCheckedIn,
     String? checkInTime,
     String? checkOutTime,
     String? workingHours,
-    List<Map<String, dynamic>>? history,
+    List<AttendanceRecord>? history,
+    bool? isLoading,
+    String? error,
+    bool clearError = false,
   }) {
-    return AttendanceState(
+    return AttendanceProviderState(
       isCheckedIn: isCheckedIn ?? this.isCheckedIn,
       checkInTime: checkInTime ?? this.checkInTime,
       checkOutTime: checkOutTime ?? this.checkOutTime,
       workingHours: workingHours ?? this.workingHours,
       history: history ?? this.history,
+      isLoading: isLoading ?? this.isLoading,
+      error: clearError ? null : (error ?? this.error),
     );
   }
 }
 
-class AttendanceNotifier extends StateNotifier<AttendanceState> {
-  AttendanceNotifier() : super(const AttendanceState());
+class AttendanceNotifier extends StateNotifier<AttendanceProviderState> {
+  final AttendanceRepository _repo;
+  final String _employeeId;
 
-  void toggleCheckIn() {
-    if (state.isCheckedIn) {
-      // Perform Check-Out
-      final updatedHistory = List<Map<String, dynamic>>.from(state.history);
-      updatedHistory.insert(0, {
-        'date': '2026-08-08',
-        'checkIn': state.checkInTime,
-        'checkOut': '04:30 PM',
-        'status': 'Present',
-        'hours': '8h 45m',
-      });
+  AttendanceNotifier(this._repo, this._employeeId)
+      : super(const AttendanceProviderState()) {
+    _loadStatus();
+  }
+
+  Future<void> _loadStatus() async {
+    state = state.copyWith(isLoading: true, clearError: true);
+    try {
+      final status = await _repo.getStatus(_employeeId);
       state = state.copyWith(
-        isCheckedIn: false,
-        checkOutTime: '04:30 PM',
-        history: updatedHistory,
+        isCheckedIn: status.isCheckedIn,
+        checkInTime: status.checkInTime,
+        checkOutTime: status.checkOutTime,
+        workingHours: status.workingHours,
+        history: status.history,
+        isLoading: false,
       );
-    } else {
-      // Perform Check-In
-      state = state.copyWith(
-        isCheckedIn: true,
-        checkInTime: '08:00 AM',
-        checkOutTime: '--:--',
-      );
+    } catch (e) {
+      state = state.copyWith(isLoading: false, error: e.toString());
     }
   }
+
+  Future<void> toggleCheckIn() async {
+    state = state.copyWith(isLoading: true, clearError: true);
+    try {
+      final AttendanceStatus status;
+      if (state.isCheckedIn) {
+        status = await _repo.checkOut(_employeeId);
+      } else {
+        status = await _repo.checkIn(_employeeId);
+      }
+      state = state.copyWith(
+        isCheckedIn: status.isCheckedIn,
+        checkInTime: status.checkInTime,
+        checkOutTime: status.checkOutTime,
+        workingHours: status.workingHours,
+        history: status.history,
+        isLoading: false,
+      );
+    } catch (e) {
+      state = state.copyWith(isLoading: false, error: e.toString());
+    }
+  }
+
+  Future<void> refresh() => _loadStatus();
+
+  void clearError() => state = state.copyWith(clearError: true);
 }
 
-final attendanceProvider = StateNotifierProvider<AttendanceNotifier, AttendanceState>((ref) {
-  return AttendanceNotifier();
+final attendanceProvider =
+    StateNotifierProvider<AttendanceNotifier, AttendanceProviderState>((ref) {
+  final repo = ref.watch(attendanceRepositoryProvider);
+  final authState = ref.watch(authProvider);
+  final employeeId = authState.currentUser?.id ?? 'EMP001';
+  return AttendanceNotifier(repo, employeeId);
 });

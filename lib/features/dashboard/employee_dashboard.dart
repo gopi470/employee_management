@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/constants/app_constants.dart';
+import '../../core/models/attendance_model.dart';
 import '../../core/providers/attendance_provider.dart';
 import '../../core/providers/auth_provider.dart';
 import '../../shared/widgets/app_cards.dart';
@@ -13,7 +14,7 @@ class EmployeeDashboard extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final authState = ref.watch(authProvider);
     final attendanceState = ref.watch(attendanceProvider);
-    final user = authState.currentUser ?? {};
+    final user = authState.currentUser;
     final isCheckedIn = attendanceState.isCheckedIn;
 
     return Scaffold(
@@ -23,7 +24,7 @@ class EmployeeDashboard extends ConsumerWidget {
             CircleAvatar(
               radius: 20,
               backgroundImage: NetworkImage(
-                user['avatar'] ?? 'https://i.pravatar.cc/150?img=11',
+                user?.avatar ?? 'https://i.pravatar.cc/150?img=11',
               ),
             ),
             const SizedBox(width: AppConstants.spaceM),
@@ -31,13 +32,13 @@ class EmployeeDashboard extends ConsumerWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  user['name'] ?? 'Ahmed Al-Mansoori',
+                  user?.name ?? 'Ahmed Al-Mansoori',
                   style: Theme.of(context).textTheme.titleSmall?.copyWith(
                         fontWeight: FontWeight.w700,
                       ),
                 ),
                 Text(
-                  user['department'] ?? 'Logistics Department',
+                  user?.department ?? 'Logistics Department',
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
               ],
@@ -369,7 +370,7 @@ class _QuickActionItem extends StatelessWidget {
 
 // ── Attendance History Tile ────────────────────────────────────────────────────
 class _AttendanceHistoryTile extends StatelessWidget {
-  final Map<String, dynamic> item;
+  final AttendanceRecord item;
 
   const _AttendanceHistoryTile({required this.item});
 
@@ -408,18 +409,18 @@ class _AttendanceHistoryTile extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    item['date'],
+                    item.date,
                     style: Theme.of(context).textTheme.titleSmall,
                   ),
                   const SizedBox(height: 2),
                   Text(
-                    'In: ${item['checkIn']}  ·  Out: ${item['checkOut']}  ·  ${item['hours']}',
+                    'In: ${item.checkIn}  ·  Out: ${item.checkOut}  ·  ${item.hours}',
                     style: Theme.of(context).textTheme.bodySmall,
                   ),
                 ],
               ),
             ),
-            AppStatusBadge(status: item['status']),
+            AppStatusBadge(status: item.status),
           ],
         ),
       ),

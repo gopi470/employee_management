@@ -10,7 +10,7 @@ class HrDashboard extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final leaveState = ref.watch(leaveProvider);
-    final pendingLeaves = leaveState.leaveRequests.where((req) => req['status'] == 'Pending').toList();
+    final pendingLeaves = leaveState.requests.where((req) => req.status == 'Pending').toList();
 
     return Scaffold(
       appBar: AppBar(
@@ -97,26 +97,26 @@ class HrDashboard extends ConsumerWidget {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             const Text('Ahmed Al-Mansoori', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
-                            Text('${req['type']} (${req['days']} days)', style: const TextStyle(fontSize: 12, color: AppColors.textSecondaryLight)),
-                            Text('${req['fromDate']} to ${req['toDate']}', style: const TextStyle(fontSize: 11)),
+                            Text('${req.type} (${req.days} days)', style: const TextStyle(fontSize: 12, color: AppColors.textSecondaryLight)),
+                            Text('${req.fromDate} to ${req.toDate}', style: const TextStyle(fontSize: 11)),
                           ],
                         ),
                       ),
                       IconButton(
                         icon: const Icon(Icons.check_circle_outline, color: AppColors.success),
                         onPressed: () {
-                          ref.read(leaveProvider.notifier).updateLeaveStatus(req['id'], 'Approved');
+                          ref.read(leaveProvider.notifier).updateLeaveStatus(req.id, 'Approved');
                           ScaffoldMessenger.of(context).showSnackBar(
-                            SnackBar(content: Text('Leave ${req['id']} Approved!')),
+                            SnackBar(content: Text('Leave ${req.id} Approved!')),
                           );
                         },
                       ),
                       IconButton(
                         icon: const Icon(Icons.highlight_off, color: AppColors.error),
                         onPressed: () {
-                          ref.read(leaveProvider.notifier).updateLeaveStatus(req['id'], 'Rejected');
+                          ref.read(leaveProvider.notifier).updateLeaveStatus(req.id, 'Rejected');
                           ScaffoldMessenger.of(context).showSnackBar(
-                            SnackBar(content: Text('Leave ${req['id']} Rejected!')),
+                            SnackBar(content: Text('Leave ${req.id} Rejected!')),
                           );
                         },
                       ),

@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
+import '../../core/constants/app_constants.dart';
 import '../../core/providers/attendance_provider.dart';
 import '../../shared/widgets/app_buttons.dart';
 import '../../shared/widgets/app_cards.dart';
+import '../../shared/widgets/app_error_widget.dart';
 
 class AttendanceScreen extends ConsumerWidget {
   const AttendanceScreen({super.key});
@@ -15,98 +17,157 @@ class AttendanceScreen extends ConsumerWidget {
 
     return Scaffold(
       appBar: AppBar(title: const Text('Attendance & Check-In')),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16.0),
-        child: Column(
-          children: [
-            // Live Digital Clock & Status Card
-            Card(
-              child: Padding(
-                padding: const EdgeInsets.all(20.0),
-                child: Column(
-                  children: [
-                    const Text('CURRENT SHIFT TIME', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, letterSpacing: 1, color: AppColors.textSecondaryLight)),
-                    const SizedBox(height: 8),
-                    Text(
-                      '08:42:15 AM',
-                      style: Theme.of(context).textTheme.displayLarge?.copyWith(fontSize: 34, fontWeight: FontWeight.bold, color: AppColors.primary),
-                    ),
-                    const SizedBox(height: 4),
-                    const Text('Friday, 07 August 2026', style: TextStyle(fontSize: 14, color: AppColors.textSecondaryLight)),
-                    const Divider(height: 32),
-                    
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceAround,
-                      children: [
-                        _buildTimeStat('CHECK IN', attendanceState.checkInTime, Icons.login_rounded, AppColors.success),
-                        _buildTimeStat('CHECK OUT', attendanceState.checkOutTime, Icons.logout_rounded, AppColors.error),
-                        _buildTimeStat('WORKING', attendanceState.workingHours, Icons.timer_outlined, AppColors.primary),
-                      ],
-                    ),
-                    
-                    const SizedBox(height: 24),
-                    // Animated Check-In / Check-Out Toggle Button (Riverpod Action)
-                    AppPrimaryButton(
-                      text: isCheckedIn ? 'SWIPE TO CHECK OUT' : 'SWIPE TO CHECK IN',
-                      icon: isCheckedIn ? Icons.logout_rounded : Icons.fingerprint,
-                      backgroundColor: isCheckedIn ? AppColors.error : AppColors.success,
-                      onPressed: () {
-                        ref.read(attendanceProvider.notifier).toggleCheckIn();
-                        ScaffoldMessenger.of(context).showSnackBar(
-                          SnackBar(content: Text(!isCheckedIn ? 'Successfully Checked In!' : 'Successfully Checked Out!')),
-                        );
-                      },
+      body: attendanceState.isLoading && attendanceState.history.isEmpty
+          ? const Padding(
+              padding: EdgeInsets.all(AppConstants.pagePaddingH),
+              child: AppSkeletonLoader(itemCount: 5),
+            )
+          : SingleChildScrollView(
+              padding: const EdgeInsets.symmetric(
+                horizontal: AppConstants.pagePaddingH,
+                vertical: AppConstants.pagePaddingV,
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  // Error Banner
+                  if (attendanceState.error != null)
+                    AppErrorWidget(
+                      message: attendanceState.error!,
+                      compact: true,
+                      onRetry: () => ref.read(attendanceProvider.notifier).refresh(),
                     ),
 
-                    const SizedBox(height: 12),
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      children: const [
-                        Icon(Icons.location_on_outlined, size: 16, color: AppColors.textSecondaryLight),
-                        SizedBox(width: 4),
-                        Text('GPS Stamp: Lusail HQ Depot (25.3892° N, 51.5364° E)', style: TextStyle(fontSize: 11, color: AppColors.textSecondaryLight)),
-                      ],
+                  // ── Status Card ──────────────────────────────────────────
+                  Card(
+                    child: Padding(
+                      padding: const EdgeInsets.all(AppConstants.cardPaddingH),
+                      child: Column(
+                        children: [
+                          Text(
+                            'CURRENT SHIFT TIME',
+                            style: TextStyle(
+                              fontSize: 11,
+                              fontWeight: FontWeight.w700,
+                              letterSpacing: 1.5,
+                              color: AppColors.textSecondaryLight,
+                            ),
+                          ),
+                          const SizedBox(height: AppConstants.spaceS),
+                          Text(
+                            '08:42:15 AM',
+                            style: Theme.of(context).textTheme.displayLarge?.copyWith(
+                                  fontSize: 36,
+                                  fontWeight: FontWeight.w800,
+                                  color: AppColors.primary,
+                                  letterSpacing: -1,
+                                ),
+                          ),
+                          const SizedBox(height: AppConstants.spaceXS),
+                          Text(
+                            'Friday, 07 August 2026',
+                            style: Theme.of(context).textTheme.bodySmall,
+                          ),
+                          const Divider(height: 32),
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.spaceAround,
+                            children: [
+                              _TimeStat(label: 'CHECK IN', value: attendanceState.checkInTime, icon: Icons.login_rounded, color: AppColors.success),
+                              Container(width: 1, height: 40, color: Theme.of(context).colorScheme.outline),
+                              _TimeStat(label: 'CHECK OUT', value: attendanceState.checkOutTime, icon: Icons.logout_rounded, color: AppColors.error),
+                              Container(width: 1, height: 40, color: Theme.of(context).colorScheme.outline),
+                              _TimeStat(label: 'WORKING', value: attendanceState.workingHours, icon: Icons.timer_outlined, color: AppColors.primary),
+                            ],
+                          ),
+                          const SizedBox(height: AppConstants.spaceXL),
+                          AppPrimaryButton(
+                            text: isCheckedIn ? 'Check Out' : 'Check In',
+                            icon: isCheckedIn ? Icons.logout_rounded : Icons.fingerprint,
+                            backgroundColor: isCheckedIn ? AppColors.error : AppColors.success,
+                            isLoading: attendanceState.isLoading,
+                            onPressed: () {
+                              ref.read(attendanceProvider.notifier).toggleCheckIn();
+                            },
+                          ),
+                          const SizedBox(height: AppConstants.spaceM),
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: const [
+                              Icon(Icons.location_on_outlined, size: 13, color: AppColors.textSecondaryLight),
+                              SizedBox(width: 4),
+                              Text(
+                                'GPS: Lusail HQ Depot (25.3892° N, 51.5364° E)',
+                                style: TextStyle(fontSize: 11, color: AppColors.textSecondaryLight),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
                     ),
-                  ],
-                ),
-              ),
-            ),
+                  ),
 
-            const SizedBox(height: 24),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Text('Monthly History Log', style: Theme.of(context).textTheme.titleMedium),
-                const Icon(Icons.filter_list_rounded),
-              ],
-            ),
-            const SizedBox(height: 10),
-            ...attendanceState.history.map((item) => Card(
-              margin: const EdgeInsets.only(bottom: 8),
-              child: ListTile(
-                leading: CircleAvatar(
-                  backgroundColor: AppColors.primaryContainer,
-                  child: const Icon(Icons.calendar_today_outlined, size: 18, color: AppColors.primary),
-                ),
-                title: Text(item['date'], style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
-                subtitle: Text('Check-In: ${item['checkIn']} • Out: ${item['checkOut']} (${item['hours']})'),
-                trailing: AppStatusBadge(status: item['status']),
+                  const SizedBox(height: AppConstants.sectionSpacing),
+
+                  // ── History ─────────────────────────────────────────────
+                  AppSectionHeader(
+                    title: 'Monthly History',
+                    actionLabel: 'Filter',
+                    onAction: () {},
+                  ),
+                  const SizedBox(height: AppConstants.itemSpacing),
+                  ...attendanceState.history.map((record) => Container(
+                    margin: const EdgeInsets.only(bottom: AppConstants.spaceS),
+                    decoration: BoxDecoration(
+                      color: Theme.of(context).colorScheme.surface,
+                      borderRadius: BorderRadius.circular(AppConstants.radiusM),
+                      border: Border.all(color: Theme.of(context).colorScheme.outline),
+                    ),
+                    child: ListTile(
+                      contentPadding: const EdgeInsets.symmetric(
+                        horizontal: AppConstants.spaceL,
+                        vertical: AppConstants.spaceXS,
+                      ),
+                      leading: Container(
+                        width: 40,
+                        height: 40,
+                        decoration: BoxDecoration(
+                          color: AppColors.primaryContainer,
+                          borderRadius: BorderRadius.circular(AppConstants.radiusS),
+                        ),
+                        child: const Icon(Icons.calendar_today_outlined, size: AppConstants.iconS, color: AppColors.primary),
+                      ),
+                      title: Text(record.date, style: Theme.of(context).textTheme.titleSmall),
+                      subtitle: Text(
+                        'In: ${record.checkIn}  ·  Out: ${record.checkOut}  ·  ${record.hours}',
+                        style: Theme.of(context).textTheme.bodySmall,
+                      ),
+                      trailing: AppStatusBadge(status: record.status),
+                    ),
+                  )),
+                ],
               ),
-            )),
-          ],
-        ),
-      ),
+            ),
     );
   }
+}
 
-  Widget _buildTimeStat(String label, String value, IconData icon, Color color) {
+class _TimeStat extends StatelessWidget {
+  final String label;
+  final String value;
+  final IconData icon;
+  final Color color;
+
+  const _TimeStat({required this.label, required this.value, required this.icon, required this.color});
+
+  @override
+  Widget build(BuildContext context) {
     return Column(
       children: [
-        Icon(icon, color: color, size: 20),
-        const SizedBox(height: 4),
-        Text(label, style: const TextStyle(fontSize: 10, fontWeight: FontWeight.bold, color: AppColors.textSecondaryLight)),
+        Icon(icon, color: color, size: AppConstants.iconS),
+        const SizedBox(height: AppConstants.spaceXS),
+        Text(label, style: TextStyle(fontSize: 9, fontWeight: FontWeight.w700, color: AppColors.textSecondaryLight, letterSpacing: 1)),
         const SizedBox(height: 2),
-        Text(value, style: TextStyle(fontSize: 14, fontWeight: FontWeight.bold, color: color)),
+        Text(value, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: color)),
       ],
     );
   }

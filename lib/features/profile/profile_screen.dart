@@ -12,7 +12,7 @@ class ProfileScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final authState = ref.watch(authProvider);
     final settingsState = ref.watch(settingsProvider);
-    final user = authState.currentUser ?? {};
+    final user = authState.currentUser;
     final isDark = settingsState.themeMode == ThemeMode.dark;
 
     return Scaffold(
@@ -23,11 +23,11 @@ class ProfileScreen extends ConsumerWidget {
           children: [
             CircleAvatar(
               radius: 44,
-              backgroundImage: NetworkImage(user['avatar'] ?? 'https://i.pravatar.cc/150?img=11'),
+              backgroundImage: NetworkImage(user?.avatar ?? 'https://i.pravatar.cc/150?img=11'),
             ),
             const SizedBox(height: 12),
-            Text(user['name'] ?? 'Ahmed Al-Mansoori', style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
-            Text('${user['roleLabel'] ?? "Lead Driver"} • ${user['department'] ?? "Logistics"} (${user['id'] ?? "EMP001"})', style: const TextStyle(fontSize: 13, color: AppColors.textSecondaryLight)),
+            Text(user?.name ?? 'Ahmed Al-Mansoori', style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+            Text('${user?.roleLabel ?? "Lead Driver"} • ${user?.department ?? "Logistics"} (${user?.id ?? "EMP001"})', style: const TextStyle(fontSize: 13, color: AppColors.textSecondaryLight)),
 
             const SizedBox(height: 24),
             Card(

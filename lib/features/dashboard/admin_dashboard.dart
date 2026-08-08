@@ -10,15 +10,15 @@ class AdminDashboard extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final authState = ref.watch(authProvider);
-    final user = authState.currentUser ?? {};
+    final user = authState.currentUser;
 
     return Scaffold(
       appBar: AppBar(
         title: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(user['name'] ?? 'Khalid Al-Thani', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold)),
-            Text('${user['roleLabel'] ?? "Operations Director"} • Super Admin', style: const TextStyle(fontSize: 11, color: AppColors.textSecondaryLight)),
+            Text(user?.name ?? 'Khalid Al-Thani', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold)),
+            Text('${user?.roleLabel ?? "Operations Director"} • Super Admin', style: const TextStyle(fontSize: 11, color: AppColors.textSecondaryLight)),
           ],
         ),
       ),

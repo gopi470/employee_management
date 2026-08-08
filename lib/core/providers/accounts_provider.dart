@@ -1,36 +1,75 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../models/payroll_model.dart';
+import '../repositories/accounts_repository.dart';
+import 'repository_providers.dart';
 
 class AccountsState {
-  final List<Map<String, dynamic>> payrollList;
+  final List<PayrollEntry> payrollList;
+  final bool isLoading;
+  final String? error;
+  final String? successMessage;
 
   const AccountsState({
-    this.payrollList = const [
-      {'id': 'EMP001', 'name': 'Ahmed Al-Mansoori', 'salary': '12,500 QAR', 'subtitle': 'Work Days: 26 • Overtime: 14 hrs', 'status': 'Pending'},
-      {'id': 'HR002', 'name': 'Fatima Al-Kuwari', 'salary': '18,000 QAR', 'subtitle': 'Work Days: 26 • Overtime: 0 hrs', 'status': 'Pending'},
-      {'id': 'ACC003', 'name': 'Tariq Hassan', 'salary': '16,500 QAR', 'subtitle': 'Work Days: 26 • Overtime: 5 hrs', 'status': 'Pending'},
-    ],
+    this.payrollList = const [],
+    this.isLoading = false,
+    this.error,
+    this.successMessage,
   });
 
   AccountsState copyWith({
-    List<Map<String, dynamic>>? payrollList,
+    List<PayrollEntry>? payrollList,
+    bool? isLoading,
+    String? error,
+    String? successMessage,
+    bool clearError = false,
+    bool clearSuccess = false,
   }) {
     return AccountsState(
       payrollList: payrollList ?? this.payrollList,
+      isLoading: isLoading ?? this.isLoading,
+      error: clearError ? null : (error ?? this.error),
+      successMessage: clearSuccess ? null : (successMessage ?? this.successMessage),
     );
   }
 }
 
 class AccountsNotifier extends StateNotifier<AccountsState> {
-  AccountsNotifier() : super(const AccountsState());
+  final AccountsRepository _repo;
 
-  void processAllPayroll() {
-    final updated = state.payrollList.map((item) {
-      return {...item, 'status': 'Processed'};
-    }).toList();
-    state = state.copyWith(payrollList: updated);
+  AccountsNotifier(this._repo) : super(const AccountsState()) {
+    _loadPayroll();
   }
+
+  Future<void> _loadPayroll() async {
+    state = state.copyWith(isLoading: true, clearError: true);
+    try {
+      final list = await _repo.getPayrollList();
+      state = state.copyWith(payrollList: list, isLoading: false);
+    } catch (e) {
+      state = state.copyWith(isLoading: false, error: e.toString());
+    }
+  }
+
+  Future<void> processAllPayroll() async {
+    state = state.copyWith(isLoading: true, clearError: true, clearSuccess: true);
+    try {
+      final processed = await _repo.processPayroll();
+      state = state.copyWith(
+        payrollList: processed,
+        isLoading: false,
+        successMessage: 'All payroll entries processed successfully.',
+      );
+    } catch (e) {
+      state = state.copyWith(isLoading: false, error: e.toString());
+    }
+  }
+
+  void clearError() => state = state.copyWith(clearError: true);
+  void clearSuccess() => state = state.copyWith(clearSuccess: true);
 }
 
-final accountsProvider = StateNotifierProvider<AccountsNotifier, AccountsState>((ref) {
-  return AccountsNotifier();
+final accountsProvider =
+    StateNotifierProvider<AccountsNotifier, AccountsState>((ref) {
+  final repo = ref.watch(accountsRepositoryProvider);
+  return AccountsNotifier(repo);
 });

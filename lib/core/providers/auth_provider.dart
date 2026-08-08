@@ -1,70 +1,88 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../constants/app_constants.dart';
-import '../../shared/dummy_data/mock_data.dart';
+import '../models/user_model.dart';
+import '../repositories/auth_repository.dart';
+import 'repository_providers.dart';
 
 class AuthState {
-  final Map<String, dynamic>? currentUser;
+  final UserModel? currentUser;
   final UserRole activeRole;
   final bool isAuthenticated;
   final bool isLoading;
+  final String? error;
 
   const AuthState({
     this.currentUser,
     this.activeRole = UserRole.employee,
     this.isAuthenticated = false,
     this.isLoading = false,
+    this.error,
   });
 
   AuthState copyWith({
-    Map<String, dynamic>? currentUser,
+    UserModel? currentUser,
     UserRole? activeRole,
     bool? isAuthenticated,
     bool? isLoading,
+    String? error,
+    bool clearError = false,
+    bool clearUser = false,
   }) {
     return AuthState(
-      currentUser: currentUser ?? this.currentUser,
+      currentUser: clearUser ? null : (currentUser ?? this.currentUser),
       activeRole: activeRole ?? this.activeRole,
       isAuthenticated: isAuthenticated ?? this.isAuthenticated,
       isLoading: isLoading ?? this.isLoading,
+      error: clearError ? null : (error ?? this.error),
     );
   }
+
+  /// Convenience accessor — returns currentUser as a Map for backward compat with UI.
+  Map<String, dynamic>? get currentUserMap => currentUser?.toJson();
 }
 
 class AuthNotifier extends StateNotifier<AuthState> {
-  AuthNotifier() : super(const AuthState());
+  final AuthRepository _repo;
 
-  void login(UserRole role) {
-    state = state.copyWith(isLoading: true);
-    Future.delayed(const Duration(milliseconds: 600), () {
-      final user = MockData.mockUsers.firstWhere(
-        (u) => u['role'] == role.name,
-        orElse: () => MockData.mockUsers.first,
-      );
+  AuthNotifier(this._repo) : super(const AuthState());
+
+  Future<void> login(UserRole role) async {
+    state = state.copyWith(isLoading: true, clearError: true);
+    try {
+      final user = await _repo.login('EMP001', 'password', role.name);
       state = state.copyWith(
         currentUser: user,
         activeRole: role,
         isAuthenticated: true,
         isLoading: false,
+        clearError: true,
       );
-    });
+    } catch (e) {
+      state = state.copyWith(
+        isLoading: false,
+        error: e.toString(),
+      );
+    }
+  }
+
+  Future<void> logout() async {
+    try {
+      await _repo.logout();
+    } finally {
+      state = const AuthState();
+    }
   }
 
   void switchRole(UserRole role) {
-    final user = MockData.mockUsers.firstWhere(
-      (u) => u['role'] == role.name,
-      orElse: () => MockData.mockUsers.first,
-    );
-    state = state.copyWith(
-      currentUser: user,
-      activeRole: role,
-    );
+    state = state.copyWith(activeRole: role);
   }
 
-  void logout() {
-    state = const AuthState();
+  void clearError() {
+    state = state.copyWith(clearError: true);
   }
 }
 
 final authProvider = StateNotifierProvider<AuthNotifier, AuthState>((ref) {
-  return AuthNotifier();
+  final repo = ref.watch(authRepositoryProvider);
+  return AuthNotifier(repo);
 });

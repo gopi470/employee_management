@@ -1,40 +1,84 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../shared/dummy_data/mock_data.dart';
+import '../models/driver_model.dart';
+import '../repositories/driver_repository.dart';
+import 'repository_providers.dart';
+import 'auth_provider.dart';
 
 class DriverState {
-  final List<Map<String, dynamic>> assignedTrips;
-  final List<Map<String, dynamic>> fuelRequests;
+  final List<DriverTrip> assignedTrips;
+  final List<FuelClaim> fuelRequests;
   final Map<String, bool> inspectionChecklist;
+  final bool isLoading;
+  final String? error;
+  final String? successMessage;
 
   const DriverState({
-    this.assignedTrips = MockData.assignedTrips,
-    this.fuelRequests = MockData.fuelRequests,
-    this.inspectionChecklist = const {
-      'Tire Pressure & Tread Condition': true,
-      'Brake Response & Fluid Level': true,
-      'Engine Oil & Coolant Levels': true,
-      'Headlights, Indicators & Tail Lights': true,
-      'Windshield Wipers & Washer Fluid': true,
-      'Emergency First Aid & Fire Extinguisher': true,
-      'Cleanliness & Body Condition': true,
-    },
+    this.assignedTrips = const [],
+    this.fuelRequests = const [],
+    this.inspectionChecklist = const {},
+    this.isLoading = false,
+    this.error,
+    this.successMessage,
   });
 
   DriverState copyWith({
-    List<Map<String, dynamic>>? assignedTrips,
-    List<Map<String, dynamic>>? fuelRequests,
+    List<DriverTrip>? assignedTrips,
+    List<FuelClaim>? fuelRequests,
     Map<String, bool>? inspectionChecklist,
+    bool? isLoading,
+    String? error,
+    String? successMessage,
+    bool clearError = false,
+    bool clearSuccess = false,
   }) {
     return DriverState(
       assignedTrips: assignedTrips ?? this.assignedTrips,
       fuelRequests: fuelRequests ?? this.fuelRequests,
       inspectionChecklist: inspectionChecklist ?? this.inspectionChecklist,
+      isLoading: isLoading ?? this.isLoading,
+      error: clearError ? null : (error ?? this.error),
+      successMessage: clearSuccess ? null : (successMessage ?? this.successMessage),
     );
   }
 }
 
 class DriverNotifier extends StateNotifier<DriverState> {
-  DriverNotifier() : super(const DriverState());
+  final DriverRepository _repo;
+  final String _driverId;
+
+  DriverNotifier(this._repo, this._driverId) : super(const DriverState()) {
+    _init();
+  }
+
+  Future<void> _init() async {
+    state = state.copyWith(isLoading: true);
+    try {
+      final trips = await _repo.getAssignedTrips(_driverId);
+      final fuel = await _repo.getFuelClaims(_driverId);
+      final checklist = await _repo.getInspectionChecklist();
+      state = state.copyWith(
+        assignedTrips: trips,
+        fuelRequests: fuel,
+        inspectionChecklist: checklist,
+        isLoading: false,
+      );
+    } catch (e) {
+      state = state.copyWith(isLoading: false, error: e.toString());
+    }
+  }
+
+  Future<void> updateTripStatus(String tripId, String status) async {
+    try {
+      await _repo.updateTripStatus(tripId, status);
+      state = state.copyWith(
+        assignedTrips: state.assignedTrips
+            .map((t) => t.id == tripId ? t.copyWith(status: status) : t)
+            .toList(),
+      );
+    } catch (e) {
+      state = state.copyWith(error: e.toString());
+    }
+  }
 
   void toggleInspectionItem(String item, bool passed) {
     final updated = Map<String, bool>.from(state.inspectionChecklist);
@@ -42,35 +86,52 @@ class DriverNotifier extends StateNotifier<DriverState> {
     state = state.copyWith(inspectionChecklist: updated);
   }
 
-  void submitFuelClaim({
+  Future<void> submitInspection() async {
+    state = state.copyWith(isLoading: true, clearError: true, clearSuccess: true);
+    try {
+      await _repo.submitInspection(state.inspectionChecklist);
+      state = state.copyWith(
+        isLoading: false,
+        successMessage: 'Vehicle inspection logged successfully.',
+      );
+    } catch (e) {
+      state = state.copyWith(isLoading: false, error: e.toString());
+    }
+  }
+
+  Future<void> submitFuelClaim({
     required String vehicle,
     required String amount,
     required String liters,
     required String station,
-  }) {
-    final newClaim = {
-      'id': 'FL-${state.fuelRequests.length + 8846}',
-      'vehicle': vehicle,
-      'amount': '$amount QAR',
-      'liters': '$liters L',
-      'station': station,
-      'date': '2026-08-08',
-      'status': 'Pending',
-    };
-    state = state.copyWith(fuelRequests: [newClaim, ...state.fuelRequests]);
+  }) async {
+    state = state.copyWith(isLoading: true, clearError: true, clearSuccess: true);
+    try {
+      final claim = await _repo.submitFuelClaim(
+        driverId: _driverId,
+        vehicle: vehicle,
+        amount: amount,
+        liters: liters,
+        station: station,
+      );
+      state = state.copyWith(
+        fuelRequests: [claim, ...state.fuelRequests],
+        isLoading: false,
+        successMessage: 'Fuel claim ${claim.id} submitted.',
+      );
+    } catch (e) {
+      state = state.copyWith(isLoading: false, error: e.toString());
+    }
   }
 
-  void updateTripStatus(String tripId, String status) {
-    final updated = state.assignedTrips.map((trip) {
-      if (trip['id'] == tripId) {
-        return {...trip, 'status': status};
-      }
-      return trip;
-    }).toList();
-    state = state.copyWith(assignedTrips: updated);
-  }
+  void clearError() => state = state.copyWith(clearError: true);
+  void clearSuccess() => state = state.copyWith(clearSuccess: true);
 }
 
-final driverProvider = StateNotifierProvider<DriverNotifier, DriverState>((ref) {
-  return DriverNotifier();
+final driverProvider =
+    StateNotifierProvider<DriverNotifier, DriverState>((ref) {
+  final repo = ref.watch(driverRepositoryProvider);
+  final authState = ref.watch(authProvider);
+  final driverId = authState.currentUser?.id ?? 'EMP001';
+  return DriverNotifier(repo, driverId);
 });
