@@ -71,14 +71,14 @@ class AttendanceNotifier extends StateNotifier<AttendanceProviderState> {
     }
   }
 
-  Future<void> toggleCheckIn() async {
+  Future<void> toggleCheckIn({String? location}) async {
     state = state.copyWith(isLoading: true, clearError: true);
     try {
       final AttendanceStatus status;
       if (state.isCheckedIn) {
-        status = await _repo.checkOut(_employeeId);
+        status = await _repo.checkOut(_employeeId, location: location);
       } else {
-        status = await _repo.checkIn(_employeeId);
+        status = await _repo.checkIn(_employeeId, location: location);
       }
       state = state.copyWith(
         isCheckedIn: status.isCheckedIn,

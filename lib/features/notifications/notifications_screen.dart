@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/constants/app_constants.dart';
+import '../../core/services/notification_service.dart';
 
 class NotificationsScreen extends StatelessWidget {
   const NotificationsScreen({super.key});
@@ -28,6 +29,16 @@ class NotificationsScreen extends StatelessWidget {
     return Card(
       margin: const EdgeInsets.only(bottom: AppConstants.spaceS),
       child: ListTile(
+        onTap: () {
+          NotificationService.instance.showNotification(
+            id: title.hashCode,
+            title: title,
+            body: body,
+          );
+          ScaffoldMessenger.of(context).showSnackBar(
+            SnackBar(content: Text('Alert dispatched: $title')),
+          );
+        },
         leading: CircleAvatar(
           backgroundColor: color.withValues(alpha: 0.14),
           child: Icon(icon, color: color, size: AppConstants.iconS),

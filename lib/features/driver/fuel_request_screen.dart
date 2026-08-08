@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/constants/app_constants.dart';
 import '../../core/providers/driver_provider.dart';
+import '../../core/services/image_picker_service.dart';
 import '../../shared/widgets/app_buttons.dart';
 import '../../shared/widgets/app_cards.dart';
 
@@ -18,6 +19,7 @@ class _FuelRequestScreenState extends ConsumerState<FuelRequestScreen> {
   final _amountController = TextEditingController();
   final _litersController = TextEditingController();
   final _stationController = TextEditingController(text: 'Woqod Lusail Express');
+  String? _receiptName;
 
   @override
   void dispose() {
@@ -106,22 +108,41 @@ class _FuelRequestScreenState extends ConsumerState<FuelRequestScreen> {
             ),
             const SizedBox(height: AppConstants.spaceL),
 
-            // Receipt Photo Placeholder Upload Widget
-            Container(
-              height: 120,
-              decoration: BoxDecoration(
-                color: AppColors.primaryContainer.withValues(alpha: 0.3),
-                borderRadius: BorderRadius.circular(AppConstants.radiusM),
-                border: Border.all(color: AppColors.primary.withValues(alpha: 0.3), style: BorderStyle.solid),
-              ),
-              child: Center(
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: const [
-                    Icon(Icons.camera_alt_outlined, size: 32, color: AppColors.primary),
-                    SizedBox(height: 6),
-                    Text('Tap to Snap Fuel Receipt Photo', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: AppColors.primary)),
-                  ],
+            // Receipt Photo Upload Widget
+            GestureDetector(
+              onTap: () async {
+                final image = await ImagePickerService.instance.pickReceiptImage();
+                if (image != null) {
+                  setState(() => _receiptName = image.name);
+                }
+              },
+              child: Container(
+                height: 120,
+                decoration: BoxDecoration(
+                  color: AppColors.primaryContainer.withValues(alpha: 0.3),
+                  borderRadius: BorderRadius.circular(AppConstants.radiusM),
+                  border: Border.all(color: AppColors.primary.withValues(alpha: 0.3), style: BorderStyle.solid),
+                ),
+                child: Center(
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Icon(
+                        _receiptName != null ? Icons.check_circle_rounded : Icons.camera_alt_outlined,
+                        size: 32,
+                        color: _receiptName != null ? AppColors.success : AppColors.primary,
+                      ),
+                      const SizedBox(height: 6),
+                      Text(
+                        _receiptName != null ? 'Attached: $_receiptName' : 'Tap to Snap Fuel Receipt Photo',
+                        style: TextStyle(
+                          fontSize: 13,
+                          fontWeight: FontWeight.w600,
+                          color: _receiptName != null ? AppColors.success : AppColors.primary,
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
               ),
             ),

@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/constants/app_constants.dart';
 import '../../core/providers/attendance_provider.dart';
+import '../../core/services/location_service.dart';
 import '../../shared/widgets/app_buttons.dart';
 import '../../shared/widgets/app_cards.dart';
 import '../../shared/widgets/app_error_widget.dart';
@@ -85,19 +86,24 @@ class AttendanceScreen extends ConsumerWidget {
                             icon: isCheckedIn ? Icons.logout_rounded : Icons.fingerprint,
                             backgroundColor: isCheckedIn ? AppColors.error : AppColors.success,
                             isLoading: attendanceState.isLoading,
-                            onPressed: () {
-                              ref.read(attendanceProvider.notifier).toggleCheckIn();
+                            onPressed: () async {
+                              final loc = await LocationService.instance.getCurrentLocation();
+                              ref.read(attendanceProvider.notifier).toggleCheckIn(location: loc.formattedStamp);
                             },
                           ),
                           const SizedBox(height: AppConstants.spaceM),
                           Row(
                             mainAxisAlignment: MainAxisAlignment.center,
-                            children: const [
-                              Icon(Icons.location_on_outlined, size: 13, color: AppColors.textSecondaryLight),
-                              SizedBox(width: 4),
-                              Text(
-                                'GPS: Lusail HQ Depot (25.3892° N, 51.5364° E)',
-                                style: TextStyle(fontSize: 11, color: AppColors.textSecondaryLight),
+                            children: [
+                              const Icon(Icons.location_on_outlined, size: 13, color: AppColors.textSecondaryLight),
+                              const SizedBox(width: 4),
+                              Expanded(
+                                child: Text(
+                                  LocationData.defaultLusailHQ.formattedStamp,
+                                  style: const TextStyle(fontSize: 11, color: AppColors.textSecondaryLight),
+                                  textAlign: TextAlign.center,
+                                  overflow: TextOverflow.ellipsis,
+                                ),
                               ),
                             ],
                           ),
