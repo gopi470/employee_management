@@ -21,7 +21,12 @@ import 'features/accounts/payroll_screen.dart';
 import 'features/notifications/notifications_screen.dart';
 import 'features/profile/profile_screen.dart';
 
+import 'package:google_fonts/google_fonts.dart';
+
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  GoogleFonts.config.allowRuntimeFetching = false;
+
   runApp(
     const ProviderScope(
       child: LusailGSSApp(),
