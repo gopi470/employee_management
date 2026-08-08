@@ -1,21 +1,18 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
-import '../../shared/dummy_data/mock_data.dart';
+import '../../core/providers/attendance_provider.dart';
 import '../../shared/widgets/app_buttons.dart';
 import '../../shared/widgets/app_cards.dart';
 
-class AttendanceScreen extends StatefulWidget {
+class AttendanceScreen extends ConsumerWidget {
   const AttendanceScreen({super.key});
 
   @override
-  State<AttendanceScreen> createState() => _AttendanceScreenState();
-}
+  Widget build(BuildContext context, WidgetRef ref) {
+    final attendanceState = ref.watch(attendanceProvider);
+    final isCheckedIn = attendanceState.isCheckedIn;
 
-class _AttendanceScreenState extends State<AttendanceScreen> {
-  bool _isCheckedIn = true;
-
-  @override
-  Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Attendance & Check-In')),
       body: SingleChildScrollView(
@@ -41,22 +38,22 @@ class _AttendanceScreenState extends State<AttendanceScreen> {
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceAround,
                       children: [
-                        _buildTimeStat('CHECK IN', '07:45 AM', Icons.login_rounded, AppColors.success),
-                        _buildTimeStat('CHECK OUT', _isCheckedIn ? '--:--' : '04:30 PM', Icons.logout_rounded, AppColors.error),
-                        _buildTimeStat('WORKING', '04h 57m', Icons.timer_outlined, AppColors.primary),
+                        _buildTimeStat('CHECK IN', attendanceState.checkInTime, Icons.login_rounded, AppColors.success),
+                        _buildTimeStat('CHECK OUT', attendanceState.checkOutTime, Icons.logout_rounded, AppColors.error),
+                        _buildTimeStat('WORKING', attendanceState.workingHours, Icons.timer_outlined, AppColors.primary),
                       ],
                     ),
                     
                     const SizedBox(height: 24),
-                    // Animated Check-In / Check-Out Toggle Button
+                    // Animated Check-In / Check-Out Toggle Button (Riverpod Action)
                     AppPrimaryButton(
-                      text: _isCheckedIn ? 'SWIPE TO CHECK OUT' : 'SWIPE TO CHECK IN',
-                      icon: _isCheckedIn ? Icons.logout_rounded : Icons.fingerprint,
-                      backgroundColor: _isCheckedIn ? AppColors.error : AppColors.success,
+                      text: isCheckedIn ? 'SWIPE TO CHECK OUT' : 'SWIPE TO CHECK IN',
+                      icon: isCheckedIn ? Icons.logout_rounded : Icons.fingerprint,
+                      backgroundColor: isCheckedIn ? AppColors.error : AppColors.success,
                       onPressed: () {
-                        setState(() => _isCheckedIn = !_isCheckedIn);
+                        ref.read(attendanceProvider.notifier).toggleCheckIn();
                         ScaffoldMessenger.of(context).showSnackBar(
-                          SnackBar(content: Text(_isCheckedIn ? 'Successfully Checked In!' : 'Successfully Checked Out!')),
+                          SnackBar(content: Text(!isCheckedIn ? 'Successfully Checked In!' : 'Successfully Checked Out!')),
                         );
                       },
                     ),
@@ -84,7 +81,7 @@ class _AttendanceScreenState extends State<AttendanceScreen> {
               ],
             ),
             const SizedBox(height: 10),
-            ...MockData.attendanceHistory.map((item) => Card(
+            ...attendanceState.history.map((item) => Card(
               margin: const EdgeInsets.only(bottom: 8),
               child: ListTile(
                 leading: CircleAvatar(

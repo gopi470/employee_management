@@ -1,27 +1,17 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
+import '../../core/providers/driver_provider.dart';
 import '../../shared/widgets/app_buttons.dart';
 
-class VehicleInspectionScreen extends StatefulWidget {
+class VehicleInspectionScreen extends ConsumerWidget {
   const VehicleInspectionScreen({super.key});
 
   @override
-  State<VehicleInspectionScreen> createState() => _VehicleInspectionScreenState();
-}
+  Widget build(BuildContext context, WidgetRef ref) {
+    final driverState = ref.watch(driverProvider);
+    final checklist = driverState.inspectionChecklist;
 
-class _VehicleInspectionScreenState extends State<VehicleInspectionScreen> {
-  final Map<String, bool> _checklist = {
-    'Tire Pressure & Tread Condition': true,
-    'Brake Response & Fluid Level': true,
-    'Engine Oil & Coolant Levels': true,
-    'Headlights, Indicators & Tail Lights': true,
-    'Windshield Wipers & Washer Fluid': true,
-    'Emergency First Aid & Fire Extinguisher': true,
-    'Cleanliness & Body Condition': true,
-  };
-
-  @override
-  Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Daily Vehicle Inspection')),
       body: SingleChildScrollView(
@@ -53,8 +43,8 @@ class _VehicleInspectionScreenState extends State<VehicleInspectionScreen> {
             Text('Safety Check Points', style: Theme.of(context).textTheme.titleMedium),
             const SizedBox(height: 8),
 
-            ..._checklist.keys.map((item) {
-              final isPassed = _checklist[item] ?? false;
+            ...checklist.keys.map((item) {
+              final isPassed = checklist[item] ?? false;
               return Card(
                 margin: const EdgeInsets.only(bottom: 8),
                 child: SwitchListTile(
@@ -66,7 +56,7 @@ class _VehicleInspectionScreenState extends State<VehicleInspectionScreen> {
                     color: isPassed ? AppColors.success : AppColors.error,
                   ),
                   onChanged: (val) {
-                    setState(() => _checklist[item] = val);
+                    ref.read(driverProvider.notifier).toggleInspectionItem(item, val);
                   },
                 ),
               );

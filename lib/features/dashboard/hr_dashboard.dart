@@ -1,15 +1,17 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
-import '../../shared/dummy_data/mock_data.dart';
+import '../../core/providers/leave_provider.dart';
 import '../../shared/widgets/app_cards.dart';
 
-class HrDashboard extends StatelessWidget {
-  final VoidCallback onLogout;
-
-  const HrDashboard({super.key, required this.onLogout});
+class HrDashboard extends ConsumerWidget {
+  const HrDashboard({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final leaveState = ref.watch(leaveProvider);
+    final pendingLeaves = leaveState.leaveRequests.where((req) => req['status'] == 'Pending').toList();
+
     return Scaffold(
       appBar: AppBar(
         title: Column(
@@ -19,16 +21,13 @@ class HrDashboard extends StatelessWidget {
             Text('HR Manager • Employee Administration', style: TextStyle(fontSize: 11, color: AppColors.textSecondaryLight)),
           ],
         ),
-        actions: [
-          IconButton(icon: const Icon(Icons.logout_rounded), onPressed: onLogout),
-        ],
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16.0),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Analytics Overview Grid
+            // Analytics Overview Grid (Reactive)
             GridView.count(
               crossAxisCount: 2,
               shrinkWrap: true,
@@ -36,11 +35,11 @@ class HrDashboard extends StatelessWidget {
               childAspectRatio: 1.4,
               mainAxisSpacing: 10,
               crossAxisSpacing: 10,
-              children: const [
-                AppStatCard(title: 'Total Staff', value: '142', icon: Icons.badge_outlined, color: AppColors.primary),
-                AppStatCard(title: 'Active Today', value: '128', icon: Icons.person_pin_circle_outlined, color: AppColors.success),
-                AppStatCard(title: 'On Leave', value: '9', icon: Icons.event_busy_outlined, color: AppColors.tertiary),
-                AppStatCard(title: 'Pending Leaves', value: '5', icon: Icons.pending_actions_outlined, color: AppColors.warning),
+              children: [
+                const AppStatCard(title: 'Total Staff', value: '142', icon: Icons.badge_outlined, color: AppColors.primary),
+                const AppStatCard(title: 'Active Today', value: '128', icon: Icons.person_pin_circle_outlined, color: AppColors.success),
+                const AppStatCard(title: 'On Leave', value: '9', icon: Icons.event_busy_outlined, color: AppColors.tertiary),
+                AppStatCard(title: 'Pending Leaves', value: '${pendingLeaves.length}', icon: Icons.pending_actions_outlined, color: AppColors.warning),
               ],
             ),
 
@@ -76,38 +75,55 @@ class HrDashboard extends StatelessWidget {
               ],
             ),
             const SizedBox(height: 8),
-            ...MockData.leaveRequests.map((req) => Card(
-              margin: const EdgeInsets.only(bottom: 8),
-              child: Padding(
-                padding: const EdgeInsets.all(12.0),
-                child: Row(
-                  children: [
-                    const CircleAvatar(
-                      backgroundImage: NetworkImage('https://i.pravatar.cc/150?img=11'),
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          const Text('Ahmed Al-Mansoori', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
-                          Text('${req['type']} (${req['days']} days)', style: const TextStyle(fontSize: 12, color: AppColors.textSecondaryLight)),
-                          Text('${req['fromDate']} to ${req['toDate']}', style: const TextStyle(fontSize: 11)),
-                        ],
+
+            if (pendingLeaves.isEmpty)
+              const Padding(
+                padding: EdgeInsets.symmetric(vertical: 20),
+                child: Center(child: Text('No pending leave requests.', style: TextStyle(color: AppColors.textSecondaryLight))),
+              )
+            else
+              ...pendingLeaves.map((req) => Card(
+                margin: const EdgeInsets.only(bottom: 8),
+                child: Padding(
+                  padding: const EdgeInsets.all(12.0),
+                  child: Row(
+                    children: [
+                      const CircleAvatar(
+                        backgroundImage: NetworkImage('https://i.pravatar.cc/150?img=11'),
                       ),
-                    ),
-                    IconButton(
-                      icon: const Icon(Icons.check_circle_outline, color: AppColors.success),
-                      onPressed: () {},
-                    ),
-                    IconButton(
-                      icon: const Icon(Icons.highlight_off, color: AppColors.error),
-                      onPressed: () {},
-                    ),
-                  ],
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            const Text('Ahmed Al-Mansoori', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
+                            Text('${req['type']} (${req['days']} days)', style: const TextStyle(fontSize: 12, color: AppColors.textSecondaryLight)),
+                            Text('${req['fromDate']} to ${req['toDate']}', style: const TextStyle(fontSize: 11)),
+                          ],
+                        ),
+                      ),
+                      IconButton(
+                        icon: const Icon(Icons.check_circle_outline, color: AppColors.success),
+                        onPressed: () {
+                          ref.read(leaveProvider.notifier).updateLeaveStatus(req['id'], 'Approved');
+                          ScaffoldMessenger.of(context).showSnackBar(
+                            SnackBar(content: Text('Leave ${req['id']} Approved!')),
+                          );
+                        },
+                      ),
+                      IconButton(
+                        icon: const Icon(Icons.highlight_off, color: AppColors.error),
+                        onPressed: () {
+                          ref.read(leaveProvider.notifier).updateLeaveStatus(req['id'], 'Rejected');
+                          ScaffoldMessenger.of(context).showSnackBar(
+                            SnackBar(content: Text('Leave ${req['id']} Rejected!')),
+                          );
+                        },
+                      ),
+                    ],
+                  ),
                 ),
-              ),
-            )),
+              )),
           ],
         ),
       ),

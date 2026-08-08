@@ -1,26 +1,26 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
+import '../../core/providers/auth_provider.dart';
 import '../../shared/widgets/app_cards.dart';
 
-class AdminDashboard extends StatelessWidget {
-  final VoidCallback onLogout;
-
-  const AdminDashboard({super.key, required this.onLogout});
+class AdminDashboard extends ConsumerWidget {
+  const AdminDashboard({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final authState = ref.watch(authProvider);
+    final user = authState.currentUser ?? {};
+
     return Scaffold(
       appBar: AppBar(
         title: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
-          children: const [
-            Text('Khalid Al-Thani', style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold)),
-            Text('Operations Director • Super Admin', style: TextStyle(fontSize: 11, color: AppColors.textSecondaryLight)),
+          children: [
+            Text(user['name'] ?? 'Khalid Al-Thani', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold)),
+            Text('${user['roleLabel'] ?? "Operations Director"} • Super Admin', style: const TextStyle(fontSize: 11, color: AppColors.textSecondaryLight)),
           ],
         ),
-        actions: [
-          IconButton(icon: const Icon(Icons.logout_rounded), onPressed: onLogout),
-        ],
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16.0),

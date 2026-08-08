@@ -1,21 +1,24 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
-import '../../shared/dummy_data/mock_data.dart';
+import '../../core/providers/leave_provider.dart';
 import '../../shared/widgets/app_buttons.dart';
 import '../../shared/widgets/app_cards.dart';
 import '../../shared/widgets/app_text_field.dart';
 
-class LeaveScreen extends StatefulWidget {
+class LeaveScreen extends ConsumerStatefulWidget {
   const LeaveScreen({super.key});
 
   @override
-  State<LeaveScreen> createState() => _LeaveScreenState();
+  ConsumerState<LeaveScreen> createState() => _LeaveScreenState();
 }
 
-class _LeaveScreenState extends State<LeaveScreen> with SingleTickerProviderStateMixin {
+class _LeaveScreenState extends ConsumerState<LeaveScreen> with SingleTickerProviderStateMixin {
   late TabController _tabController;
   String _selectedLeaveType = 'Annual Leave';
   final _reasonController = TextEditingController();
+  final _fromDateController = TextEditingController(text: '2026-08-15');
+  final _toDateController = TextEditingController(text: '2026-08-22');
 
   @override
   void initState() {
@@ -25,6 +28,8 @@ class _LeaveScreenState extends State<LeaveScreen> with SingleTickerProviderStat
 
   @override
   Widget build(BuildContext context) {
+    final leaveState = ref.watch(leaveProvider);
+
     return Scaffold(
       appBar: AppBar(
         title: const Text('Leave Management'),
@@ -41,7 +46,7 @@ class _LeaveScreenState extends State<LeaveScreen> with SingleTickerProviderStat
       body: TabBarView(
         controller: _tabController,
         children: [
-          // Apply Leave Tab
+          // Apply Leave Tab (Riverpod Submit Action)
           SingleChildScrollView(
             padding: const EdgeInsets.all(16.0),
             child: Column(
@@ -62,10 +67,10 @@ class _LeaveScreenState extends State<LeaveScreen> with SingleTickerProviderStat
                 const SizedBox(height: 16),
 
                 Row(
-                  children: const [
-                    Expanded(child: AppTextField(label: 'From Date', hint: '2026-08-15', prefixIcon: Icons.calendar_month_outlined)),
-                    SizedBox(width: 12),
-                    Expanded(child: AppTextField(label: 'To Date', hint: '2026-08-22', prefixIcon: Icons.calendar_month_outlined)),
+                  children: [
+                    Expanded(child: AppTextField(label: 'From Date', hint: '2026-08-15', prefixIcon: Icons.calendar_month_outlined, controller: _fromDateController)),
+                    const SizedBox(width: 12),
+                    Expanded(child: AppTextField(label: 'To Date', hint: '2026-08-22', prefixIcon: Icons.calendar_month_outlined, controller: _toDateController)),
                   ],
                 ),
                 const SizedBox(height: 16),
@@ -81,7 +86,23 @@ class _LeaveScreenState extends State<LeaveScreen> with SingleTickerProviderStat
                 AppPrimaryButton(
                   text: 'Submit Leave Request',
                   icon: Icons.send_rounded,
+                  isLoading: leaveState.isSubmitting,
                   onPressed: () {
+                    if (_reasonController.text.isEmpty) {
+                      ScaffoldMessenger.of(context).showSnackBar(
+                        const SnackBar(content: Text('Please enter a reason for leave request.')),
+                      );
+                      return;
+                    }
+                    ref.read(leaveProvider.notifier).applyLeave(
+                      type: _selectedLeaveType,
+                      fromDate: _fromDateController.text,
+                      toDate: _toDateController.text,
+                      reason: _reasonController.text,
+                      days: 7,
+                    );
+                    _reasonController.clear();
+                    _tabController.animateTo(1);
                     ScaffoldMessenger.of(context).showSnackBar(
                       const SnackBar(content: Text('Leave Request Submitted Successfully!')),
                     );
@@ -91,10 +112,10 @@ class _LeaveScreenState extends State<LeaveScreen> with SingleTickerProviderStat
             ),
           ),
 
-          // Leave History Tab
+          // Leave History Tab (Reactive State Stream)
           ListView(
             padding: const EdgeInsets.all(16.0),
-            children: MockData.leaveRequests.map((req) => Card(
+            children: leaveState.leaveRequests.map((req) => Card(
               margin: const EdgeInsets.only(bottom: 12),
               child: Padding(
                 padding: const EdgeInsets.all(16.0),

@@ -1,39 +1,67 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
+import '../../core/providers/auth_provider.dart';
+import '../../core/providers/settings_provider.dart';
 import '../../shared/widgets/app_buttons.dart';
 
-class ProfileScreen extends StatelessWidget {
-  final VoidCallback onLogout;
-
-  const ProfileScreen({super.key, required this.onLogout});
+class ProfileScreen extends ConsumerWidget {
+  const ProfileScreen({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final authState = ref.watch(authProvider);
+    final settingsState = ref.watch(settingsProvider);
+    final user = authState.currentUser ?? {};
+    final isDark = settingsState.themeMode == ThemeMode.dark;
+
     return Scaffold(
       appBar: AppBar(title: const Text('My Profile & Settings')),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16.0),
         child: Column(
           children: [
-            const CircleAvatar(
+            CircleAvatar(
               radius: 44,
-              backgroundImage: NetworkImage('https://i.pravatar.cc/150?img=11'),
+              backgroundImage: NetworkImage(user['avatar'] ?? 'https://i.pravatar.cc/150?img=11'),
             ),
             const SizedBox(height: 12),
-            const Text('Ahmed Al-Mansoori', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
-            const Text('Lead Driver • Logistics Division (EMP001)', style: TextStyle(fontSize: 13, color: AppColors.textSecondaryLight)),
+            Text(user['name'] ?? 'Ahmed Al-Mansoori', style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+            Text('${user['roleLabel'] ?? "Lead Driver"} • ${user['department'] ?? "Logistics"} (${user['id'] ?? "EMP001"})', style: const TextStyle(fontSize: 13, color: AppColors.textSecondaryLight)),
 
             const SizedBox(height: 24),
             Card(
               child: Column(
                 children: [
-                  _buildSettingTile(Icons.person_outline, 'Personal Information', 'Name, Mobile, Emergency Contact'),
+                  _buildSettingTile(
+                    icon: Icons.brightness_6_outlined,
+                    title: 'Dark Theme Mode',
+                    subtitle: isDark ? 'Dark mode enabled' : 'Light mode enabled',
+                    trailing: Switch(
+                      value: isDark,
+                      onChanged: (val) {
+                        ref.read(settingsProvider.notifier).toggleTheme(val ? ThemeMode.dark : ThemeMode.light);
+                      },
+                    ),
+                  ),
                   const Divider(height: 1),
-                  _buildSettingTile(Icons.lock_outline, 'Security & Password', 'Change Password, Biometric Auth'),
+                  _buildSettingTile(
+                    icon: Icons.person_outline,
+                    title: 'Personal Information',
+                    subtitle: 'Name, Mobile, Emergency Contact',
+                  ),
                   const Divider(height: 1),
-                  _buildSettingTile(Icons.notifications_none, 'Notification Preferences', 'Push alerts, Email digests'),
+                  _buildSettingTile(
+                    icon: Icons.lock_outline,
+                    title: 'Security & Password',
+                    subtitle: 'Change Password, Biometric Auth',
+                  ),
                   const Divider(height: 1),
-                  _buildSettingTile(Icons.language, 'Language Options', 'English (US), Arabic (العربية)'),
+                  _buildSettingTile(
+                    icon: Icons.language,
+                    title: 'Language Options',
+                    subtitle: settingsState.languageCode == 'en' ? 'English (US)' : 'Arabic (العربية)',
+                  ),
                 ],
               ),
             ),
@@ -42,7 +70,7 @@ class ProfileScreen extends StatelessWidget {
             AppSecondaryButton(
               text: 'Sign Out of Account',
               icon: Icons.logout_rounded,
-              onPressed: onLogout,
+              onPressed: () => ref.read(authProvider.notifier).logout(),
             ),
           ],
         ),
@@ -50,12 +78,17 @@ class ProfileScreen extends StatelessWidget {
     );
   }
 
-  Widget _buildSettingTile(IconData icon, String title, String subtitle) {
+  Widget _buildSettingTile({
+    required IconData icon,
+    required String title,
+    required String subtitle,
+    Widget? trailing,
+  }) {
     return ListTile(
       leading: Icon(icon, color: AppColors.primary),
       title: Text(title, style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 14)),
       subtitle: Text(subtitle, style: const TextStyle(fontSize: 12)),
-      trailing: const Icon(Icons.chevron_right),
+      trailing: trailing ?? const Icon(Icons.chevron_right),
     );
   }
 }

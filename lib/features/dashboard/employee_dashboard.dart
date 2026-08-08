@@ -1,30 +1,34 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/constants/app_constants.dart';
-import '../../shared/dummy_data/mock_data.dart';
+import '../../core/providers/attendance_provider.dart';
+import '../../core/providers/auth_provider.dart';
 import '../../shared/widgets/app_cards.dart';
 
-class EmployeeDashboard extends StatelessWidget {
-  final VoidCallback onLogout;
-
-  const EmployeeDashboard({super.key, required this.onLogout});
+class EmployeeDashboard extends ConsumerWidget {
+  const EmployeeDashboard({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final authState = ref.watch(authProvider);
+    final attendanceState = ref.watch(attendanceProvider);
+    final user = authState.currentUser ?? {};
+
     return Scaffold(
       appBar: AppBar(
         title: Row(
           children: [
-            const CircleAvatar(
+            CircleAvatar(
               radius: 18,
-              backgroundImage: NetworkImage('https://i.pravatar.cc/150?img=11'),
+              backgroundImage: NetworkImage(user['avatar'] ?? 'https://i.pravatar.cc/150?img=11'),
             ),
             const SizedBox(width: 10),
             Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Text('Ahmed Al-Mansoori', style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold)),
-                Text('Logistics Department', style: TextStyle(fontSize: 11, color: AppColors.textSecondaryLight)),
+                Text(user['name'] ?? 'Ahmed Al-Mansoori', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold)),
+                Text(user['department'] ?? 'Logistics Department', style: const TextStyle(fontSize: 11, color: AppColors.textSecondaryLight)),
               ],
             ),
           ],
@@ -36,7 +40,7 @@ class EmployeeDashboard extends StatelessWidget {
           ),
           IconButton(
             icon: const Icon(Icons.logout_rounded),
-            onPressed: onLogout,
+            onPressed: () => ref.read(authProvider.notifier).logout(),
           ),
         ],
       ),
@@ -45,7 +49,7 @@ class EmployeeDashboard extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Quick Status Card
+            // Quick Status Card (Reactive Riverpod State)
             Card(
               color: AppColors.primary,
               child: Padding(
@@ -64,16 +68,21 @@ class EmployeeDashboard extends StatelessWidget {
                     Expanded(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
-                        children: const [
-                          Text('Today\'s Shift', style: TextStyle(color: Colors.white70, fontSize: 12)),
-                          SizedBox(height: 2),
-                          Text('Checked In at 07:45 AM', style: TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.bold)),
-                          SizedBox(height: 4),
-                          Text('Location: Lusail HQ Depot', style: TextStyle(color: Colors.white70, fontSize: 12)),
+                        children: [
+                          const Text('Today\'s Shift', style: TextStyle(color: Colors.white70, fontSize: 12)),
+                          const SizedBox(height: 2),
+                          Text(
+                            attendanceState.isCheckedIn
+                                ? 'Checked In at ${attendanceState.checkInTime}'
+                                : 'Checked Out at ${attendanceState.checkOutTime}',
+                            style: const TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.bold),
+                          ),
+                          const SizedBox(height: 4),
+                          const Text('Location: Lusail HQ Depot', style: TextStyle(color: Colors.white70, fontSize: 12)),
                         ],
                       ),
                     ),
-                    const AppStatusBadge(status: 'Present'),
+                    AppStatusBadge(status: attendanceState.isCheckedIn ? 'Present' : 'Logged Out'),
                   ],
                 ),
               ),
@@ -103,7 +112,7 @@ class EmployeeDashboard extends StatelessWidget {
               ],
             ),
             const SizedBox(height: 8),
-            ...MockData.attendanceHistory.take(3).map((item) => Card(
+            ...attendanceState.history.take(3).map((item) => Card(
               margin: const EdgeInsets.only(bottom: 8),
               child: ListTile(
                 leading: CircleAvatar(

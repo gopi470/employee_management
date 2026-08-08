@@ -1,37 +1,31 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/constants/app_constants.dart';
+import '../../core/providers/auth_provider.dart';
 import '../../shared/widgets/app_buttons.dart';
 import '../../shared/widgets/app_text_field.dart';
 
-class LoginScreen extends StatefulWidget {
-  final Function(UserRole role) onLoginSuccess;
-
-  const LoginScreen({super.key, required this.onLoginSuccess});
+class LoginScreen extends ConsumerStatefulWidget {
+  const LoginScreen({super.key});
 
   @override
-  State<LoginScreen> createState() => _LoginScreenState();
+  ConsumerState<LoginScreen> createState() => _LoginScreenState();
 }
 
-class _LoginScreenState extends State<LoginScreen> {
+class _LoginScreenState extends ConsumerState<LoginScreen> {
   UserRole _selectedRole = UserRole.employee;
   final _idController = TextEditingController(text: 'EMP001');
   final _passwordController = TextEditingController(text: '••••••••');
   bool _obscurePassword = true;
-  bool _isLoading = false;
 
   void _handleLogin() {
-    setState(() => _isLoading = true);
-    Future.delayed(const Duration(milliseconds: 800), () {
-      if (mounted) {
-        setState(() => _isLoading = false);
-        widget.onLoginSuccess(_selectedRole);
-      }
-    });
+    ref.read(authProvider.notifier).login(_selectedRole);
   }
 
   @override
   Widget build(BuildContext context) {
+    final authState = ref.watch(authProvider);
     final isDark = Theme.of(context).brightness == Brightness.dark;
 
     return Scaffold(
@@ -89,7 +83,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
               const SizedBox(height: 28),
               
-              // MOCK ROLE SELECTOR BANNER
+              // MOCK ROLE SELECTOR BANNER (Riverpod Reactive)
               Container(
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
@@ -178,7 +172,7 @@ class _LoginScreenState extends State<LoginScreen> {
               AppPrimaryButton(
                 text: 'Sign In as ${_selectedRole.label}',
                 icon: Icons.login_rounded,
-                isLoading: _isLoading,
+                isLoading: authState.isLoading,
                 onPressed: _handleLogin,
               ),
             ],

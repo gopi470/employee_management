@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'core/constants/app_constants.dart';
+import 'core/providers/auth_provider.dart';
+import 'core/providers/settings_provider.dart';
 import 'core/theme/app_theme.dart';
 import 'features/auth/login_screen.dart';
 import 'features/auth/splash_screen.dart';
@@ -19,65 +22,56 @@ import 'features/notifications/notifications_screen.dart';
 import 'features/profile/profile_screen.dart';
 
 void main() {
-  runApp(const LusailGSSApp());
+  runApp(
+    const ProviderScope(
+      child: LusailGSSApp(),
+    ),
+  );
 }
 
-class LusailGSSApp extends StatefulWidget {
+class LusailGSSApp extends ConsumerStatefulWidget {
   const LusailGSSApp({super.key});
 
   @override
-  State<LusailGSSApp> createState() => _LusailGSSAppState();
+  ConsumerState<LusailGSSApp> createState() => _LusailGSSAppState();
 }
 
-class _LusailGSSAppState extends State<LusailGSSApp> {
+class _LusailGSSAppState extends ConsumerState<LusailGSSApp> {
   bool _showSplash = true;
-  bool _isLoggedIn = false;
-  UserRole _currentRole = UserRole.employee;
   int _currentIndex = 0;
-
-  void _handleLogin(UserRole role) {
-    setState(() {
-      _currentRole = role;
-      _isLoggedIn = true;
-      _currentIndex = 0;
-    });
-  }
-
-  void _handleLogout() {
-    setState(() {
-      _isLoggedIn = false;
-    });
-  }
 
   @override
   Widget build(BuildContext context) {
+    final authState = ref.watch(authProvider);
+    final settingsState = ref.watch(settingsProvider);
+
     return MaterialApp(
       title: 'LusailGSS Employee Portal',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
-      themeMode: ThemeMode.system,
+      themeMode: settingsState.themeMode,
       home: _showSplash
           ? SplashScreen(
               onFinish: () => setState(() => _showSplash = false),
             )
-          : !_isLoggedIn
-              ? LoginScreen(onLoginSuccess: _handleLogin)
-              : _buildMainShell(),
+          : !authState.isAuthenticated
+              ? const LoginScreen()
+              : _buildMainShell(authState.activeRole),
     );
   }
 
-  Widget _buildMainShell() {
-    final List<Widget> pages = _getPagesForRole(_currentRole);
-    final List<BottomNavigationBarItem> navItems = _getNavItemsForRole(_currentRole);
+  Widget _buildMainShell(UserRole role) {
+    final List<Widget> pages = _getPagesForRole(role);
+    final List<BottomNavigationBarItem> navItems = _getNavItemsForRole(role);
 
     return Scaffold(
       body: IndexedStack(
-        index: _currentIndex,
+        index: _currentIndex < pages.length ? _currentIndex : 0,
         children: pages,
       ),
       bottomNavigationBar: BottomNavigationBar(
-        currentIndex: _currentIndex,
+        currentIndex: _currentIndex < navItems.length ? _currentIndex : 0,
         onTap: (index) => setState(() => _currentIndex = index),
         type: BottomNavigationBarType.fixed,
         selectedItemColor: Theme.of(context).primaryColor,
@@ -90,42 +84,42 @@ class _LusailGSSAppState extends State<LusailGSSApp> {
   List<Widget> _getPagesForRole(UserRole role) {
     switch (role) {
       case UserRole.employee:
-        return [
-          EmployeeDashboard(onLogout: _handleLogout),
-          const AttendanceScreen(),
-          const LeaveScreen(),
-          const UniformScreen(),
-          ProfileScreen(onLogout: _handleLogout),
+        return const [
+          EmployeeDashboard(),
+          AttendanceScreen(),
+          LeaveScreen(),
+          UniformScreen(),
+          ProfileScreen(),
         ];
       case UserRole.driver:
-        return [
-          DriverDashboard(onLogout: _handleLogout),
-          const AttendanceScreen(),
-          const FuelRequestScreen(),
-          const VehicleInspectionScreen(),
-          ProfileScreen(onLogout: _handleLogout),
+        return const [
+          DriverDashboard(),
+          AttendanceScreen(),
+          FuelRequestScreen(),
+          VehicleInspectionScreen(),
+          ProfileScreen(),
         ];
       case UserRole.hr:
-        return [
-          HrDashboard(onLogout: _handleLogout),
-          const EmployeeDirectoryScreen(),
-          const LeaveScreen(),
-          const NotificationsScreen(),
-          ProfileScreen(onLogout: _handleLogout),
+        return const [
+          HrDashboard(),
+          EmployeeDirectoryScreen(),
+          LeaveScreen(),
+          NotificationsScreen(),
+          ProfileScreen(),
         ];
       case UserRole.accounts:
-        return [
-          AccountsDashboard(onLogout: _handleLogout),
-          const PayrollScreen(),
-          const NotificationsScreen(),
-          ProfileScreen(onLogout: _handleLogout),
+        return const [
+          AccountsDashboard(),
+          PayrollScreen(),
+          NotificationsScreen(),
+          ProfileScreen(),
         ];
       case UserRole.admin:
-        return [
-          AdminDashboard(onLogout: _handleLogout),
-          const EmployeeDirectoryScreen(),
-          const PayrollScreen(),
-          ProfileScreen(onLogout: _handleLogout),
+        return const [
+          AdminDashboard(),
+          EmployeeDirectoryScreen(),
+          PayrollScreen(),
+          ProfileScreen(),
         ];
     }
   }

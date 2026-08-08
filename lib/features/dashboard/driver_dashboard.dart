@@ -1,15 +1,16 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
-import '../../shared/dummy_data/mock_data.dart';
+import '../../core/providers/driver_provider.dart';
 import '../../shared/widgets/app_cards.dart';
 
-class DriverDashboard extends StatelessWidget {
-  final VoidCallback onLogout;
-
-  const DriverDashboard({super.key, required this.onLogout});
+class DriverDashboard extends ConsumerWidget {
+  const DriverDashboard({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final driverState = ref.watch(driverProvider);
+
     return Scaffold(
       appBar: AppBar(
         title: Column(
@@ -19,16 +20,13 @@ class DriverDashboard extends StatelessWidget {
             Text('Driver • Qatar Fleet Division', style: TextStyle(fontSize: 11, color: AppColors.textSecondaryLight)),
           ],
         ),
-        actions: [
-          IconButton(icon: const Icon(Icons.logout_rounded), onPressed: onLogout),
-        ],
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16.0),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Active Trip Banner
+            // Active Trip Banner (Reactive State)
             Card(
               color: AppColors.primary,
               child: Padding(
@@ -38,35 +36,35 @@ class DriverDashboard extends StatelessWidget {
                   children: [
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: const [
-                        AppStatusBadge(status: 'In Progress', customColor: AppColors.secondary),
-                        Text('TRIP-9081', style: TextStyle(color: Colors.white70, fontSize: 12, fontWeight: FontWeight.bold)),
+                      children: [
+                        AppStatusBadge(status: driverState.assignedTrips.first['status'], customColor: AppColors.secondary),
+                        Text(driverState.assignedTrips.first['id'], style: const TextStyle(color: Colors.white70, fontSize: 12, fontWeight: FontWeight.bold)),
                       ],
                     ),
                     const SizedBox(height: 12),
                     Row(
-                      children: const [
-                        Icon(Icons.directions_car_outlined, color: Colors.white, size: 24),
-                        SizedBox(width: 8),
-                        Text('QATAR-44912', style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.bold)),
-                        Spacer(),
-                        Text('Toyota Land Cruiser', style: TextStyle(color: Colors.white70, fontSize: 12)),
+                      children: [
+                        const Icon(Icons.directions_car_outlined, color: Colors.white, size: 24),
+                        const SizedBox(width: 8),
+                        Text(driverState.assignedTrips.first['vehicleNo'], style: const TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.bold)),
+                        const Spacer(),
+                        Text(driverState.assignedTrips.first['vehicleModel'], style: const TextStyle(color: Colors.white70, fontSize: 12)),
                       ],
                     ),
                     const Divider(color: Colors.white24, height: 24),
                     Row(
-                      children: const [
-                        Icon(Icons.trip_origin, color: AppColors.secondary, size: 16),
-                        SizedBox(width: 8),
-                        Text('Pickup: Lusail GSS Head Office', style: TextStyle(color: Colors.white, fontSize: 13)),
+                      children: [
+                        const Icon(Icons.trip_origin, color: AppColors.secondary, size: 16),
+                        const SizedBox(width: 8),
+                        Text('Pickup: ${driverState.assignedTrips.first['pickup']}', style: const TextStyle(color: Colors.white, fontSize: 13)),
                       ],
                     ),
                     const SizedBox(height: 6),
                     Row(
-                      children: const [
-                        Icon(Icons.location_on, color: AppColors.tertiary, size: 16),
-                        SizedBox(width: 8),
-                        Text('Drop: Doha Port Terminal 2', style: TextStyle(color: Colors.white, fontSize: 13)),
+                      children: [
+                        const Icon(Icons.location_on, color: AppColors.tertiary, size: 16),
+                        const SizedBox(width: 8),
+                        Text('Drop: ${driverState.assignedTrips.first['drop']}', style: const TextStyle(color: Colors.white, fontSize: 13)),
                       ],
                     ),
                   ],
@@ -81,14 +79,14 @@ class DriverDashboard extends StatelessWidget {
               children: [
                 Expanded(
                   child: AppStatCard(
-                    title: 'Fuel Expenses',
-                    value: '185 QAR',
+                    title: 'Fuel Claims',
+                    value: '${driverState.fuelRequests.length} Recorded',
                     icon: Icons.local_gas_station,
                     color: AppColors.secondary,
                   ),
                 ),
                 const SizedBox(width: 12),
-                Expanded(
+                const Expanded(
                   child: AppStatCard(
                     title: 'Inspections',
                     value: 'Passed Today',
@@ -102,14 +100,14 @@ class DriverDashboard extends StatelessWidget {
             const SizedBox(height: 20),
             Text('Assigned Trips Overview', style: Theme.of(context).textTheme.titleMedium),
             const SizedBox(height: 10),
-            ...MockData.assignedTrips.map((trip) => Card(
+            ...driverState.assignedTrips.map((trip) => Card(
               margin: const EdgeInsets.only(bottom: 8),
               child: ListTile(
                 leading: CircleAvatar(
                   backgroundColor: AppColors.primaryContainer,
                   child: const Icon(Icons.route_outlined, color: AppColors.primary),
                 ),
-                title: Text(trip['pickup'] + ' ➔ ' + trip['drop'], style: const TextStyle(fontSize: 13, fontWeight: FontWeight.bold)),
+                title: Text('${trip['pickup']} ➔ ${trip['drop']}', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.bold)),
                 subtitle: Text('Vehicle: ${trip['vehicleNo']} • Time: ${trip['time']}'),
                 trailing: AppStatusBadge(status: trip['status']),
               ),

@@ -1,15 +1,16 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
-import '../../shared/dummy_data/mock_data.dart';
+import '../../core/providers/accounts_provider.dart';
 import '../../shared/widgets/app_cards.dart';
 
-class AccountsDashboard extends StatelessWidget {
-  final VoidCallback onLogout;
-
-  const AccountsDashboard({super.key, required this.onLogout});
+class AccountsDashboard extends ConsumerWidget {
+  const AccountsDashboard({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final accountsState = ref.watch(accountsProvider);
+
     return Scaffold(
       appBar: AppBar(
         title: Column(
@@ -19,9 +20,6 @@ class AccountsDashboard extends StatelessWidget {
             Text('Finance Officer • Accounts Portal', style: TextStyle(fontSize: 11, color: AppColors.textSecondaryLight)),
           ],
         ),
-        actions: [
-          IconButton(icon: const Icon(Icons.logout_rounded), onPressed: onLogout),
-        ],
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16.0),
@@ -44,25 +42,18 @@ class AccountsDashboard extends StatelessWidget {
             ),
 
             const SizedBox(height: 24),
-            Text('Pending Fuel & Expense Approvals', style: Theme.of(context).textTheme.titleMedium),
+            Text('Payroll Overview', style: Theme.of(context).textTheme.titleMedium),
             const SizedBox(height: 10),
-            ...MockData.fuelRequests.map((fuel) => Card(
+            ...accountsState.payrollList.map((item) => Card(
               margin: const EdgeInsets.only(bottom: 8),
               child: ListTile(
                 leading: CircleAvatar(
                   backgroundColor: AppColors.primaryContainer,
-                  child: const Icon(Icons.local_gas_station, color: AppColors.primary),
+                  child: const Icon(Icons.payments_outlined, color: AppColors.primary),
                 ),
-                title: Text('${fuel['vehicle']} • ${fuel['amount']}', style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
-                subtitle: Text('Station: ${fuel['station']} • Liters: ${fuel['liters']}'),
-                trailing: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    AppStatusBadge(status: fuel['status']),
-                    const SizedBox(width: 8),
-                    const Icon(Icons.chevron_right),
-                  ],
-                ),
+                title: Text('${item['name']} • ${item['salary']}', style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
+                subtitle: Text(item['subtitle']),
+                trailing: AppStatusBadge(status: item['status']),
               ),
             )),
           ],
